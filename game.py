@@ -29,6 +29,8 @@ class Config:
     upgrade_delta: int = 1          # 弹出旧色: 对应属性 +delta（属性唯一成长途径）
     clamp_damage: bool = True       # 伤害 = max(0, 对方输出攻击-己方输出防御)
     max_rounds: int = 400
+    cre_start: int = 2              # v2实验: 创意力初始值
+    blue_pierce: bool = False       # v2实验: 三蓝攻击是否无视防御（穿透）
 
 
 # ------------------------------------------------------------------ 状态
@@ -40,7 +42,11 @@ class Side:
     cre: int
     queue: tuple                    # (最旧, ..., 最新)，长度 ≤ 5
 
-START = Side(hp=20, atk=1, dfn=1, cre=2, queue=())
+def start(cfg: Config | None = None) -> Side:
+    c = cfg or Config()
+    return Side(hp=20, atk=1, dfn=1, cre=c.cre_start, queue=())
+
+START = start()                     # 兼容旧脚本：创意力=2 的基线起始态
 
 
 def _upgraded(s: Side, c: str, cfg: Config) -> Side:
@@ -49,7 +55,7 @@ def _upgraded(s: Side, c: str, cfg: Config) -> Side:
 
 
 def _outputs(s: Side, cfg: Config):
-    """打完本轮颜色后，计算 (当轮输出攻击, 当轮输出防御)。不修改任何属性。"""
+    """打完本轮颜色后，计算 (当轮输出攻击, 当轮输出防御, 是否穿透)。不修改任何属性。"""
     q = s.queue
     c = q[-1]
     triple = len(q) >= 3 and q[-3] == q[-2] == q[-1]          # 三连同色 → 封锁连击
@@ -58,17 +64,19 @@ def _outputs(s: Side, cfg: Config):
     blue_ok = (nb >= 3 if cfg.blue_at_least3 else nb == 3) \
         and "BBB" not in "".join(q)
     d_out = s.dfn * 2 if (pair and c == G) else s.dfn         # 双绿: 当轮防御翻倍
+    pierce = False
     if pair and c == R:
         a_out = s.atk * 2                                     # 双红: 当轮攻击翻倍
     elif pair and c == G:
         a_out = s.dfn                                         # 双绿: 当轮攻击=防御力属性
     elif blue_ok:
         a_out = s.cre                                         # 三蓝: 当轮攻击=创意力
+        pierce = True
     elif c == R:
         a_out = s.atk                                         # 单红: 普通攻击
     else:
         a_out = s.atk if cfg.attack_model == "always" else 0  # 单绿/单蓝: 不攻击(默认)
-    return a_out, d_out
+    return a_out, d_out, pierce
 
 
 def step(a: Side, b: Side, ca: str, cb: str, cfg: Config):
@@ -79,16 +87,22 @@ def step(a: Side, b: Side, ca: str, cb: str, cfg: Config):
         b = replace(_upgraded(b, b.queue[0], cfg), queue=b.queue[1:])
     a = replace(a, queue=a.queue + (ca,))
     b = replace(b, queue=b.queue + (cb,))
-    a_out, a_def = _outputs(a, cfg)
-    b_out, b_def = _outputs(b, cfg)
-    da = max(0, a_out - b_def) if cfg.clamp_damage else a_out - b_def
-    db = max(0, b_out - a_def) if cfg.clamp_damage else b_out - a_def
+    a_out, a_def, a_pierce = _outputs(a, cfg)
+    b_out, b_def, b_pierce = _outputs(b, cfg)
+
+    def _dmg(out, pierce, d_out):
+        if pierce and cfg.blue_pierce:
+            return out                            # 三蓝穿透: 无视对方防御
+        return max(0, out - d_out) if cfg.clamp_damage else out - d_out
+
+    da = _dmg(a_out, a_pierce, b_def)             # a 对 b 的伤害
+    db = _dmg(b_out, b_pierce, a_def)             # b 对 a 的伤害
     return replace(a, hp=a.hp - db), replace(b, hp=b.hp - da), da, db
 
 
 def play_game(pa, pb, cfg=Config(), record=False, cap=None):
     """完整对局。返回 (1=A胜 / 2=B胜 / 0=平, log)。"""
-    a = b = START
+    a = b = start(cfg)
     log = []
     for rd in range(1, (cap or cfg.max_rounds) + 1):
         ca, cb = pa(a, b, rd), pb(b, a, rd)
@@ -219,9 +233,10 @@ def demo(cfg):
     print("① 点名对局：蓝红节奏(A: BR) vs 红红绿(B: RRG) —— 逐回合（默认：按色行动）")
     w, log = play_game(pattern("BR"), pattern("RRG"), cfg, record=True)
     for rd, ca, cb, da, db, a, b in log:
-        ao, ado = _outputs(a, cfg)
-        bo, bdo = _outputs(b, cfg)
-        print(f"  r{rd:<2} A出{ca}(攻{ao}/防{ado}) B出{cb}(攻{bo}/防{bdo})"
+        ao, ado, ap = _outputs(a, cfg)
+        bo, bdo, bp = _outputs(b, cfg)
+        print(f"  r{rd:<2} A出{ca}(攻{ao}/防{ado}{'穿' if ap else ''})"
+              f" B出{cb}(攻{bo}/防{bdo}{'穿' if bp else ''})"
               f" | 伤害 A→B {da}, B→A {db} | A hp{a.hp} B hp{b.hp}"
               f" | A[攻{a.atk}防{a.dfn}创{a.cre}] B[攻{b.atk}防{b.dfn}创{b.cre}]")
     print(f"  结果: {'平局' if w == 0 else ('A(蓝红)' if w == 1 else 'B(红红绿)') + '方胜'}"
