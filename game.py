@@ -36,6 +36,7 @@ class Config:
     cap_atk: int = 10               # 属性上限（作者设定，一般达不到）
     cap_dfn: int = 10
     cap_cre: int = 10
+    cre_upgrade_every: int = 1      # 创意力升级所需蓝色弹出数（2 = 每2个蓝弹出才+1）
 
 
 # ------------------------------------------------------------------ 状态
@@ -46,6 +47,7 @@ class Side:
     dfn: int
     cre: int
     queue: tuple                    # (最旧, ..., 最新)，长度 ≤ 5
+    cre_pend: int = 0               # 创意升级累积计数（cre_upgrade_every > 1 时使用）
 
 def start(cfg: Config | None = None) -> Side:
     c = cfg or Config()
@@ -56,6 +58,15 @@ START = start()                     # 兼容旧脚本：创意力=2 的基线起
 
 def _upgraded(s: Side, c: str, cfg: Config) -> Side:
     k = ATTR[c]
+    if k == "cre" and cfg.cre_upgrade_every > 1:
+        # 创意力：累积 N 个蓝色弹出才 +1（红绿不受影响）
+        if s.cre >= cfg.cap_cre:
+            return s
+        pend = s.cre_pend + 1
+        if pend < cfg.cre_upgrade_every:
+            return replace(s, cre_pend=pend)
+        return replace(s, cre=min(cfg.cap_cre, s.cre + cfg.upgrade_delta),
+                       cre_pend=pend - cfg.cre_upgrade_every)
     cap = cfg.cap_atk if k == "atk" else (cfg.cap_dfn if k == "dfn" else cfg.cap_cre)
     v = min(cap, getattr(s, k) + cfg.upgrade_delta)
     return replace(s, **{k: v})
