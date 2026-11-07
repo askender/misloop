@@ -26,11 +26,13 @@ RES = {1: "胜", 2: "负", 0: "平"}
 class Config:
     attack_model: str = "color"     # color=按色行动(打绿/蓝当轮不攻击) | always=每轮都以攻击力为基础
     blue_at_least3: bool = False    # False: 恰好3个蓝(已确认); True: ≥3
+    blue_need_full5: bool = True    # True: 三蓝须满5格窗口(作者确认); False: 早期按已有格数
     upgrade_delta: int = 1          # 弹出旧色: 对应属性 +delta（属性唯一成长途径）
     clamp_damage: bool = True       # 伤害 = max(0, 对方输出攻击-己方输出防御)
     max_rounds: int = 400
     cre_start: int = 2              # v2实验: 创意力初始值
     blue_pierce: bool = False       # v2实验: 三蓝攻击是否无视防御（穿透）
+    hp_start: int = 20              # v2实验: 初始生命
 
 
 # ------------------------------------------------------------------ 状态
@@ -44,7 +46,7 @@ class Side:
 
 def start(cfg: Config | None = None) -> Side:
     c = cfg or Config()
-    return Side(hp=20, atk=1, dfn=1, cre=c.cre_start, queue=())
+    return Side(hp=c.hp_start, atk=1, dfn=1, cre=c.cre_start, queue=())
 
 START = start()                     # 兼容旧脚本：创意力=2 的基线起始态
 
@@ -61,7 +63,8 @@ def _outputs(s: Side, cfg: Config):
     triple = len(q) >= 3 and q[-3] == q[-2] == q[-1]          # 三连同色 → 封锁连击
     pair = len(q) >= 2 and q[-2] == q[-1] and not triple
     nb = q.count(B)
-    blue_ok = (nb >= 3 if cfg.blue_at_least3 else nb == 3) \
+    full = len(q) == 5 if cfg.blue_need_full5 else True
+    blue_ok = full and (nb >= 3 if cfg.blue_at_least3 else nb == 3) \
         and "BBB" not in "".join(q)
     d_out = s.dfn * 2 if (pair and c == G) else s.dfn         # 双绿: 当轮防御翻倍
     pierce = False
