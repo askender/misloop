@@ -33,6 +33,9 @@ class Config:
     cre_start: int = 2              # v2实验: 创意力初始值
     blue_pierce: bool = False       # v2实验: 三蓝攻击是否无视防御（穿透）
     hp_start: int = 20              # v2实验: 初始生命
+    cap_atk: int = 10               # 属性上限（作者设定，一般达不到）
+    cap_dfn: int = 10
+    cap_cre: int = 10
 
 
 # ------------------------------------------------------------------ 状态
@@ -53,7 +56,9 @@ START = start()                     # 兼容旧脚本：创意力=2 的基线起
 
 def _upgraded(s: Side, c: str, cfg: Config) -> Side:
     k = ATTR[c]
-    return replace(s, **{k: getattr(s, k) + cfg.upgrade_delta})
+    cap = cfg.cap_atk if k == "atk" else (cfg.cap_dfn if k == "dfn" else cfg.cap_cre)
+    v = min(cap, getattr(s, k) + cfg.upgrade_delta)
+    return replace(s, **{k: v})
 
 
 def _outputs(s: Side, cfg: Config):
