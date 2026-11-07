@@ -25,6 +25,7 @@ RES = {1: "胜", 2: "负", 0: "平"}
 @dataclass(frozen=True)
 class Config:
     attack_model: str = "color"     # color=按色行动(打绿/蓝当轮不攻击) | always=每轮都以攻击力为基础
+    defense_green_only: bool = True # True=只有打绿才有防御(作者确认); False=防御常驻(旧默认)
     blue_at_least3: bool = False    # False: 恰好3个蓝(已确认); True: ≥3
     blue_need_full5: bool = True    # True: 三蓝须满5格窗口(作者确认); False: 早期按已有格数
     upgrade_delta: int = 1          # 弹出旧色: 对应属性 +delta（属性唯一成长途径）
@@ -83,6 +84,8 @@ def _outputs(s: Side, cfg: Config):
     blue_ok = full and (nb >= 3 if cfg.blue_at_least3 else nb == 3) \
         and "BBB" not in "".join(q)
     d_out = s.dfn * 2 if (pair and c == G) else s.dfn         # 双绿: 当轮防御翻倍
+    if c != G and cfg.defense_green_only:
+        d_out = 0                                             # 打红/蓝当轮无防御（作者确认）
     pierce = False
     if pair and c == R:
         a_out = s.atk * 2                                     # 双红: 当轮攻击翻倍
