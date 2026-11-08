@@ -16,6 +16,7 @@ AI 决策原则——**只在必要时才随机**：
   python3 cycle_vs_ai.py RGG -n 8 --seed 3   # 打 8 局（并列/已定局处 AI 会随机变化）
 """
 import argparse
+import json
 import random
 import sys
 
@@ -44,16 +45,29 @@ def main():
                     help="固定循环的座位（AI 坐另一侧）")
     ap.add_argument("--seed", type=int, default=None, help="随机种子（可复现）")
     ap.add_argument("-q", "--quiet", action="store_true", help="只显示结果，不逐回合展示")
+    ap.add_argument("--exploit", action="store_true",
+                    help="AI 查表模式：读取克制序列表（counters.json），对任意 ≤5 固定循环执行双座 2-0 必胜克制")
     args = ap.parse_args()
 
     seq = parse_seq(args.seq)
     rng = random.Random(args.seed)
 
+    counters = None
+    if args.exploit:
+        try:
+            with open("counters.json") as f:
+                counters = json.load(f)
+        except FileNotFoundError:
+            raise SystemExit("未找到 counters.json——先用生成脚本构建，或去掉 --exploit 用搜索模式")
+        if seq not in counters:
+            raise SystemExit(f"{seq} 不在克制表中（表覆盖 ≤5 周期套路）——请用 ≤5 的序列")
+
     cfg = gm.Config(hp_start=args.hp)
     fixed = gm.pattern(seq)
     fixed_at_a = (args.seat == "A")
     ai_at_a = not fixed_at_a
-    ai_tag = f"AI(d{args.depth})"
+    ai_tag = ("AI(查表克制)" if args.exploit else
+              f"AI(d{args.depth}{',±' + str(args.tol) if args.tol else ''}{',ε' + str(args.eps) if args.eps else ''})")
     print(f"固定循环={seq}（坐{args.seat}位）  {ai_tag}（坐{'B' if fixed_at_a else 'A'}位）  血量={args.hp}  规则=v3.4")
 
     memo = {}
@@ -87,7 +101,10 @@ def main():
         return v
 
     def ai_move(sa, sb, rd):
-        """AI 的一手：原则化决策——只在必要时随机。"""
+        """AI 的一手：查表模式执行克制序列；否则原则化 max-min 搜索。"""
+        if counters is not None:
+            cs = counters[seq]
+            return cs[(rd - 1) % len(cs)]
         vals = {}
         for cx in COLORS:
             worst = None
