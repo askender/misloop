@@ -45,6 +45,7 @@ class Config:
     blue_fire_defense: bool = False # 蓝加强候选: 三蓝触发回合保留防御 = 防御力
     rgb_min_attack: bool = False    # 追赶规则: 最近三块为三异色 → 攻击 = min(攻,防,创)
     rgb_max_mode: bool = False      # 诊断对照: 三异色 → 攻击 = max(攻,防,创)
+    rgb_median_mode: bool = False   # 追赶规则v2: 三异色 → 攻击 = 中位数(攻,防,创)
     gg_sum_mode: bool = False       # 方向A变体: 双绿当轮攻击 = 防御力+攻击力+创意力
 
 
@@ -101,8 +102,15 @@ def _outputs(s: Side, cfg: Config):
     if c != G and cfg.defense_green_only:
         d_out = 0                                             # 打红/蓝当轮无防御（作者确认）
     pierce = False
-    if len(q) >= 3 and len({q[-3], q[-2], q[-1]}) == 3 and (cfg.rgb_min_attack or cfg.rgb_max_mode):
-        a_out = (min if cfg.rgb_min_attack else max)(s.atk, s.dfn, s.cre)   # 三异色: min=追赶提案 / max=诊断对照
+    if len(q) >= 3 and len({q[-3], q[-2], q[-1]}) == 3 and \
+            (cfg.rgb_min_attack or cfg.rgb_max_mode or cfg.rgb_median_mode):
+        st3 = sorted((s.atk, s.dfn, s.cre))
+        if cfg.rgb_min_attack:
+            a_out = st3[0]                                    # 追赶规则: min
+        elif cfg.rgb_max_mode:
+            a_out = st3[2]                                    # 诊断对照: max
+        else:
+            a_out = st3[1]                                    # 追赶规则v2: 中位数
     elif pair and c == R:
         a_out = s.atk * 2                                     # 双红: 当轮攻击翻倍
     elif pair and c == G:
