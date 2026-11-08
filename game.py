@@ -28,8 +28,8 @@ class Config:
     defense_green_only: bool = True # True=只有打绿才有防御(作者确认); False=防御常驻(旧默认)
     blue_at_least3: bool = False    # False: 恰好3个蓝(已确认); True: ≥3
     blue_need_full5: bool = True    # True: 三蓝须满5格窗口(作者确认); False: 早期按已有格数
-    blue_need_current: bool = True  # v3削弱: 仅当本轮打出蓝色才可触发三蓝攻击
-    blue_need_3colors: bool = True  # v3削弱: 5窗须同时含红绿蓝三色
+    blue_need_current: bool = True  # v3.1-lite: 仅当本轮打出蓝色才可触发三蓝攻击（作者确认）
+    blue_need_3colors: bool = False # v3.1-lite 默认关闭（全四条件版会歼灭蓝主色，见 RULES.md §19）
     upgrade_delta: int = 1          # 弹出旧色: 对应属性 +delta（属性唯一成长途径）
     clamp_damage: bool = True       # 伤害 = max(0, 对方输出攻击-己方输出防御)
     max_rounds: int = 400
