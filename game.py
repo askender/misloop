@@ -38,6 +38,8 @@ class Config:
     cap_dfn: int = 10
     cap_cre: int = 10
     cre_upgrade_every: int = 1      # 创意力升级所需蓝色弹出数（2 = 每2个蓝弹出才+1）
+    gg_bonus_k: int = 0             # 方向A: 双绿当轮攻击 = 防御力 + k（0 = v2 现状）
+    gg_sum_mode: bool = False       # 方向A变体: 双绿当轮攻击 = 防御力+攻击力+创意力
 
 
 # ------------------------------------------------------------------ 状态
@@ -92,7 +94,10 @@ def _outputs(s: Side, cfg: Config):
     if pair and c == R:
         a_out = s.atk * 2                                     # 双红: 当轮攻击翻倍
     elif pair and c == G:
-        a_out = s.dfn                                         # 双绿: 当轮攻击=防御力属性
+        if cfg.gg_sum_mode:
+            a_out = s.dfn + s.atk + s.cre                     # 三属性求和反击
+        else:
+            a_out = s.dfn + cfg.gg_bonus_k                    # 防御力 + k
     elif blue_ok:
         a_out = s.cre                                         # 三蓝: 当轮攻击=创意力
         pierce = True
