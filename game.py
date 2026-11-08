@@ -42,6 +42,7 @@ class Config:
     cre_upgrade_every: int = 1      # 创意力升级所需蓝色弹出数（2 = 每2个蓝弹出才+1）
     gg_bonus_k: int = 1             # v3: 双绿当轮攻击 = 防御力 + k（v2 为 0）
     gg_plus_atk: bool = False       # 方向A变体: 双绿当轮攻击 = 防御力 + 攻击力
+    blue_fire_defense: bool = False # 蓝加强候选: 三蓝触发回合保留防御 = 防御力
     gg_sum_mode: bool = False       # 方向A变体: 双绿当轮攻击 = 防御力+攻击力+创意力
 
 
@@ -110,6 +111,8 @@ def _outputs(s: Side, cfg: Config):
     elif blue_ok:
         a_out = s.cre                                         # 三蓝: 当轮攻击=创意力
         pierce = True
+        if cfg.blue_fire_defense:
+            d_out = max(d_out, s.dfn)                         # 蓝加强候选: 触发回合保留防御
     elif c == R:
         a_out = s.atk                                         # 单红: 普通攻击
     else:
@@ -184,11 +187,13 @@ def eval_for(a: Side, b: Side) -> float:
             + 0.2 * (a.cre - b.cre))
 
 
-def greedy_policy(cfg: Config):
-    """1 步贪心：假设对手任意应对，取最坏情况下评估最好的出牌。"""
+def greedy_policy(cfg: Config, actions=None):
+    """1 步贪心：假设对手任意应对，取最坏情况下评估最好的出牌。actions 可限制己方选择。"""
+    acts = tuple(actions) if actions else COLORS
+
     def pol(my, opp, rd):
         best, bv = None, None
-        for cx in COLORS:
+        for cx in acts:
             v = min(eval_for(*step(my, opp, cx, cy, cfg)[:2]) for cy in COLORS)
             if bv is None or v > bv:
                 best, bv = cx, v
@@ -196,8 +201,10 @@ def greedy_policy(cfg: Config):
     return pol
 
 
-def minimax_policy(depth=4, cfg=Config()):
-    """同时出牌的保守搜索：V(s)=max_cx min_cy V(child)，叶子用 eval_for。"""
+def minimax_policy(depth=4, cfg=Config(), actions=None):
+    """同时出牌的保守搜索：V(s)=max_cx min_cy V(child)，叶子用 eval_for。
+    actions 可限制己方根节点的选择（用于模拟"只会两种颜色"的应变者）。"""
+    acts = tuple(actions) if actions else COLORS
     memo = {}
 
     def value(x: Side, y: Side, d: int) -> float:     # 恒为 x 的视角
@@ -222,7 +229,7 @@ def minimax_policy(depth=4, cfg=Config()):
 
     def pol(my, opp, rd):
         best, bv = None, None
-        for cx in COLORS:
+        for cx in acts:
             worst = min(value(*step(my, opp, cx, cy, cfg)[:2], depth - 1)
                         for cy in COLORS)
             if bv is None or worst > bv:
