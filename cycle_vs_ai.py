@@ -66,8 +66,7 @@ def main():
     fixed = gm.pattern(seq)
     fixed_at_a = (args.seat == "A")
     ai_at_a = not fixed_at_a
-    ai_tag = ("AI(查表克制)" if args.exploit else
-              f"AI(d{args.depth}{',±' + str(args.tol) if args.tol else ''}{',ε' + str(args.eps) if args.eps else ''})")
+    ai_tag = "AI(查表克制)" if args.exploit else f"AI(d{args.depth})"
     print(f"固定循环={seq}（坐{args.seat}位）  {ai_tag}（坐{'B' if fixed_at_a else 'A'}位）  血量={args.hp}  规则=v3.4")
 
     memo = {}
