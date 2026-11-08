@@ -77,8 +77,10 @@ def _outputs(s: Side, cfg: Config):
     """打完本轮颜色后，计算 (当轮输出攻击, 当轮输出防御, 是否穿透)。不修改任何属性。"""
     q = s.queue
     c = q[-1]
-    triple = len(q) >= 3 and q[-3] == q[-2] == q[-1]          # 三连同色 → 封锁连击
-    pair = len(q) >= 2 and q[-2] == q[-1] and not triple
+    if len(q) >= 3 and q[-3] == q[-2] == q[-1]:
+        # 三连同色封锁（作者确认）：本轮完全无效——无攻击、无防御、无连击
+        return 0, 0, False
+    pair = len(q) >= 2 and q[-2] == q[-1]
     nb = q.count(B)
     full = len(q) == 5 if cfg.blue_need_full5 else True
     blue_ok = full and (nb >= 3 if cfg.blue_at_least3 else nb == 3) \
