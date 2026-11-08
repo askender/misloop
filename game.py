@@ -33,7 +33,7 @@ class Config:
     upgrade_delta: int = 1          # 弹出旧色: 对应属性 +delta（属性唯一成长途径）
     clamp_damage: bool = True       # 伤害 = max(0, 对方输出攻击-己方输出防御)
     max_rounds: int = 400
-    cre_start: int = 3              # v3.2: 创意力初始值（v2 为 2；在 v3.1-lite 削弱栈下 cre=3 为平衡甜点）
+    cre_start: int = 4              # v3.4: 创意力初始值（v3.3 为 3；rr_bonus 后 cre=4 为三色最均衡点）
     blue_pierce: bool = False       # v2实验: 三蓝攻击是否无视防御（穿透）
     hp_start: int = 20              # v2实验: 初始生命
     cap_atk: int = 10               # 属性上限（作者设定，一般达不到）
