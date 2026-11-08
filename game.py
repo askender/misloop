@@ -46,6 +46,8 @@ class Config:
     rgb_min_attack: bool = False    # 追赶规则: 最近三块为三异色 → 攻击 = min(攻,防,创)
     rgb_max_mode: bool = False      # 诊断对照: 三异色 → 攻击 = max(攻,防,创)
     rgb_median_mode: bool = False   # 追赶规则v2: 三异色 → 攻击 = 中位数(攻,防,创)
+    blue_cooldown: int = 0          # 蓝削弱: 三蓝触发后 K 回合内不再触发（0 = 关）
+    rr_bonus: int = 1               # v3.3: 双红当轮攻击 = 2×攻 + rr_bonus（v3.2 为 0）
     gg_sum_mode: bool = False       # 方向A变体: 双绿当轮攻击 = 防御力+攻击力+创意力
 
 
@@ -58,6 +60,7 @@ class Side:
     cre: int
     queue: tuple                    # (最旧, ..., 最新)，长度 ≤ 5
     cre_pend: int = 0               # 创意升级累积计数（cre_upgrade_every > 1 时使用）
+    bcool: int = 0                  # 三蓝触发冷却剩余回合数（blue_cooldown > 0 时使用）
 
 def start(cfg: Config | None = None) -> Side:
     c = cfg or Config()
@@ -94,6 +97,8 @@ def _outputs(s: Side, cfg: Config):
     full = len(q) == 5 if cfg.blue_need_full5 else True
     blue_ok = full and (nb >= 3 if cfg.blue_at_least3 else nb == 3) \
         and "BBB" not in "".join(q)
+    if cfg.blue_cooldown > 0 and s.bcool > 0:
+        blue_ok = False                                     # 冷却中不可触发
     if cfg.blue_need_current and c != B:
         blue_ok = False                                     # 仅本轮为蓝才触发（作者确认）
     if cfg.blue_need_3colors and not ("R" in q and "G" in q and "B" in q):
@@ -112,7 +117,7 @@ def _outputs(s: Side, cfg: Config):
         else:
             a_out = st3[1]                                    # 追赶规则v2: 中位数
     elif pair and c == R:
-        a_out = s.atk * 2                                     # 双红: 当轮攻击翻倍
+        a_out = s.atk * 2 + cfg.rr_bonus                      # 双红: 当轮攻击翻倍(+红加强)
     elif pair and c == G:
         if cfg.gg_sum_mode:
             a_out = s.dfn + s.atk + s.cre                     # 三属性求和反击
@@ -150,6 +155,11 @@ def step(a: Side, b: Side, ca: str, cb: str, cfg: Config):
 
     da = _dmg(a_out, a_pierce, b_def)             # a 对 b 的伤害
     db = _dmg(b_out, b_pierce, a_def)             # b 对 a 的伤害
+    # 三蓝触发冷却更新：触发 → 进入冷却；否则递减
+    na_cool = cfg.blue_cooldown if a_pierce else max(0, a.bcool - 1)
+    nb_cool = cfg.blue_cooldown if b_pierce else max(0, b.bcool - 1)
+    a = replace(a, bcool=na_cool)
+    b = replace(b, bcool=nb_cool)
     return replace(a, hp=a.hp - db), replace(b, hp=b.hp - da), da, db
 
 
