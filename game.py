@@ -38,7 +38,7 @@ class Config:
     cap_dfn: int = 10
     cap_cre: int = 10
     cre_upgrade_every: int = 1      # 创意力升级所需蓝色弹出数（2 = 每2个蓝弹出才+1）
-    gg_bonus_k: int = 0             # 方向A: 双绿当轮攻击 = 防御力 + k（0 = v2 现状）
+    gg_bonus_k: int = 1             # v3: 双绿当轮攻击 = 防御力 + k（v2 为 0）
     gg_sum_mode: bool = False       # 方向A变体: 双绿当轮攻击 = 防御力+攻击力+创意力
 
 
