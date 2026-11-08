@@ -112,7 +112,7 @@ def br(sa, sb, rd, turn, ca, me):
 
 
 def main():
-    print(f"外部采样 CFR：开局 {ROUNDS} 轮子博弈（cre=2, cap10, 绿限定防御），叶子 = 评估函数截断")
+    print(f"外部采样 CFR：开局 {ROUNDS} 轮子博弈（cre={cfg.cre_start}, 上限{cfg.cap_cre}, 绿限定防御），叶子 = 评估函数截断")
     print(f"迭代 {ITERS} 次…")
     st = start(cfg)
     I_A = (st, st, 1, 0)
