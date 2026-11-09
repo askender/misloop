@@ -242,6 +242,69 @@ class SmartAIBot:
         return my_c, f"  [执行:{self.cur_cand} 预测:{cur_sim[4]} 差{cur_sim[1]:+d}]"
 
 
+class SelfDualBot:
+    """不读对手循环的自身双色发展 bot，固定坐 seat B。
+
+    opening/develop: 前 develop 手按强双色循环发育（只走前缀，不重复到 develop
+    之外）；之后每个决策层都只能用 colors 中的两色做 max-min 应变，对手三色全开。
+    没有对手历史、韵律识别、先知候选集或可达性执行器——只利用当前公开状态。
+    """
+
+    def __init__(self, cfg, colors="GR", depth=3, opening="", develop=0):
+        colors = "".join(c for c in COLORS if c in set(colors))
+        if len(colors) != 2:
+            raise ValueError(f"SelfDualBot 需要恰好两种颜色: {colors!r}")
+        if opening and any(c not in colors for c in opening):
+            raise ValueError(f"开局 {opening!r} 与双色集 {colors!r} 不一致")
+        if develop and not opening:
+            raise ValueError("develop>0 时必须提供 opening")
+        if depth < 1 or develop < 0:
+            raise ValueError("需要 depth>=1 且 develop>=0")
+        self.cfg = cfg
+        self.colors = colors
+        self.depth = depth
+        self.opening = opening
+        self.develop = develop
+        self.reset()
+
+    def reset(self):
+        self.memo = {}
+        self.my_hist = ""
+
+    def _value(self, me, opp, d):
+        if me.hp <= 0 or opp.hp <= 0:
+            if me.hp <= 0 and opp.hp <= 0:
+                return 0.0 if me.hp == opp.hp else (gm.BIG if me.hp > opp.hp else -gm.BIG)
+            return -gm.BIG if me.hp <= 0 else gm.BIG
+        if d == 0:
+            return gm.eval_for(me, opp)
+        key = (me, opp, d)
+        v = self.memo.get(key)
+        if v is None:
+            v = max(min(self._value(*gm.step(me, opp, cx, cy, self.cfg)[:2], d - 1)
+                        for cy in COLORS)
+                    for cx in self.colors)
+            self.memo[key] = v
+        return v
+
+    def act(self, my_side, opp_side, rd):
+        if self.opening and rd <= self.develop:
+            cb = self.opening[(rd - 1) % len(self.opening)]
+            info = f"  [自身发育:{self.opening} {rd}/{self.develop}]"
+        else:
+            best_c, best_v = None, None
+            for cb in self.colors:
+                worst = min(self._value(*gm.step(my_side, opp_side, cb, ca, self.cfg)[:2],
+                                        self.depth - 1)
+                            for ca in COLORS)
+                if best_v is None or worst > best_v:
+                    best_c, best_v = cb, worst
+            cb = best_c
+            info = f"  [双色{self.colors} d{self.depth}应变→{cb}]"
+        self.my_hist += cb
+        return cb, info
+
+
 def main():
     ap = argparse.ArgumentParser(
         description="工具⑤ 最强智能模式 v2（v3.4 规则）——韵律识别/先知候选集 + 可达性精确执行器。",

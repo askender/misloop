@@ -1,0 +1,141 @@
+{
+  "rl_dqn_league": [
+    {
+      "opponent": "cycle:BG",
+      "sampled": {
+        "w": 3,
+        "d": 3,
+        "l": 94,
+        "margin": -7.97
+      }
+    },
+    {
+      "opponent": "cycle:RRRB",
+      "sampled": {
+        "w": 8,
+        "d": 0,
+        "l": 92,
+        "margin": -2.54
+      }
+    },
+    {
+      "opponent": "dual:BG:d3",
+      "sampled": {
+        "w": 65,
+        "d": 3,
+        "l": 32,
+        "margin": 3.34
+      }
+    },
+    {
+      "opponent": "dual:GR:d4",
+      "sampled": {
+        "w": 3,
+        "d": 0,
+        "l": 97,
+        "margin": -3.59
+      }
+    },
+    {
+      "opponent": "develop:BBGG:5:d3",
+      "sampled": {
+        "w": 1,
+        "d": 1,
+        "l": 98,
+        "margin": -9.22
+      }
+    },
+    {
+      "opponent": "develop:RRGG:5:d3",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -11.88
+      }
+    },
+    {
+      "opponent": "develop:BGGB:5:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -9.2
+      }
+    }
+  ],
+  "rl_dqn_mix_ft": [
+    {
+      "opponent": "cycle:RRGG",
+      "sampled": {
+        "w": 3,
+        "d": 0,
+        "l": 97,
+        "margin": -3.28
+      }
+    },
+    {
+      "opponent": "cycle:GRRRG",
+      "sampled": {
+        "w": 2,
+        "d": 1,
+        "l": 97,
+        "margin": -5.65
+      }
+    },
+    {
+      "opponent": "dual:BG:d3",
+      "sampled": {
+        "w": 75,
+        "d": 1,
+        "l": 24,
+        "margin": 5.73
+      }
+    },
+    {
+      "opponent": "dual:GR:d4",
+      "sampled": {
+        "w": 4,
+        "d": 0,
+        "l": 96,
+        "margin": -4.33
+      }
+    },
+    {
+      "opponent": "develop:BBGG:5:d3",
+      "sampled": {
+        "w": 78,
+        "d": 3,
+        "l": 19,
+        "margin": 11.94
+      }
+    },
+    {
+      "opponent": "develop:GGRR:5:d3",
+      "sampled": {
+        "w": 6,
+        "d": 0,
+        "l": 94,
+        "margin": -6.44
+      }
+    },
+    {
+      "opponent": "develop:RRG:5:d3",
+      "sampled": {
+        "w": 5,
+        "d": 1,
+        "l": 94,
+        "margin": -6.97
+      }
+    },
+    {
+      "opponent": "develop:RRGG:5:d3",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -7.5
+      }
+    }
+  ]
+}

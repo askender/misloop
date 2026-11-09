@@ -26,6 +26,11 @@
   "smart_detect" smartAI 纯识别（无先知）
   "cycle:<seq>"  固定循环
   "random"       均匀随机
+  "dual:BG:d3"   纯双色 max-min（自己的每个决策层限 BG，不读对手历史）
+  "develop:BBGG:5:d3"
+                 前 5 手按 BBGG 发育，之后切 BG 双色 max-min
+  "mix"          原 9 对手池，每局随机抽一个
+  "league"       28 对手对抗训练池（原池 + 已知固定循环/双色克星）
 """
 import numpy as np
 
@@ -38,7 +43,7 @@ except ImportError:                            # 无 gymnasium 时保留同风�
 
 import game as gm
 from game import COLORS
-from smart_ai import SmartAIBot
+from smart_ai import SmartAIBot, SelfDualBot
 
 IDX = {c: i for i, c in enumerate(COLORS)}     # R→0, G→1, B→2
 OBS_DIM = 4 + 20 + 4 + 20 + 1                  # 49
@@ -111,6 +116,23 @@ class SmartAIPolicy:
         self.bot.observe(agent_move, rd)
 
 
+class SelfDualPolicy:
+    """自身双色发展（seat B），不使用任何对手历史或循环识别。"""
+
+    def __init__(self, cfg, colors="GR", depth=3, opening="", develop=0):
+        self.bot = SelfDualBot(cfg, colors=colors, depth=depth,
+                               opening=opening, develop=develop)
+
+    def reset(self):
+        self.bot.reset()
+
+    def act(self, a_state, b_state, rd):
+        return self.bot.act(b_state, a_state, rd)[0]
+
+    def observe(self, agent_move, rd):
+        pass
+
+
 def make_opponent(name, cfg, seed=None):
     """按名称构造 seat B 对手。"""
     if name == "random":
@@ -125,12 +147,32 @@ def make_opponent(name, cfg, seed=None):
         return pol
     if name.startswith("cycle:"):
         return FixedCyclePolicy(name[6:])
+    if name.startswith("dual:"):
+        # dual:GR:d3 —— 纯双色应变，无开局固定发育
+        _, colors, depth = name.split(":")
+        return SelfDualPolicy(cfg, colors=colors, depth=int(depth[1:]))
+    if name.startswith("develop:"):
+        # develop:BBGG:5:d3 —— 前 5 手强模式发育，之后双色应变
+        _, opening, develop, depth = name.split(":")
+        colors = "".join(c for c in COLORS if c in set(opening))
+        return SelfDualPolicy(cfg, colors=colors, depth=int(depth[1:]),
+                              opening=opening, develop=int(develop))
     raise ValueError(f"未知对手: {name}")
 
 
 MIX_POOL = ["smart", "smart_detect", "d2",
             "cycle:BBGG", "cycle:RRG", "cycle:GGRR",
             "cycle:BBRR", "cycle:BRRB", "random"]
+
+# 对抗训练扩展池：原 9 个 + §36 找出的代表性固定循环克星与双色应变克星。
+# 每个对手仍按局等概率抽签；用于检验"把能赢 RL 的加进去"是否带来全场泛化。
+LEAGUE_POOL = MIX_POOL + [
+    "cycle:RRGR", "cycle:RRBB", "cycle:RRRRG", "cycle:RBBR",
+    "cycle:GBBGB", "cycle:GGB", "cycle:RRGRG", "cycle:BGBGB",
+    "cycle:GBRBB", "cycle:RRGGB", "cycle:BBRRB", "cycle:BRBGB",
+    "dual:BG:d2", "dual:BG:d3", "dual:GR:d3", "dual:GR:d4", "dual:BR:d3",
+    "develop:BBGG:5:d3", "develop:GBBGB:5:d3",
+]
 
 
 def make_opponent_mixed(pool, cfg, rng):
@@ -158,8 +200,10 @@ class _BaseEnv:
         self._rng = np.random.default_rng(seed)
 
     def _make_opp(self):
-        if self.opponent_name == "mix":              # 每局抽一个对手
+        if self.opponent_name == "mix":              # 原 9 对手混合池
             return make_opponent_mixed(MIX_POOL, self.cfg, self._rng)
+        if self.opponent_name == "league":           # 加入已知克星的对抗训练池
+            return make_opponent_mixed(LEAGUE_POOL, self.cfg, self._rng)
         return make_opponent(self.opponent_name, self.cfg,
                              None if self._seed is None else int(self._rng.integers(1 << 31)))
 

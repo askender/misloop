@@ -78,22 +78,26 @@ def train(args):
     env = BlockDuelEnv(opponent=args.opponent, hp=args.hp, seed=args.seed)
     eval_env = BlockDuelEnv(opponent=args.opponent, hp=args.hp, seed=args.seed + 999)
 
-    model = DQN(
-        "MlpPolicy", env,
-        learning_rate=3e-4,
-        buffer_size=300_000,
-        batch_size=256,
-        gamma=0.99,
-        train_freq=4,
-        gradient_steps=1,
-        target_update_interval=1_000,
-        exploration_fraction=0.25,
-        exploration_final_eps=0.05,
-        learning_starts=2_000,
-        policy_kwargs=dict(net_arch=[128, 128]),
-        seed=args.seed,
-        verbose=0,
-    )
+    if args.init:
+        model = DQN.load(args.init, env=env)        # 保留网络权重，经验池重新积累
+        print(f"从 {args.init}.zip 微调；新增训练 {args.steps} 步")
+    else:
+        model = DQN(
+            "MlpPolicy", env,
+            learning_rate=3e-4,
+            buffer_size=300_000,
+            batch_size=256,
+            gamma=0.99,
+            train_freq=4,
+            gradient_steps=1,
+            target_update_interval=1_000,
+            exploration_fraction=0.25,
+            exploration_final_eps=0.05,
+            learning_starts=2_000,
+            policy_kwargs=dict(net_arch=[128, 128]),
+            seed=args.seed,
+            verbose=0,
+        )
     cb = EvalCallback(eval_env, n_eval_episodes=20, eval_freq=max(args.steps // 10, 2000),
                       deterministic=True, warn=False)
     t0 = time.time()
@@ -109,14 +113,17 @@ def main():
         description="方块对决 RL（DQN）vs smartAI——gymnasium 接口。",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter)
     ap.add_argument("--opponent", default="smart",
-                    help="陪练: smart / smart_detect / d2 / cycle:<seq> / random / mix(每局抽签)")
+                    help="陪练: smart / smart_detect / d2 / cycle:<seq> / random / mix / league(扩展克星池)")
     ap.add_argument("--steps", type=int, default=150_000, help="训练步数")
     ap.add_argument("--hp", type=int, default=20)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out", default="rl_dqn_smart", help="模型保存名")
+    ap.add_argument("--init", default="", help="从已有模型继续微调（与 --load 互斥）")
     ap.add_argument("--load", default="", help="跳过训练, 评估已存模型")
     ap.add_argument("--games", type=int, default=100, help="评估局数/对手")
     args = ap.parse_args()
+    if args.init and args.load:
+        ap.error("--init（继续训练）与 --load（只评估）不能同时使用")
 
     if args.load:
         from stable_baselines3 import DQN

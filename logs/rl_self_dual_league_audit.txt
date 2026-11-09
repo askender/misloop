@@ -1,0 +1,57 @@
+强双色模式池（meta 前 40）: BBRR BBGG BRRB RRGG BGGB GGBB GGRR RBBR RRBB BRRBB BRBRB BBRRB GBBG RBBRB RGGR RRG RBRBB GRRG RRBBB BBGGB BGBGB BGGBB BBRBR RGG GGR RRGGR RGR BRBBR RGGRR GGRRG GBBGB GRG RRRG BBBGG RRRGG BBGBG GGRRR BGBBG GBGBB GRRRG
+  rl_dqn_league: 10/49, 34s
+  rl_dqn_league: 20/49, 42s
+  rl_dqn_league: 30/49, 53s
+  rl_dqn_league: 40/49, 63s
+
+== rl_dqn_league: 自身双色发展对手（按 RL 采样胜率升序）==
+  对手                       贪心W-D-L     采样W-D-L         RL胜率     HP差
+  develop:RRGG:5:d3        0-0-1      0-1-19          0%  -12.60
+  develop:RRGGR:5:d3       0-0-1      0-1-19          0%  -12.60
+  develop:BGGB:5:d3        0-0-1      0-0-20          0%   -9.45
+  develop:BGGBB:5:d3       0-0-1      0-0-20          0%   -9.45
+  develop:BBGBG:5:d3       0-0-1      0-0-20          0%   -7.00
+  develop:RRRG:5:d3        0-0-1      0-0-20          0%   -6.75
+  develop:BGBGB:5:d3       0-0-1      0-0-20          0%   -6.20
+  develop:RGR:5:d3         0-0-1      0-0-20          0%   -6.20
+  develop:RGG:5:d3         0-0-1      0-0-20          0%   -4.90
+  dual:GR:d4               0-0-1      0-0-20          0%   -4.55
+  develop:GGBB:5:d3        0-0-1      1-0-19          5%  -11.75
+  develop:BBGG:5:d3        0-0-1      1-0-19          5%   -9.55
+  develop:BBGGB:5:d3       0-0-1      1-0-19          5%   -9.55
+  dual:BR:d4               0-0-1      1-0-19          5%   -5.70
+  develop:RGGR:5:d3        0-0-1      1-0-19          5%   -4.10
+  develop:RGGRR:5:d3       0-0-1      1-0-19          5%   -4.10
+  develop:BBRBR:5:d3       0-1-0      1-13-6           5%   -1.80
+  develop:GGRR:5:d3        0-0-1      2-0-18         10%   -5.20
+  develop:GGRRG:5:d3       0-0-1      2-0-18         10%   -5.20
+  develop:BGBBG:5:d3       0-0-1      2-0-18         10%   -3.75
+  rl_dqn_mix_ft: 10/49, 33s
+  rl_dqn_mix_ft: 20/49, 40s
+  rl_dqn_mix_ft: 30/49, 48s
+  rl_dqn_mix_ft: 40/49, 57s
+
+== rl_dqn_mix_ft: 自身双色发展对手（按 RL 采样胜率升序）==
+  对手                       贪心W-D-L     采样W-D-L         RL胜率     HP差
+  develop:GGRR:5:d3        0-0-1      0-0-20          0%   -8.70
+  develop:GGRRG:5:d3       0-0-1      0-0-20          0%   -8.70
+  develop:RRG:5:d3         0-0-1      0-0-20          0%   -7.35
+  develop:BGBGB:5:d3       0-0-1      0-0-20          0%   -4.70
+  develop:BRRB:5:d3        0-0-1      0-0-20          0%   -4.35
+  develop:BRRBB:5:d3       0-0-1      0-0-20          0%   -4.35
+  develop:GGRRR:5:d3       0-0-1      0-0-20          0%   -4.35
+  dual:GR:d4               0-0-1      0-0-20          0%   -4.20
+  develop:RRRG:5:d3        0-0-1      0-0-20          0%   -4.00
+  develop:BGBBG:5:d3       0-0-1      0-0-20          0%   -3.80
+  develop:BGGB:5:d3        0-1-0      0-14-6           0%   -3.30
+  develop:BGGBB:5:d3       0-1-0      0-14-6           0%   -3.30
+  develop:BBGBG:5:d3       0-0-1      1-0-19          5%   -8.30
+  develop:RRGG:5:d3        0-0-1      1-0-19          5%   -8.25
+  develop:RRGGR:5:d3       0-0-1      1-0-19          5%   -8.25
+  dual:GR:d3               0-0-1      1-0-19          5%   -7.85
+  develop:RRRGG:5:d3       0-0-1      1-0-19          5%   -7.00
+  develop:GRRG:5:d3        0-0-1      1-0-19          5%   -4.60
+  develop:GGBB:5:d3        0-0-1      1-0-19          5%   -3.40
+  develop:RGGR:5:d3        0-0-1      2-0-18         10%   -7.05
+
+完整结果: logs/rl_self_dual_league_audit.json

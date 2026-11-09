@@ -1,0 +1,18 @@
+
+rl_dqn_league
+cycle:BG                  RL   3胜   3平  94负 HP-7.97
+cycle:RRRB                RL   8胜   0平  92负 HP-2.54
+dual:BG:d3                RL  65胜   3平  32负 HP+3.34
+dual:GR:d4                RL   3胜   0平  97负 HP-3.59
+develop:BBGG:5:d3         RL   1胜   1平  98负 HP-9.22
+develop:RRGG:5:d3         RL   1胜   0平  99负 HP-11.88
+develop:BGGB:5:d3         RL   0胜   0平 100负 HP-9.20
+
+rl_dqn_mix_ft
+cycle:RRGG                RL   3胜   0平  97负 HP-3.28
+cycle:GRRRG               RL   2胜   1平  97负 HP-5.65
+dual:BG:d3                RL  75胜   1平  24负 HP+5.73
+dual:GR:d4                RL   4胜   0平  96负 HP-4.33
+develop:BBGG:5:d3         RL  78胜   3平  19负 HP+11.94
+develop:GGRR:5:d3         RL   6胜   0平  94负 HP-6.44
+develop:RRG:5:d3          RL   5胜   1平  94负 HP-6.97

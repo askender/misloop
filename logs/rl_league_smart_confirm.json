@@ -1,0 +1,19 @@
+{
+  "games": 100,
+  "eps": 0.05,
+  "seed0": 90000,
+  "results": {
+    "rl_dqn_mix": {
+      "smart": {"w": 92, "d": 4, "l": 4, "margin": 22.97},
+      "smart_detect": {"w": 59, "d": 11, "l": 30, "margin": 7.82}
+    },
+    "rl_dqn_league": {
+      "smart": {"w": 42, "d": 33, "l": 25, "margin": 11.18},
+      "smart_detect": {"w": 45, "d": 24, "l": 31, "margin": 4.88}
+    },
+    "rl_dqn_mix_ft": {
+      "smart": {"w": 55, "d": 26, "l": 19, "margin": 13.76},
+      "smart_detect": {"w": 40, "d": 31, "l": 29, "margin": 4.75}
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "rl_dqn_smart": [
+    {
+      "opponent": "dual:BG:d2",
+      "sampled": {
+        "w": 4,
+        "d": 0,
+        "l": 96,
+        "margin": -12.08
+      }
+    },
+    {
+      "opponent": "dual:BG:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -11.15
+      }
+    },
+    {
+      "opponent": "dual:BG:d4",
+      "sampled": {
+        "w": 91,
+        "d": 0,
+        "l": 9,
+        "margin": 20.5
+      }
+    },
+    {
+      "opponent": "dual:GR:d3",
+      "sampled": {
+        "w": 3,
+        "d": 0,
+        "l": 97,
+        "margin": -11.69
+      }
+    },
+    {
+      "opponent": "dual:GR:d4",
+      "sampled": {
+        "w": 78,
+        "d": 0,
+        "l": 22,
+        "margin": 5.4
+      }
+    },
+    {
+      "opponent": "dual:BR:d2",
+      "sampled": {
+        "w": 3,
+        "d": 0,
+        "l": 97,
+        "margin": -11.32
+      }
+    },
+    {
+      "opponent": "dual:BR:d3",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -9.21
+      }
+    },
+    {
+      "opponent": "develop:BBGG:5:d3",
+      "sampled": {
+        "w": 2,
+        "d": 0,
+        "l": 98,
+        "margin": -4.9
+      }
+    },
+    {
+      "opponent": "develop:GBBGB:5:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -11.39
+      }
+    },
+    {
+      "opponent": "develop:RBBRB:5:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -15.13
+      }
+    },
+    {
+      "opponent": "develop:RRGG:5:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -15.19
+      }
+    }
+  ],
+  "rl_dqn_mix": [
+    {
+      "opponent": "dual:BG:d2",
+      "sampled": {
+        "w": 0,
+        "d": 1,
+        "l": 99,
+        "margin": -11.0
+      }
+    },
+    {
+      "opponent": "dual:BG:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -11.18
+      }
+    },
+    {
+      "opponent": "dual:BG:d4",
+      "sampled": {
+        "w": 92,
+        "d": 1,
+        "l": 7,
+        "margin": 9.63
+      }
+    },
+    {
+      "opponent": "dual:GR:d3",
+      "sampled": {
+        "w": 75,
+        "d": 0,
+        "l": 25,
+        "margin": 3.71
+      }
+    },
+    {
+      "opponent": "dual:GR:d4",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -4.79
+      }
+    },
+    {
+      "opponent": "dual:BR:d2",
+      "sampled": {
+        "w": 89,
+        "d": 0,
+        "l": 11,
+        "margin": 4.66
+      }
+    },
+    {
+      "opponent": "dual:BR:d3",
+      "sampled": {
+        "w": 83,
+        "d": 1,
+        "l": 16,
+        "margin": 4.92
+      }
+    },
+    {
+      "opponent": "develop:BBGG:5:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -7.38
+      }
+    },
+    {
+      "opponent": "develop:GBBGB:5:d3",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -11.53
+      }
+    },
+    {
+      "opponent": "develop:RBBRB:5:d3",
+      "sampled": {
+        "w": 7,
+        "d": 0,
+        "l": 93,
+        "margin": -2.16
+      }
+    },
+    {
+      "opponent": "develop:RRGG:5:d3",
+      "sampled": {
+        "w": 65,
+        "d": 0,
+        "l": 35,
+        "margin": 1.74
+      }
+    }
+  ]
+}

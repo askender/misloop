@@ -1,0 +1,246 @@
+{
+  "rl_dqn_smart": [
+    {
+      "seq": "RRGR",
+      "sampled": {
+        "w": 3,
+        "d": 0,
+        "l": 97,
+        "margin": -16.76,
+        "return": -1.778
+      }
+    },
+    {
+      "seq": "GRRRR",
+      "sampled": {
+        "w": 6,
+        "d": 1,
+        "l": 93,
+        "margin": -13.82,
+        "return": -1.561
+      }
+    },
+    {
+      "seq": "RRBB",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -17.51,
+        "return": -1.875
+      }
+    },
+    {
+      "seq": "RBBRB",
+      "sampled": {
+        "w": 3,
+        "d": 0,
+        "l": 97,
+        "margin": -14.77,
+        "return": -1.679
+      }
+    },
+    {
+      "seq": "RRGRG",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -14.43,
+        "return": -1.702
+      }
+    },
+    {
+      "seq": "GBRBB",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -14.23,
+        "return": -1.692
+      }
+    },
+    {
+      "seq": "GBBG",
+      "sampled": {
+        "w": 6,
+        "d": 0,
+        "l": 94,
+        "margin": -12.63,
+        "return": -1.512
+      }
+    },
+    {
+      "seq": "GRRRB",
+      "sampled": {
+        "w": 16,
+        "d": 0,
+        "l": 84,
+        "margin": -10.48,
+        "return": -1.204
+      }
+    },
+    {
+      "seq": "RRRRG",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -14.03,
+        "return": -1.701
+      }
+    },
+    {
+      "seq": "RRGGB",
+      "sampled": {
+        "w": 4,
+        "d": 0,
+        "l": 96,
+        "margin": -12.79,
+        "return": -1.559
+      }
+    },
+    {
+      "seq": "GRRGR",
+      "sampled": {
+        "w": 3,
+        "d": 2,
+        "l": 95,
+        "margin": -13.13,
+        "return": -1.576
+      }
+    },
+    {
+      "seq": "RBBR",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -13.42,
+        "return": -1.671
+      }
+    }
+  ],
+  "rl_dqn_mix": [
+    {
+      "seq": "GBBGB",
+      "sampled": {
+        "w": 0,
+        "d": 0,
+        "l": 100,
+        "margin": -13.09,
+        "return": -1.655
+      }
+    },
+    {
+      "seq": "GGB",
+      "sampled": {
+        "w": 14,
+        "d": 0,
+        "l": 86,
+        "margin": -9.27,
+        "return": -1.183
+      }
+    },
+    {
+      "seq": "GBBRB",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -9.88,
+        "return": -1.474
+      }
+    },
+    {
+      "seq": "RRGRG",
+      "sampled": {
+        "w": 0,
+        "d": 2,
+        "l": 98,
+        "margin": -9.46,
+        "return": -1.453
+      }
+    },
+    {
+      "seq": "RRGGB",
+      "sampled": {
+        "w": 6,
+        "d": 2,
+        "l": 92,
+        "margin": -7.59,
+        "return": -1.24
+      }
+    },
+    {
+      "seq": "GBRBB",
+      "sampled": {
+        "w": 2,
+        "d": 1,
+        "l": 97,
+        "margin": -7.38,
+        "return": -1.319
+      }
+    },
+    {
+      "seq": "BGBGB",
+      "sampled": {
+        "w": 0,
+        "d": 2,
+        "l": 98,
+        "margin": -7.15,
+        "return": -1.337
+      }
+    },
+    {
+      "seq": "BGBBG",
+      "sampled": {
+        "w": 2,
+        "d": 0,
+        "l": 98,
+        "margin": -6.63,
+        "return": -1.292
+      }
+    },
+    {
+      "seq": "BRBGB",
+      "sampled": {
+        "w": 1,
+        "d": 0,
+        "l": 99,
+        "margin": -7.26,
+        "return": -1.343
+      }
+    },
+    {
+      "seq": "BGBBR",
+      "sampled": {
+        "w": 3,
+        "d": 0,
+        "l": 97,
+        "margin": -5.0,
+        "return": -1.19
+      }
+    },
+    {
+      "seq": "BBRRB",
+      "sampled": {
+        "w": 4,
+        "d": 0,
+        "l": 96,
+        "margin": -4.99,
+        "return": -1.169
+      }
+    },
+    {
+      "seq": "RBRBB",
+      "sampled": {
+        "w": 1,
+        "d": 3,
+        "l": 96,
+        "margin": -4.04,
+        "return": -1.152
+      }
+    }
+  ]
+}
