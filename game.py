@@ -46,6 +46,8 @@ class Config:
     rgb_min_attack: bool = False    # 追赶规则: 最近三块为三异色 → 攻击 = min(攻,防,创)
     rgb_max_mode: bool = False      # 诊断对照: 三异色 → 攻击 = max(攻,防,创)
     rgb_median_mode: bool = False   # 追赶规则v2: 三异色 → 攻击 = 中位数(攻,防,创)
+    rgb_add_min: bool = False       # 三异色叠加: 攻击 = 默认攻击 + min(攻,防,创)（无限制）
+    rgb_add_med: bool = True        # 三异色叠加: 攻击 = 默认攻击 + 中位数(攻,防,创)（当前默认）
     blue_cooldown: int = 0          # 蓝削弱: 三蓝触发后 K 回合内不再触发（0 = 关）
     rr_bonus: int = 1               # v3.3: 双红当轮攻击 = 2×攻 + rr_bonus（v3.2 为 0）
     gg_sum_mode: bool = False       # 方向A变体: 双绿当轮攻击 = 防御力+攻击力+创意力
@@ -106,17 +108,11 @@ def _outputs(s: Side, cfg: Config):
     d_out = s.dfn * 2 if (pair and c == G) else s.dfn         # 双绿: 当轮防御翻倍
     if c != G and cfg.defense_green_only:
         d_out = 0                                             # 打红/蓝当轮无防御（作者确认）
+    d_out_base = d_out                                        # 三异色“替换”档下恢复默认防御
+
+    # 先算默认攻击输出（不含三异色修正）
     pierce = False
-    if len(q) >= 3 and len({q[-3], q[-2], q[-1]}) == 3 and \
-            (cfg.rgb_min_attack or cfg.rgb_max_mode or cfg.rgb_median_mode):
-        st3 = sorted((s.atk, s.dfn, s.cre))
-        if cfg.rgb_min_attack:
-            a_out = st3[0]                                    # 追赶规则: min
-        elif cfg.rgb_max_mode:
-            a_out = st3[2]                                    # 诊断对照: max
-        else:
-            a_out = st3[1]                                    # 追赶规则v2: 中位数
-    elif pair and c == R:
+    if pair and c == R:
         a_out = s.atk * 2 + cfg.rr_bonus                      # 双红: 当轮攻击翻倍(+红加强)
     elif pair and c == G:
         if cfg.gg_sum_mode:
@@ -134,6 +130,30 @@ def _outputs(s: Side, cfg: Config):
         a_out = s.atk                                         # 单红: 普通攻击
     else:
         a_out = s.atk if cfg.attack_model == "always" else 0  # 单绿/单蓝: 不攻击(默认)
+
+    # 三异色修正：最近三块恰为 R/G/B 各一张（顺序不限）。
+    # 双红/双绿要求最近两张同色，结构上不可能与三异色同时触发；唯一重叠是三蓝。
+    # 多开关同时开启时的优先级与旧实现一致，新增的叠加档排在最后。
+    if len(q) >= 3 and len({q[-3], q[-2], q[-1]}) == 3 and \
+            (cfg.rgb_min_attack or cfg.rgb_max_mode or cfg.rgb_median_mode
+             or cfg.rgb_add_min or cfg.rgb_add_med):
+        st3 = sorted((s.atk, s.dfn, s.cre))
+        if cfg.rgb_min_attack:
+            a_out = st3[0]                                    # 追赶规则: min（替换）
+            pierce = False
+            d_out = d_out_base
+        elif cfg.rgb_max_mode:
+            a_out = st3[2]                                    # 诊断对照: max（替换）
+            pierce = False
+            d_out = d_out_base
+        elif cfg.rgb_median_mode:
+            a_out = st3[1]                                    # 追赶规则v2: 中位数（替换）
+            pierce = False
+            d_out = d_out_base
+        elif cfg.rgb_add_min:
+            a_out = a_out + st3[0]                            # 叠加: 默认攻击 + min
+        else:                                                 # cfg.rgb_add_med
+            a_out = a_out + st3[1]                            # 叠加: 默认攻击 + 中位数
     return a_out, d_out, pierce
 
 

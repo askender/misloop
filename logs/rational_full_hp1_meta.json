@@ -1,0 +1,248 @@
+{
+  "matrix": [
+    [
+      0.0,
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    [
+      -1.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "value": 0.0,
+  "pa": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "pb": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "records": [
+    {
+      "a": "GR",
+      "b": "GR",
+      "value": 0.0,
+      "pa": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "pb": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "states": 64,
+      "edges": 244,
+      "acyclic_components": 61,
+      "cyclic_components": 2,
+      "iterations": 3,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "GR",
+      "colors_b": "GR"
+    },
+    {
+      "a": "GR",
+      "b": "GB",
+      "value": 1.0,
+      "pa": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "pb": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "states": 1470,
+      "edges": 5868,
+      "acyclic_components": 1453,
+      "cyclic_components": 10,
+      "iterations": 21,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "GR",
+      "colors_b": "GB"
+    },
+    {
+      "a": "GR",
+      "b": "RB",
+      "value": 1.0,
+      "pa": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "pb": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "states": 6,
+      "edges": 12,
+      "acyclic_components": 6,
+      "cyclic_components": 0,
+      "iterations": 0,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "GR",
+      "colors_b": "RB"
+    },
+    {
+      "a": "GB",
+      "b": "GR",
+      "value": -1.0,
+      "pa": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "pb": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "states": 1470,
+      "edges": 5868,
+      "acyclic_components": 1453,
+      "cyclic_components": 10,
+      "iterations": 21,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "GB",
+      "colors_b": "GR"
+    },
+    {
+      "a": "GB",
+      "b": "GB",
+      "value": 0.0,
+      "pa": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "pb": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "states": 172357,
+      "edges": 689416,
+      "acyclic_components": 171665,
+      "cyclic_components": 243,
+      "iterations": 380395,
+      "max_residual": 9.99999993922529e-09,
+      "forbid_triple": false,
+      "colors_a": "GB",
+      "colors_b": "GB"
+    },
+    {
+      "a": "GB",
+      "b": "RB",
+      "value": 1.0,
+      "pa": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "pb": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "states": 1757,
+      "edges": 7016,
+      "acyclic_components": 1634,
+      "cyclic_components": 55,
+      "iterations": 120,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "GB",
+      "colors_b": "RB"
+    },
+    {
+      "a": "RB",
+      "b": "GR",
+      "value": -1.0,
+      "pa": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pb": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "states": 6,
+      "edges": 12,
+      "acyclic_components": 6,
+      "cyclic_components": 0,
+      "iterations": 0,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "RB",
+      "colors_b": "GR"
+    },
+    {
+      "a": "RB",
+      "b": "GB",
+      "value": -1.0,
+      "pa": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pb": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "states": 1757,
+      "edges": 7016,
+      "acyclic_components": 1634,
+      "cyclic_components": 55,
+      "iterations": 120,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "RB",
+      "colors_b": "GB"
+    },
+    {
+      "a": "RB",
+      "b": "RB",
+      "value": 0.0,
+      "pa": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pb": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "states": 15,
+      "edges": 48,
+      "acyclic_components": 14,
+      "cyclic_components": 1,
+      "iterations": 1,
+      "max_residual": 0.0,
+      "forbid_triple": false,
+      "colors_a": "RB",
+      "colors_b": "RB"
+    }
+  ]
+}

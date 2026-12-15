@@ -1,0 +1,9 @@
+{
+ "games": 20,
+ "v8c_wins": 20,
+ "adaptive_wins": 0,
+ "draws": 0,
+ "v8c_winrate": 1.0,
+ "method": "adaptive = depth4, switch to depth5 when opponent queue contains G; Python port of browser AI; both seats; seeds 0-9",
+ "rules": "add_med"
+}

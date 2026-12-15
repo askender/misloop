@@ -30,13 +30,17 @@ from game import COLORS
 CAP = 36          # 可达性搜索回合上限（对王实战通常 ≤25 回合终局）
 
 
-def make_can(k, cfg):
+def make_can(k, cfg, actions=COLORS):
     """返回 can(sa, sb, rd, strict)：我=坐B，对手按固定循环 k（坐A）。
     can = 从「已进行 rd 回合」的状态出发，CAP 回合内能否达成：
       strict=True  → 严格胜（对手死、我活）
       strict=False → 胜或优质同亡（双方死但我 hp 更接近 0）
-    memo 以 (状态, 剩余预算, 相位, 档位) 为键，跨前缀共享。"""
+    memo 以 (状态, 剩余预算, 相位, 档位) 为键，跨前缀共享。
+    actions 可限制我方颜色（如双色应变），对手始终按已知循环。"""
     L = len(k)
+    actions = tuple(c for c in ("G", "R", "B") if c in set(actions))
+    if not actions:
+        raise ValueError("至少保留一种我方动作")
     memo = {}
     calls = [0]
 
@@ -55,7 +59,7 @@ def make_can(k, cfg):
             r = False
             rn = rd + 1
             ca = k[(rn - 1) % L]
-            for cb in ("G", "R", "B"):        # 先试防守色，更快找到可行线
+            for cb in actions:                       # 先试防守色，更快找到可行线
                 a2, b2, _, _ = gm.step(sa, sb, ca, cb, cfg)
                 if can(a2, b2, rn, strict):
                     r = True

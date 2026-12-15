@@ -13,6 +13,8 @@
   python3 train_rl.py --steps 300000        # 更久
   python3 train_rl.py --load rl_dqn_smart   # 只跑评估（用已存模型）
   python3 train_rl.py --opponent cycle:BBGG # 换陪练
+  python3 train_rl.py --opponent champion_v5 --out rl_dqn_champion_v5
+  python3 train_rl.py --opponent champion_v5 --rules add_med --out rl_dqn_champion_v5_med
 """
 import argparse
 import time
@@ -36,9 +38,10 @@ class RandomAgent:
         return int(self.rng.integers(3)), None
 
 
-def play_games(model, opp_name, n_games=100, hp=20, seed0=10_000, greedy=True):
+def play_games(model, opp_name, n_games=100, hp=20, seed0=10_000, greedy=True,
+               rules="default"):
     """让 model 对 opp_name 打 n_games 局。返回 (战绩, 平均HP差, 平均回报)。"""
-    env = BlockDuelEnv(opponent=opp_name, hp=hp, seed=seed0)
+    env = BlockDuelEnv(opponent=opp_name, hp=hp, seed=seed0, rules=rules)
     stats = {"胜": 0, "平": 0, "负": 0}
     margins, rets = [], []
     for g in range(n_games):
@@ -60,13 +63,13 @@ def play_games(model, opp_name, n_games=100, hp=20, seed0=10_000, greedy=True):
     return stats, float(np.mean(margins)), float(np.mean(rets))
 
 
-def eval_table(model, n_games=100, label=""):
+def eval_table(model, n_games=100, label="", rules="default"):
     """每对手两组: 贪心（环境与策略皆确定 → 实为单一轨迹）+ 采样 ε=5%（真实分布）。"""
     print(f"\n== 评估{('（' + label + '）') if label else ''}: 贪心(单一轨迹) 与 采样ε=5%（各 {n_games} 局） ==")
     print(f"  {'对手':<14}{'模式':<10}{'胜':>5}{'平':>5}{'负':>5}   平均HP差  平均回报")
     for name in EVAL_OPPONENTS:
         for greedy, tag in ((True, "贪心"), (False, "采样")):
-            stats, mg, ret = play_games(model, name, n_games, greedy=greedy)
+            stats, mg, ret = play_games(model, name, n_games, greedy=greedy, rules=rules)
             print(f"  {name:<14}{tag:<10}{stats['胜']:>5}{stats['平']:>5}{stats['负']:>5}"
                   f"   {mg:>+8.2f}  {ret:>+7.2f}")
 
@@ -75,8 +78,10 @@ def train(args):
     from stable_baselines3 import DQN
     from stable_baselines3.common.callbacks import EvalCallback
 
-    env = BlockDuelEnv(opponent=args.opponent, hp=args.hp, seed=args.seed)
-    eval_env = BlockDuelEnv(opponent=args.opponent, hp=args.hp, seed=args.seed + 999)
+    env = BlockDuelEnv(opponent=args.opponent, hp=args.hp, seed=args.seed,
+                       rules=args.rules)
+    eval_env = BlockDuelEnv(opponent=args.opponent, hp=args.hp, seed=args.seed + 999,
+                            rules=args.rules)
 
     if args.init:
         model = DQN.load(args.init, env=env)        # 保留网络权重，经验池重新积累
@@ -121,6 +126,8 @@ def main():
     ap.add_argument("--init", default="", help="从已有模型继续微调（与 --load 互斥）")
     ap.add_argument("--load", default="", help="跳过训练, 评估已存模型")
     ap.add_argument("--games", type=int, default=100, help="评估局数/对手")
+    ap.add_argument("--rules", choices=("default", "v34", "add_min", "add_med"),
+                    default="default", help="规则变体（default=三异色叠加）")
     args = ap.parse_args()
     if args.init and args.load:
         ap.error("--init（继续训练）与 --load（只评估）不能同时使用")
@@ -132,13 +139,14 @@ def main():
     else:
         model = train(args)
 
-    eval_table(model, args.games, label="训练后贪心")
+    eval_table(model, args.games, label="训练后贪心", rules=args.rules)
 
     # 随机基线对照
     print("\n== 对照: 随机智能体 ==")
     rng_model = RandomAgent(seed=7)
     for name in ("smart", "cycle:BBGG", "random"):
-        stats, mg, ret = play_games(rng_model, name, min(args.games, 50))
+        stats, mg, ret = play_games(rng_model, name, min(args.games, 50),
+                                    rules=args.rules)
         print(f"  {name:<14}{stats['胜']:>5}{stats['平']:>5}{stats['负']:>5}"
               f"   {mg:>+8.2f}  {ret:>+7.2f}")
 

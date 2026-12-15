@@ -1,0 +1,3269 @@
+[
+ {
+  "cycle": "GGRR",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GGRB",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GBBG",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GGBGR",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GBRRG",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GBGRR",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GBGBB",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GBBRB",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "BRBGB",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "BGBGB",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2,
+  "score": 0
+ },
+ {
+  "cycle": "GRGRR",
+  "seatA": "D",
+  "seatB": "D",
+  "W": 0,
+  "D": 2,
+  "L": 0,
+  "score": 0.5
+ },
+ {
+  "cycle": "GRGBR",
+  "seatA": "D",
+  "seatB": "D",
+  "W": 0,
+  "D": 2,
+  "L": 0,
+  "score": 0.5
+ },
+ {
+  "cycle": "BGBRB",
+  "seatA": "D",
+  "seatB": "D",
+  "W": 0,
+  "D": 2,
+  "L": 0,
+  "score": 0.5
+ },
+ {
+  "cycle": "R",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "G",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "B",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RRBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RGBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "RBBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GRBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GGBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "GBBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BRBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BGBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ },
+ {
+  "cycle": "BBBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "score": 1
+ }
+]

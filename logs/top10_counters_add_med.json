@@ -1,0 +1,1033 @@
+[
+ {
+  "cycle": "BBRR",
+  "counters": [
+   {
+    "cycle": "RRGGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GGBB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "RRGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -3.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GGRR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -3.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GGRB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -3.0,
+    "flags": [
+     "GG",
+     "RGB"
+    ]
+   }
+  ],
+  "best_counter": "RRGGB",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 10,
+    "line": "GGGGRGBRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     2,
+     -1
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 12,
+    "line": "GGGRGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -1
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 11,
+    "line": "GGGBGGBBGGB",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     0
+    ]
+   },
+   "BR": {
+    "win": true,
+    "line_len": 8,
+    "line": "BBRRBBRB",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "cycle": "BBGG",
+  "counters": [
+   {
+    "cycle": "RRGGR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -9.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GRRG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RRGGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -6.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RRBGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "BBBGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   }
+  ],
+  "best_counter": "RRGGR",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGGRBGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     5,
+     -1
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGRRGGRRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     2,
+     -2
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGBBGGBBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     2,
+     -2
+    ]
+   },
+   "BR": {
+    "win": false
+   }
+  }
+ },
+ {
+  "cycle": "RRGG",
+  "counters": [
+   {
+    "cycle": "GGRB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -12.0,
+    "flags": [
+     "GG",
+     "RGB"
+    ]
+   },
+   {
+    "cycle": "GGBR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -12.0,
+    "flags": [
+     "GG",
+     "RGB"
+    ]
+   },
+   {
+    "cycle": "GGBB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -10.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GGR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -9.0,
+    "flags": [
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GGGR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -8.0,
+    "flags": [
+     "GG"
+    ]
+   }
+  ],
+  "best_counter": "GGRB",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 17,
+    "line": "GGGGGGGRGGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -10
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 17,
+    "line": "GGGGGGGRGGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -10
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 17,
+    "line": "GGGGGGGBGGGBGGBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -10
+    ]
+   },
+   "BR": {
+    "win": true,
+    "line_len": 10,
+    "line": "RRRRBRRBRR",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     -7,
+     -8
+    ]
+   }
+  }
+ },
+ {
+  "cycle": "BBRG",
+  "counters": [
+   {
+    "cycle": "GRRG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GGBB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "RRGGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GRG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -6.0,
+    "flags": [
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GGRR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -4.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   }
+  ],
+  "best_counter": "GRRG",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGRGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     0
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGRGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     0
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGBGGBGGBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     0
+    ]
+   },
+   "BR": {
+    "win": false
+   }
+  }
+ },
+ {
+  "cycle": "BBGR",
+  "counters": [
+   {
+    "cycle": "GGRR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -8.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GGBB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "RRGGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GRG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -6.0,
+    "flags": [
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GRRG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   }
+  ],
+  "best_counter": "GGRR",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGGRGGRBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     -4
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGGRRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     2,
+     0
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 13,
+    "line": "GGGGGBBGGBBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     -3
+    ]
+   },
+   "BR": {
+    "win": false
+   }
+  }
+ },
+ {
+  "cycle": "GGBB",
+  "counters": [
+   {
+    "cycle": "BGGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -11.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GGRRB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -11.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GGBBB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -8.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GGRRR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -6.0,
+    "flags": [
+     "GG"
+    ]
+   }
+  ],
+  "best_counter": "BGGB",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 15,
+    "line": "GGGGGGGGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     0
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 15,
+    "line": "GGGGGGGGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     0
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 15,
+    "line": "GGGGGGGGGBGGBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     0
+    ]
+   },
+   "BR": {
+    "win": false
+   }
+  }
+ },
+ {
+  "cycle": "BGBRB",
+  "counters": [
+   {
+    "cycle": "GGR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -9.0,
+    "flags": [
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG"
+    ]
+   },
+   {
+    "cycle": "BBGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "RRGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -4.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GGRRG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -4.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   }
+  ],
+  "best_counter": "GGR",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 14,
+    "line": "GGGGGGRGBGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     -2
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 14,
+    "line": "GGGGGRGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -4
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 14,
+    "line": "GGGGGBGGBGGBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -2
+    ]
+   },
+   "BR": {
+    "win": false
+   }
+  }
+ },
+ {
+  "cycle": "BRRB",
+  "counters": [
+   {
+    "cycle": "RGGR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -6.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RRGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RGGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG",
+     "RGB"
+    ]
+   },
+   {
+    "cycle": "RRGGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RGGRR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   }
+  ],
+  "best_counter": "RGGR",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 12,
+    "line": "GGGGRGGRGBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     0
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 12,
+    "line": "GGGRGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     2,
+     -1
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 11,
+    "line": "GGGBBGGBBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     2,
+     -1
+    ]
+   },
+   "BR": {
+    "win": true,
+    "line_len": 8,
+    "line": "BBRRBBRB",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "cycle": "BRBGB",
+  "counters": [
+   {
+    "cycle": "GGR",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -8.0,
+    "flags": [
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GGBB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -4.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "GRRGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -4.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "BRRGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -4.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RRBGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -3.0,
+    "flags": [
+     "GG",
+     "RGB",
+     "RR"
+    ]
+   }
+  ],
+  "best_counter": "GGR",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 14,
+    "line": "GGGGGRGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -3
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 14,
+    "line": "GGGGGRGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     -3
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 14,
+    "line": "GGGGGBGGBGGBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     3,
+     0
+    ]
+   },
+   "BR": {
+    "win": false
+   }
+  }
+ },
+ {
+  "cycle": "BGGB",
+  "counters": [
+   {
+    "cycle": "BBGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -9.0,
+    "flags": [
+     "3B",
+     "GG"
+    ]
+   },
+   {
+    "cycle": "RRGG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -8.0,
+    "flags": [
+     "GG",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RRGB",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -7.0,
+    "flags": [
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "RRBG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -6.0,
+    "flags": [
+     "RGB",
+     "RR"
+    ]
+   },
+   {
+    "cycle": "GRG",
+    "w": 0,
+    "d": 0,
+    "l": 2,
+    "score": 0.0,
+    "margin": -5.0,
+    "flags": [
+     "GG"
+    ]
+   }
+  ],
+  "best_counter": "BBGG",
+  "adaptive": {
+   "RGB": {
+    "win": true,
+    "line_len": 16,
+    "line": "GGGGGGRGGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     5,
+     -7
+    ]
+   },
+   "GR": {
+    "win": true,
+    "line_len": 16,
+    "line": "GGGGGGRGGGRGGRGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     5,
+     -7
+    ]
+   },
+   "BG": {
+    "win": true,
+    "line_len": 16,
+    "line": "GGGGGGBGGGBGGBGG",
+    "non_fixed": true,
+    "end_hp_me_opp": [
+     5,
+     -7
+    ]
+   },
+   "BR": {
+    "win": false
+   }
+  }
+ }
+]

@@ -1,0 +1,20 @@
+          dual_BG3 vs dual_GR4            场均得分 1.000  (每座 1 局)
+          dual_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion         场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion_eps     场均得分 0.175  (每座 20 局)
+          dual_GR4 vs rl_league           场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_champion         场均得分 0.000  (每座 1 局)
+          dual_GR4 vs rl_champion_eps     场均得分 0.275  (每座 20 局)
+         rl_league vs rl_champion         场均得分 1.000  (每座 1 局)
+         rl_league vs rl_champion_eps     场均得分 0.900  (每座 20 局)
+       rl_champion vs rl_champion_eps     场均得分 0.525  (每座 20 局)
+
+== 总排名（配对等权；胜1/平0.5）==
+  算法                        评分     胜     平     负     平均HP差
+  rl_league              0.725    40     0     6     +1.65
+  rl_champion            0.631     9    32     5     +0.83
+  rl_champion_eps        0.531    69    32    59     +3.19
+  dual_GR4               0.319    13     0    33     -2.46
+  dual_BG3               0.294     9     0    37    -11.13
+
+完整逐局结果: logs/champion_target_duels.json | 总耗时 20.2s

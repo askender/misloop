@@ -1,0 +1,334 @@
+{
+  "games": 1,
+  "seed": 20261109,
+  "max_rounds": 400,
+  "results": {
+    "exact_v8c": {
+      "w": 6,
+      "d": 0,
+      "l": 0,
+      "pair_scores": {
+        "smart_full": 1.0,
+        "counter_web20": 1.0,
+        "detect_change_BG3": 1.0
+      },
+      "rating": 1.0,
+      "avg_margin": 8.666666666666666
+    },
+    "smart_full": {
+      "w": 4,
+      "d": 0,
+      "l": 2,
+      "pair_scores": {
+        "exact_v8c": 0.0,
+        "counter_web20": 1.0,
+        "detect_change_BG3": 1.0
+      },
+      "rating": 0.6666666666666666,
+      "avg_margin": 0.3333333333333333
+    },
+    "counter_web20": {
+      "w": 2,
+      "d": 0,
+      "l": 4,
+      "pair_scores": {
+        "exact_v8c": 0.0,
+        "smart_full": 0.0,
+        "detect_change_BG3": 1.0
+      },
+      "rating": 0.3333333333333333,
+      "avg_margin": 0.3333333333333333
+    },
+    "detect_change_BG3": {
+      "w": 0,
+      "d": 0,
+      "l": 6,
+      "pair_scores": {
+        "exact_v8c": 0.0,
+        "smart_full": 0.0,
+        "counter_web20": 0.0
+      },
+      "rating": 0.0,
+      "avg_margin": -9.333333333333334
+    }
+  },
+  "matches": [
+    {
+      "a": "exact_v8c",
+      "b": "smart_full",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": -3,
+          "hp_b": -7,
+          "margin_a": 4,
+          "seq_a": "GGRGRRRRGBGRR",
+          "seq_b": "GRGRGRRGRGGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": -7,
+          "hp_b": -3,
+          "margin_a": -4,
+          "seq_a": "GRGRGRRGRGGRR",
+          "seq_b": "GGRGRRRRGBGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "exact_v8c",
+      "b": "counter_web20",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 10,
+          "hp_a": 4,
+          "hp_b": -1,
+          "margin_a": 5,
+          "seq_a": "GGRRGGBRGG",
+          "seq_b": "BBRRBBGRRG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {
+            "locks": 1,
+            "unlocks": 1,
+            "switches": 1,
+            "current": "RRG"
+          }
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 10,
+          "hp_a": -1,
+          "hp_b": 4,
+          "margin_a": -5,
+          "seq_a": "BBRRBBGRRG",
+          "seq_b": "GGRRGGBRGG",
+          "capped": false,
+          "stats_a": {
+            "locks": 1,
+            "unlocks": 1,
+            "switches": 1,
+            "current": "RRG"
+          },
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "exact_v8c",
+      "b": "detect_change_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 16,
+          "hp_a": 9,
+          "hp_b": -8,
+          "margin_a": 17,
+          "seq_a": "GGRRGGRGGRRGBGBR",
+          "seq_b": "GBGGBBGGBBGBGGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {
+            "locks": 1,
+            "unlocks": 1,
+            "solver_moves": 2,
+            "fallback_moves": 14
+          }
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 16,
+          "hp_a": -8,
+          "hp_b": 9,
+          "margin_a": -17,
+          "seq_a": "GBGGBBGGBBGBGGGG",
+          "seq_b": "GGRRGGRGGRRGBGBR",
+          "capped": false,
+          "stats_a": {
+            "locks": 1,
+            "unlocks": 1,
+            "solver_moves": 2,
+            "fallback_moves": 14
+          },
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "smart_full",
+      "b": "counter_web20",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 10,
+          "hp_a": 1,
+          "hp_b": 0,
+          "margin_a": 1,
+          "seq_a": "GRRGGRRBGG",
+          "seq_b": "BBRRBBRRBB",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {
+            "locks": 1,
+            "unlocks": 1,
+            "switches": 0,
+            "current": "BBRR"
+          }
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 10,
+          "hp_a": 0,
+          "hp_b": 1,
+          "margin_a": -1,
+          "seq_a": "BBRRBBRRBB",
+          "seq_b": "GRRGGRRBGG",
+          "capped": false,
+          "stats_a": {
+            "locks": 1,
+            "unlocks": 1,
+            "switches": 0,
+            "current": "BBRR"
+          },
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "smart_full",
+      "b": "detect_change_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 15,
+          "hp_a": 3,
+          "hp_b": -1,
+          "margin_a": 4,
+          "seq_a": "GRGRRGGRGRRGRBR",
+          "seq_b": "GBGGGBBGGBGBGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {
+            "locks": 2,
+            "unlocks": 2,
+            "solver_moves": 6,
+            "fallback_moves": 9
+          }
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 15,
+          "hp_a": -1,
+          "hp_b": 3,
+          "margin_a": -4,
+          "seq_a": "GBGGGBBGGBGBGGG",
+          "seq_b": "GRGRRGGRGRRGRBR",
+          "capped": false,
+          "stats_a": {
+            "locks": 2,
+            "unlocks": 2,
+            "solver_moves": 6,
+            "fallback_moves": 9
+          },
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "counter_web20",
+      "b": "detect_change_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 10,
+          "hp_a": 7,
+          "hp_b": 0,
+          "margin_a": 7,
+          "seq_a": "BBRRBBRRBB",
+          "seq_b": "GBGBBGBGGG",
+          "capped": false,
+          "stats_a": {
+            "locks": 2,
+            "unlocks": 2,
+            "switches": 0,
+            "current": "BBRR"
+          },
+          "stats_b": {
+            "locks": 1,
+            "unlocks": 0,
+            "solver_moves": 0,
+            "fallback_moves": 10
+          }
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 10,
+          "hp_a": 0,
+          "hp_b": 7,
+          "margin_a": -7,
+          "seq_a": "GBGBBGBGGG",
+          "seq_b": "BBRRBBRRBB",
+          "capped": false,
+          "stats_a": {
+            "locks": 1,
+            "unlocks": 0,
+            "solver_moves": 0,
+            "fallback_moves": 10
+          },
+          "stats_b": {
+            "locks": 2,
+            "unlocks": 2,
+            "switches": 0,
+            "current": "BBRR"
+          }
+        }
+      ]
+    }
+  ],
+  "rules": "add_med"
+}

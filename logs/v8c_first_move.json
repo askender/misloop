@@ -1,0 +1,20 @@
+{
+ "greedy": "G",
+ "greedy_prob": 1.0,
+ "q_values": {
+  "R": 1.425,
+  "G": 1.4735,
+  "B": 1.0319
+ },
+ "softmax_if_stochastic": {
+  "R": 0.367,
+  "G": 0.3853,
+  "B": 0.2477
+ },
+ "eps_5pct": {
+  "R": 0.0167,
+  "G": 0.9667,
+  "B": 0.0167
+ },
+ "note": "v8c is greedy deterministic; first observation is fixed and symmetric, so exactly one first move. The eps distribution is for rl_champion_v8c_eps, not v8c."
+}

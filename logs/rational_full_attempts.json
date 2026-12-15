@@ -1,0 +1,25 @@
+{
+  "rule": "完整游戏：允许三连报废，无限时域，非终局=平；双方固定色对，状态内矩阵纳什随机应变",
+  "hp20_mirror_attempts": [
+    {"palette": "GB", "max_states": 500000, "completed": false, "reason": "GraphTooLarge"},
+    {"palette": "GR", "max_states": 500000, "seconds": 14.19, "completed": false, "reason": "GraphTooLarge"},
+    {"palette": "RB", "max_states": 500000, "seconds": 18.81, "completed": false, "reason": "GraphTooLarge"}
+  ],
+  "other_unsolved": [
+    {"hp": 5, "palette": "GR", "max_states": 500000, "completed": false},
+    {"hp": 5, "palette": "GB", "max_states": 500000, "completed": false},
+    {"hp": 2, "palette": "GB", "max_states": 500000, "completed": false}
+  ],
+  "completed_full_games": [
+    {"hp": 2, "palette": "GR", "states": 700, "edges": 2788, "value": 0.0,
+     "opening_A": [1, 0, 0], "opening_B": [1, 0, 0], "seconds": 0.08,
+     "cyclic_components": 6, "max_residual": 5.75e-10},
+    {"hp": 2, "palette": "RB", "states": 401, "edges": 1592, "value": 0.0,
+     "opening_A": [1, 0, 0], "opening_B": [1, 0, 0], "seconds": 0.03,
+     "cyclic_components": 4, "max_residual": 0.0},
+    {"hp": 1, "palette": "GB", "states": 172357, "edges": 689416, "value": 0.0,
+     "opening_A": [0, 1, 0], "opening_B": [0, 1, 0], "seconds": 25.19,
+     "cyclic_components": 243, "tolerance": 1e-8,
+     "note": "tol=1e-9 时7状态SCC在20000次后残差2.5e-9，拒绝输出；tol=1e-8后收敛"}
+  ]
+}

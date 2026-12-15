@@ -1,0 +1,40 @@
+{
+ "rules": "add_med (default)",
+ "method": "Python port of the browser AIs (same expectimax/eval); both seats; seeded tie-breaks; v8c deterministic",
+ "matches": {
+  "v8c_vs_strong4": {
+   "games": 32,
+   "v8c_wins": 16,
+   "strong4_wins": 16,
+   "draws": 0,
+   "v8c_score": 0.5,
+   "strong4_score": 0.5
+  },
+  "v8c_vs_deep5": {
+   "games": 12,
+   "v8c_wins": 12,
+   "deep5_wins": 0,
+   "draws": 0,
+   "v8c_score": 1.0,
+   "deep5_score": 0.0
+  },
+  "strong4_vs_deep5": {
+   "games": 12,
+   "strong4_wins": 6,
+   "deep5_wins": 6,
+   "draws": 0,
+   "strong4_score": 0.5,
+   "deep5_score": 0.5
+  }
+ },
+ "equal_pair_scores": {
+  "v8c": 0.75,
+  "strong4": 0.5,
+  "deep5": 0.25
+ },
+ "notes": [
+  "scores are equal-pair averages: each pair contributes 0.5 weight",
+  "deep5 is the fixed-cycle specialist: it fixes the 13 zero-win green-heavy cycles of strong4, but loses to v8c",
+  "browser AIs are heuristics, not v8c; for exact v8c strength export the DQN to ONNX/TF.js"
+ ]
+}

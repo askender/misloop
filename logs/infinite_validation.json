@@ -1,0 +1,13 @@
+{
+  "flat_iterations": 26,
+  "flat_residual": 8.387923688957244e-11,
+  "scc_flat_max_value_diff": 3.355171696028947e-11,
+  "simulation_games": 5000,
+  "A_wins": 3097,
+  "B_wins": 1903,
+  "draws_or_cap": 0,
+  "simulated_value": 0.2388,
+  "solver_value": 0.2360679775010816,
+  "mean_rounds": 2.0166,
+  "max_rounds": 9
+}

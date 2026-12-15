@@ -1,0 +1,41 @@
+          dual_BG3 vs dual_GR4            场均得分 1.000  (每座 1 局)
+          dual_BG3 vs detect_once_BG3     场均得分 1.000  (每座 1 局)
+          dual_BG3 vs detect_change_BG3   场均得分 1.000  (每座 1 局)
+          dual_BG3 vs counter_web20       场均得分 1.000  (每座 1 局)
+          dual_BG3 vs smart_full          场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_league_eps       场均得分 0.200  (每座 20 局)
+          dual_GR4 vs detect_once_BG3     场均得分 1.000  (每座 1 局)
+          dual_GR4 vs detect_change_BG3   场均得分 1.000  (每座 1 局)
+          dual_GR4 vs counter_web20       场均得分 1.000  (每座 1 局)
+          dual_GR4 vs smart_full          场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_league           场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_league_eps       场均得分 1.000  (每座 20 局)
+   detect_once_BG3 vs detect_change_BG3   场均得分 0.000  (每座 1 局)
+   detect_once_BG3 vs counter_web20       场均得分 1.000  (每座 1 局)
+   detect_once_BG3 vs smart_full          场均得分 0.000  (每座 1 局)
+   detect_once_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+   detect_once_BG3 vs rl_league_eps       场均得分 0.050  (每座 20 局)
+ detect_change_BG3 vs counter_web20       场均得分 1.000  (每座 1 局)
+ detect_change_BG3 vs smart_full          场均得分 0.000  (每座 1 局)
+ detect_change_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+ detect_change_BG3 vs rl_league_eps       场均得分 0.175  (每座 20 局)
+     counter_web20 vs smart_full          场均得分 1.000  (每座 1 局)
+     counter_web20 vs rl_league           场均得分 0.000  (每座 1 局)
+     counter_web20 vs rl_league_eps       场均得分 0.100  (每座 20 局)
+        smart_full vs rl_league           场均得分 0.500  (每座 1 局)
+        smart_full vs rl_league_eps       场均得分 0.350  (每座 20 局)
+         rl_league vs rl_league_eps       场均得分 0.200  (每座 20 局)
+
+== 总排名（配对等权；胜1/平0.5）==
+  算法                        评分     胜     平     负     平均HP差
+  dual_GR4               0.857    50     0     2     +4.06
+  rl_league_eps          0.704   196     2    82     +6.81
+  rl_league              0.671    15     4    33    -10.63
+  dual_BG3               0.600    16     0    36     -4.40
+  smart_full             0.550    20     2    30     -3.06
+  detect_change_BG3      0.311    11     0    41     -8.60
+  counter_web20          0.157     6     0    46     -0.75
+  detect_once_BG3        0.150     4     0    48    -13.31
+
+完整逐局结果: logs/arena20_results_seed2.json | 总耗时 37.9s

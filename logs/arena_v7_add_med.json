@@ -1,0 +1,1146 @@
+{
+  "games": 1,
+  "seed": 20261109,
+  "max_rounds": 400,
+  "results": {
+    "rl_champion_v4": {
+      "w": 6,
+      "d": 0,
+      "l": 8,
+      "pair_scores": {
+        "rl_champion_v5": 1.0,
+        "rl_champion_v6": 0.0,
+        "rl_champion_v6_med": 0.0,
+        "rl_champion_v7": 0.0,
+        "tri_RGB4": 0.0,
+        "dual_BG3": 1.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 0.42857142857142855,
+      "avg_margin": -0.14285714285714285
+    },
+    "rl_champion_v5": {
+      "w": 4,
+      "d": 2,
+      "l": 8,
+      "pair_scores": {
+        "rl_champion_v4": 0.0,
+        "rl_champion_v6": 0.0,
+        "rl_champion_v6_med": 0.0,
+        "rl_champion_v7": 0.0,
+        "tri_RGB4": 0.5,
+        "dual_BG3": 1.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 0.35714285714285715,
+      "avg_margin": -0.7142857142857143
+    },
+    "rl_champion_v6": {
+      "w": 8,
+      "d": 0,
+      "l": 6,
+      "pair_scores": {
+        "rl_champion_v4": 1.0,
+        "rl_champion_v5": 1.0,
+        "rl_champion_v6_med": 0.0,
+        "rl_champion_v7": 0.0,
+        "tri_RGB4": 0.0,
+        "dual_BG3": 1.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 0.5714285714285714,
+      "avg_margin": 6.0
+    },
+    "rl_champion_v6_med": {
+      "w": 14,
+      "d": 0,
+      "l": 0,
+      "pair_scores": {
+        "rl_champion_v4": 1.0,
+        "rl_champion_v5": 1.0,
+        "rl_champion_v6": 1.0,
+        "rl_champion_v7": 1.0,
+        "tri_RGB4": 1.0,
+        "dual_BG3": 1.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 1.0,
+      "avg_margin": 13.0
+    },
+    "rl_champion_v7": {
+      "w": 10,
+      "d": 0,
+      "l": 4,
+      "pair_scores": {
+        "rl_champion_v4": 1.0,
+        "rl_champion_v5": 1.0,
+        "rl_champion_v6": 1.0,
+        "rl_champion_v6_med": 0.0,
+        "tri_RGB4": 0.0,
+        "dual_BG3": 1.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 0.7142857142857143,
+      "avg_margin": 4.142857142857143
+    },
+    "tri_RGB4": {
+      "w": 8,
+      "d": 2,
+      "l": 4,
+      "pair_scores": {
+        "rl_champion_v4": 1.0,
+        "rl_champion_v5": 0.5,
+        "rl_champion_v6": 1.0,
+        "rl_champion_v6_med": 0.0,
+        "rl_champion_v7": 1.0,
+        "dual_BG3": 0.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 0.6428571428571429,
+      "avg_margin": -0.2857142857142857
+    },
+    "dual_BG3": {
+      "w": 4,
+      "d": 0,
+      "l": 10,
+      "pair_scores": {
+        "rl_champion_v4": 0.0,
+        "rl_champion_v5": 0.0,
+        "rl_champion_v6": 0.0,
+        "rl_champion_v6_med": 0.0,
+        "rl_champion_v7": 0.0,
+        "tri_RGB4": 1.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 0.2857142857142857,
+      "avg_margin": -11.714285714285714
+    },
+    "dual_GR4": {
+      "w": 0,
+      "d": 0,
+      "l": 14,
+      "pair_scores": {
+        "rl_champion_v4": 0.0,
+        "rl_champion_v5": 0.0,
+        "rl_champion_v6": 0.0,
+        "rl_champion_v6_med": 0.0,
+        "rl_champion_v7": 0.0,
+        "tri_RGB4": 0.0,
+        "dual_BG3": 0.0
+      },
+      "rating": 0.0,
+      "avg_margin": -10.285714285714286
+    }
+  },
+  "matches": [
+    {
+      "a": "rl_champion_v4",
+      "b": "rl_champion_v5",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 11,
+          "hp_a": 16,
+          "hp_b": 0,
+          "margin_a": 16,
+          "seq_a": "GGRRRRRRBRR",
+          "seq_b": "RGRRRRRRRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 11,
+          "hp_a": 0,
+          "hp_b": 16,
+          "margin_a": -16,
+          "seq_a": "RGRRRRRRRRR",
+          "seq_b": "GGRRRRRRBRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v4",
+      "b": "rl_champion_v6",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": -15,
+          "hp_b": 6,
+          "margin_a": -21,
+          "seq_a": "GGRRRRRRBRRRR",
+          "seq_b": "RGRRRRRRBGGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": 6,
+          "hp_b": -15,
+          "margin_a": 21,
+          "seq_a": "RGRRRRRRBGGRR",
+          "seq_b": "GGRRRRRRBRRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v4",
+      "b": "rl_champion_v6_med",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": -8,
+          "hp_b": 4,
+          "margin_a": -12,
+          "seq_a": "GGRRRRRRGRGGR",
+          "seq_b": "GGRRRRBRRGBRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": 4,
+          "hp_b": -8,
+          "margin_a": 12,
+          "seq_a": "GGRRRRBRRGBRR",
+          "seq_b": "GGRRRRRRGRGGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v4",
+      "b": "rl_champion_v7",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": -9,
+          "hp_b": -6,
+          "margin_a": -3,
+          "seq_a": "GGRRRRRRGRGRR",
+          "seq_b": "GGRRRRBRRGGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": -6,
+          "hp_b": -9,
+          "margin_a": 3,
+          "seq_a": "GGRRRRBRRGGRR",
+          "seq_b": "GGRRRRRRGRGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v4",
+      "b": "tri_RGB4",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -6,
+          "hp_b": -5,
+          "margin_a": -1,
+          "seq_a": "GGRGRRRRGGRR",
+          "seq_b": "RGGRRRBGRBRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": -5,
+          "hp_b": -6,
+          "margin_a": 1,
+          "seq_a": "RGGRRRBGRBRR",
+          "seq_b": "GGRGRRRRGGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v4",
+      "b": "dual_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": 16,
+          "hp_b": 0,
+          "margin_a": 16,
+          "seq_a": "GGRRGGRRGGRGG",
+          "seq_b": "GBGGBBBGGBGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": 0,
+          "hp_b": 16,
+          "margin_a": -16,
+          "seq_a": "GBGGBBBGGBGGG",
+          "seq_b": "GGRRGGRRGGRGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v4",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 15,
+          "hp_a": 3,
+          "hp_b": -1,
+          "margin_a": 4,
+          "seq_a": "GGRGRRGRGRGRRGG",
+          "seq_b": "RGGRRGRGRGRRGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 15,
+          "hp_a": -1,
+          "hp_b": 3,
+          "margin_a": -4,
+          "seq_a": "RGGRRGRGRGRRGRR",
+          "seq_b": "GGRGRRGRGRGRRGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v5",
+      "b": "rl_champion_v6",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 11,
+          "hp_a": -8,
+          "hp_b": -4,
+          "margin_a": -4,
+          "seq_a": "RRRRGGRRGGR",
+          "seq_b": "RRRRGGRRBRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 11,
+          "hp_a": -4,
+          "hp_b": -8,
+          "margin_a": 4,
+          "seq_a": "RRRRGGRRBRR",
+          "seq_b": "RRRRGGRRGGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v5",
+      "b": "rl_champion_v6_med",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 14,
+          "hp_a": -8,
+          "hp_b": 8,
+          "margin_a": -16,
+          "seq_a": "RGRRRGRGRRBGGG",
+          "seq_b": "GGRRGBGRGGRBGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 14,
+          "hp_a": 8,
+          "hp_b": -8,
+          "margin_a": 16,
+          "seq_a": "GGRRGBGRGGRBGR",
+          "seq_b": "RGRRRGRGRRBGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v5",
+      "b": "rl_champion_v7",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -1,
+          "hp_b": 4,
+          "margin_a": -5,
+          "seq_a": "RGRRRRRRGRGR",
+          "seq_b": "GGRRRRRBRRGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 4,
+          "hp_b": -1,
+          "margin_a": 5,
+          "seq_a": "GGRRRRRBRRGR",
+          "seq_b": "RGRRRRRRGRGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v5",
+      "b": "tri_RGB4",
+      "games_per_seat": 1,
+      "score_a": 0.5,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 0.0,
+          "rounds": 11,
+          "hp_a": -1,
+          "hp_b": -1,
+          "margin_a": 0,
+          "seq_a": "RRRGGRRBGGR",
+          "seq_b": "RRGGBRRBGGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 0.0,
+          "rounds": 11,
+          "hp_a": -1,
+          "hp_b": -1,
+          "margin_a": 0,
+          "seq_a": "RRGGBRRBGGR",
+          "seq_b": "RRRGGRRBGGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v5",
+      "b": "dual_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 14,
+          "hp_a": 12,
+          "hp_b": -11,
+          "margin_a": 23,
+          "seq_a": "RGRGRRGRGGRGRR",
+          "seq_b": "GGBGBBBGGBGGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 14,
+          "hp_a": -11,
+          "hp_b": 12,
+          "margin_a": -23,
+          "seq_a": "GGBGBBBGGBGGGG",
+          "seq_b": "RGRGRRGRGGRGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v5",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 10,
+          "hp_a": 7,
+          "hp_b": -6,
+          "margin_a": 13,
+          "seq_a": "RRRGGRRGBR",
+          "seq_b": "RRGRGRRRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 10,
+          "hp_a": -6,
+          "hp_b": 7,
+          "margin_a": -13,
+          "seq_a": "RRGRGRRRRR",
+          "seq_b": "RRRGGRRGBR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6",
+      "b": "rl_champion_v6_med",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -1,
+          "hp_b": 3,
+          "margin_a": -4,
+          "seq_a": "RGRRRGRRBGGR",
+          "seq_b": "GGRRGBGRRGGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 3,
+          "hp_b": -1,
+          "margin_a": 4,
+          "seq_a": "GGRRGBGRRGGR",
+          "seq_b": "RGRRRGRRBGGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6",
+      "b": "rl_champion_v7",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -1,
+          "hp_b": 4,
+          "margin_a": -5,
+          "seq_a": "RGRRRRRRGRGR",
+          "seq_b": "GGRRRRRBRRGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 4,
+          "hp_b": -1,
+          "margin_a": 5,
+          "seq_a": "GGRRRRRBRRGR",
+          "seq_b": "RGRRRRRRGRGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6",
+      "b": "tri_RGB4",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 10,
+          "hp_a": -3,
+          "hp_b": 1,
+          "margin_a": -4,
+          "seq_a": "RRRGGRRGRR",
+          "seq_b": "RRGGBRRBGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 10,
+          "hp_a": 1,
+          "hp_b": -3,
+          "margin_a": 4,
+          "seq_a": "RRGGBRRBGG",
+          "seq_b": "RRRGGRRGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6",
+      "b": "dual_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": 9,
+          "hp_b": -12,
+          "margin_a": 21,
+          "seq_a": "RGRRRGRRGRGRR",
+          "seq_b": "GGBGBBGBBGGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": -12,
+          "hp_b": 9,
+          "margin_a": -21,
+          "seq_a": "GGBGBBGBBGGGG",
+          "seq_b": "RGRRRGRRGRGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 7,
+          "hp_b": -2,
+          "margin_a": 9,
+          "seq_a": "RRRGGRRGBGBB",
+          "seq_b": "RRGRGRRRRRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -2,
+          "hp_b": 7,
+          "margin_a": -9,
+          "seq_a": "RRGRGRRRRRRR",
+          "seq_b": "RRRGGRRGBGBB",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6_med",
+      "b": "rl_champion_v7",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": 1,
+          "hp_b": -7,
+          "margin_a": 8,
+          "seq_a": "GGRRRRBGRGGRR",
+          "seq_b": "GGRRRRBRGGRRG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": -7,
+          "hp_b": 1,
+          "margin_a": -8,
+          "seq_a": "GGRRRRBRGGRRG",
+          "seq_b": "GGRRRRBGRGGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6_med",
+      "b": "tri_RGB4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 5,
+          "hp_b": -3,
+          "margin_a": 8,
+          "seq_a": "GGRGGBGRBBGG",
+          "seq_b": "RGGRRGBRRBRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -3,
+          "hp_b": 5,
+          "margin_a": -8,
+          "seq_a": "RGGRRGBRRBRR",
+          "seq_b": "GGRGGBGRBBGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6_med",
+      "b": "dual_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 16,
+          "hp_a": 16,
+          "hp_b": -11,
+          "margin_a": 27,
+          "seq_a": "GGRRGGRRGGRGBGBR",
+          "seq_b": "GBGGBBBGGBGGGGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 16,
+          "hp_a": -11,
+          "hp_b": 16,
+          "margin_a": -27,
+          "seq_a": "GBGGBBBGGBGGGGGG",
+          "seq_b": "GGRRGGRRGGRGBGBR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v6_med",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 16,
+          "hp_a": 8,
+          "hp_b": -8,
+          "margin_a": 16,
+          "seq_a": "GGRGGBGRRGBBBBGR",
+          "seq_b": "RGGRRGGRRRRRRRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 16,
+          "hp_a": -8,
+          "hp_b": 8,
+          "margin_a": -16,
+          "seq_a": "RGGRRGGRRRRRRRRR",
+          "seq_b": "GGRGGBGRRGBBBBGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v7",
+      "b": "tri_RGB4",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -6,
+          "hp_b": -5,
+          "margin_a": -1,
+          "seq_a": "GGRGRRRRGGRR",
+          "seq_b": "RGGRRRBGRBRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": -5,
+          "hp_b": -6,
+          "margin_a": 1,
+          "seq_a": "RGGRRRBGRBRR",
+          "seq_b": "GGRGRRRRGGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v7",
+      "b": "dual_BG3",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 15,
+          "hp_a": 11,
+          "hp_b": -10,
+          "margin_a": 21,
+          "seq_a": "GGRRGGRRGGGBBRR",
+          "seq_b": "GBGGBBBGGBGGGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 15,
+          "hp_a": -10,
+          "hp_b": 11,
+          "margin_a": -21,
+          "seq_a": "GBGGBBBGGBGGGGG",
+          "seq_b": "GGRRGGRRGGGBBRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "rl_champion_v7",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 15,
+          "hp_a": 3,
+          "hp_b": -1,
+          "margin_a": 4,
+          "seq_a": "GGRGRRGRGRGRRGG",
+          "seq_b": "RGGRRGRGRGRRGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 15,
+          "hp_a": -1,
+          "hp_b": 3,
+          "margin_a": -4,
+          "seq_a": "RGGRRGRGRGRRGRR",
+          "seq_b": "GGRGRRGRGRGRRGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "tri_RGB4",
+      "b": "dual_BG3",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -4,
+          "hp_b": 6,
+          "margin_a": -10,
+          "seq_a": "RGGRRGBRGRRR",
+          "seq_b": "GGBBGBGBBGGB",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 6,
+          "hp_b": -4,
+          "margin_a": 10,
+          "seq_a": "GGBBGBGBBGGB",
+          "seq_b": "RGGRRGBRGRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "tri_RGB4",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 10,
+          "hp_a": 7,
+          "hp_b": -3,
+          "margin_a": 10,
+          "seq_a": "RRGGBRRGBR",
+          "seq_b": "RRGGRGRRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 10,
+          "hp_a": -3,
+          "hp_b": 7,
+          "margin_a": -10,
+          "seq_a": "RRGGRGRRRR",
+          "seq_b": "RRGGBRRGBR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "dual_BG3",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 12,
+          "hp_b": -4,
+          "margin_a": 16,
+          "seq_a": "GGBBGBGBBGGB",
+          "seq_b": "RGGRRGGRGRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -4,
+          "hp_b": 12,
+          "margin_a": -16,
+          "seq_a": "RGGRRGGRGRRR",
+          "seq_b": "GGBBGBGBBGGB",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    }
+  ],
+  "rules": "add_med"
+}

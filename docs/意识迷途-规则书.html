@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>意识迷途 · 规则书</title>
+<style>
+  :root{
+    --ink:#20242b;
+    --muted:#6b7280;
+    --line:#e4ded1;
+    --paper:#f6f2e9;
+    --card:#fffdf8;
+    --red:#d64550;
+    --red-deep:#a92c37;
+    --green:#2f9367;
+    --green-deep:#1f6b4a;
+    --blue:#3f7fe0;
+    --blue-deep:#2657b0;
+    --gold:#b98a2f;
+    --shadow:0 12px 34px rgba(35,28,15,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:ui-serif,"Songti SC","Noto Serif CJK SC","Times New Roman",serif;line-height:1.25;margin:0}
+  p{margin:.7em 0}
+  a{color:var(--blue-deep)}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    background:
+      radial-gradient(circle at 18% 0%, rgba(63,127,224,.28), transparent 42%),
+      radial-gradient(circle at 82% 18%, rgba(214,69,80,.20), transparent 42%),
+      linear-gradient(180deg,#151a21 0%,#10141a 100%);
+    color:#f3f1ea;
+    padding:72px 24px 58px;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:42px 42px;
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.8),transparent 85%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;max-width:980px;margin:0 auto}
+  .eyebrow{letter-spacing:.18em;font-size:12px;text-transform:uppercase;color:#aeb7c6;margin-bottom:16px}
+  .hero h1{font-size:clamp(46px,8vw,82px);letter-spacing:.06em;font-weight:700;margin:0 0 14px}
+  .lede{max-width:760px;font-size:clamp(15px,2.1vw,18px);color:#d9dee7;line-height:1.9}
+  .color-row{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+  .chip{
+    width:46px;height:46px;border-radius:12px;display:inline-grid;place-items:center;
+    color:#fff;font-weight:800;font-size:19px;box-shadow:0 6px 16px rgba(0,0,0,.22);
+    flex:0 0 auto;
+  }
+  .chip.r{background:linear-gradient(145deg,#ef606a,var(--red-deep))}
+  .chip.g{background:linear-gradient(145deg,#46c28b,var(--green-deep))}
+  .chip.b{background:linear-gradient(145deg,#5f9af8,var(--blue-deep))}
+  .hero .chip{width:54px;height:54px;font-size:22px}
+  .meta{margin-top:24px;font-size:13px;color:#98a2b3}
+
+  /* ---------- layout ---------- */
+  main{max-width:980px;margin:0 auto;padding:46px 24px 80px}
+  section{scroll-margin-top:24px;margin:0 0 54px}
+  .section-head{margin-bottom:20px}
+  .kicker{font-size:12px;letter-spacing:.16em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:6px}
+  .section-head h2{font-size:clamp(24px,3.6vw,32px)}
+  .section-head p{color:var(--muted);margin-top:8px}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+  .soft{background:rgba(255,255,255,.55);border:1px solid var(--line);border-radius:16px}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .stat{padding:20px 18px}
+  .stat-num{font-family:ui-serif,"Songti SC",serif;font-size:34px;font-weight:700;line-height:1}
+  .stat-label{font-size:13px;color:var(--muted);margin-top:6px}
+  .stat small{display:block;color:#9aa3b2;font-size:12px;margin-top:4px}
+
+  /* ---------- flow ---------- */
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .step{position:relative;padding:18px 16px 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+  .step:not(:last-child)::after{
+    content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);
+    color:#b3aa98;font-size:18px;font-weight:700;
+  }
+  .step-num{
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;
+    background:#1d232c;color:#fff;margin-bottom:10px;
+  }
+  .step h3{font-size:16px;margin-bottom:4px}
+  .step p{font-size:13px;color:var(--muted);margin:0}
+  .note{margin-top:14px;padding:14px 16px;border-left:4px solid var(--gold);background:#fbf6e8;border-radius:0 12px 12px 0;font-size:14px;color:#5b4a24}
+
+  /* ---------- queue ---------- */
+  .queue-card{padding:24px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+  .queue-side{min-width:118px}
+  .mini-label{font-size:11px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:4px}
+  .queue-side strong{font-size:15px}
+  .slots{display:flex;gap:9px;flex-wrap:wrap;justify-content:center}
+  .slot{
+    width:64px;height:64px;border-radius:14px;display:grid;place-items:center;
+    color:#fff;font-weight:800;font-size:23px;box-shadow:0 7px 16px rgba(35,25,10,.16);
+  }
+  .slot.r{background:linear-gradient(145deg,#ef606a,var(--red-deep))}
+  .slot.g{background:linear-gradient(145deg,#46c28b,var(--green-deep))}
+  .slot.b{background:linear-gradient(145deg,#5f9af8,var(--blue-deep))}
+  .queue-ends{display:flex;justify-content:space-between;max-width:420px;margin:8px auto 0;color:var(--muted);font-size:12px}
+  .queue-caption{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}
+
+  /* ---------- table ---------- */
+  .table-wrap{overflow-x:auto;border-radius:16px}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;min-width:560px}
+  th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{font-size:12px;letter-spacing:.06em;color:var(--muted);font-weight:700;background:#fbf8f1}
+  tr:last-child td{border-bottom:none}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .row-r td:first-child{box-shadow:inset 4px 0 0 var(--red)}
+  .row-g td:first-child{box-shadow:inset 4px 0 0 var(--green)}
+  .row-b td:first-child{box-shadow:inset 4px 0 0 var(--blue)}
+  .tchip{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;color:#fff;font-weight:800;font-size:13px;vertical-align:middle;margin-right:2px}
+  .tchip.r{background:var(--red)} .tchip.g{background:var(--green)} .tchip.b{background:var(--blue)}
+
+  /* ---------- rgb ---------- */
+  .rgb-card{padding:24px;background:linear-gradient(135deg,#fffdf8,#f4f7ff);border:1px solid #d9e3f8;border-radius:18px;box-shadow:var(--shadow)}
+  .rgb-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .rgb-line .chip{width:38px;height:38px;font-size:16px;border-radius:10px}
+  .formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;background:#fff;border:1px solid #d9e3f8;border-radius:10px;padding:10px 14px;color:#1e3a6b}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;background:#eef3ff;color:var(--blue-deep);border:1px solid #d7e3ff}
+  .pill.gold{background:#fbf3df;color:#7a5a16;border-color:#eeddb4}
+
+  /* ---------- window / triple ---------- */
+  .demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .demo{padding:20px}
+  .demo h3{font-size:17px;margin-bottom:10px}
+  .window{display:flex;gap:8px;margin:12px 0}
+  .window .slot{width:49px;height:49px;font-size:18px;border-radius:11px}
+  .checklist{margin:10px 0 0;padding-left:20px;color:#4b5563;font-size:14px}
+  .checklist li{margin:4px 0}
+  .triple{display:flex;gap:8px;align-items:center;margin:14px 0}
+  .triple .slot{width:52px;height:52px;font-size:19px}
+  .cross{font-size:34px;color:var(--red);font-weight:800;margin-left:6px}
+  .zero{font-family:ui-monospace,monospace;font-weight:800;color:var(--red-deep);background:#fff0f1;border:1px solid #f3c6ca;border-radius:10px;padding:6px 10px}
+
+  /* ---------- examples ---------- */
+  .example{padding:22px}
+  .example h3{font-size:18px;margin-bottom:10px}
+  .example .table-wrap{margin:12px 0}
+  .result{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .result > div{background:#fbf8f1;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13px}
+  .result strong{font-family:ui-serif,"Songti SC",serif;font-size:20px}
+
+  /* ---------- win ---------- */
+  .win-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .win-card{padding:22px}
+  .win-card .big{font-family:ui-serif,"Songti SC",serif;font-size:42px;font-weight:700;line-height:1;margin-bottom:8px}
+  .win-card p{color:var(--muted);font-size:14px;margin:0}
+
+  /* ---------- faq ---------- */
+  details.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0;box-shadow:0 6px 18px rgba(35,28,15,.04)}
+  details.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";color:var(--gold);font-size:20px;font-weight:700}
+  details.faq[open] summary::after{content:"–"}
+  details.faq p{color:#4b5563;font-size:14px;margin:10px 0 0}
+
+  /* ---------- quick ---------- */
+  .quick{background:#151a21;color:#e8e4d8;border-radius:18px;padding:24px;overflow:auto;box-shadow:var(--shadow)}
+  .quick pre{margin:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.85;white-space:pre-wrap}
+  .quick .r{color:#ff8a93}.quick .g{color:#7fe0b2}.quick .b{color:#8fb8ff}.quick .y{color:#e8c979}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center;padding:26px 24px 40px}
+  footer strong{color:var(--ink)}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:820px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .flow{grid-template-columns:1fr}
+    .step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%)}
+    .demo-grid,.win-grid{grid-template-columns:1fr}
+    .queue-card{justify-content:center}
+  }
+  @media (max-width:480px){
+    .slot{width:52px;height:52px;font-size:19px}
+    .window .slot{width:42px;height:42px;font-size:15px}
+    .hero{padding:54px 18px 44px}
+    main{padding:34px 18px 64px}
+  }
+
+  @media print{
+    body{background:#fff}
+    .hero{background:#fff;color:#111;padding:24px 0}
+    .hero::before{display:none}
+    .hero .lede,.meta,.eyebrow{color:#333}
+    .card,.demo,.stat,.step,table{box-shadow:none}
+    details.faq{break-inside:avoid}
+    section{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">双人同时暗牌 · 三色 · 一条 5 格记忆队列</div>
+    <h1>意识迷途</h1>
+    <p class="lede">两人同时暗出红、绿、蓝，牌会挤进一条公开的 5 格记忆队列；最旧的记忆被遗忘时，会永久强化你。像猜拳一样读对手，靠连击和节奏，先把对方 20 点生命打空。</p>
+    <div class="color-row">
+      <span class="chip r" title="红：冲动 / 攻击">R</span>
+      <span class="chip g" title="绿：守御 / 防御">G</span>
+      <span class="chip b" title="蓝：灵感 / 创意">B</span>
+    </div>
+    <div class="meta">规则版本 v3.4 + 三异色叠加（add_med，当前默认） · 名称暂定</div>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. overview -->
+  <section id="overview">
+    <div class="section-head">
+      <div class="kicker">01 / 概览</div>
+      <h2>三色、一条队列、二十点生命</h2>
+      <p>不需要棋盘，也不需要卡牌。三种颜色的任何东西都能玩：硬币、糖果、积木、扑克花色，甚至口头报颜色。</p>
+    </div>
+    <div class="stats">
+      <div class="stat card">
+        <div class="stat-num">20</div>
+        <div class="stat-label">生命</div>
+        <small>打到 ≤ 0 即输</small>
+      </div>
+      <div class="stat card">
+        <div class="stat-num">1 / 1</div>
+        <div class="stat-label">初始攻击 / 防御</div>
+        <small>上限 10</small>
+      </div>
+      <div class="stat card">
+        <div class="stat-num">4</div>
+        <div class="stat-label">初始创意力</div>
+        <small>上限 10</small>
+      </div>
+      <div class="stat card">
+        <div class="stat-num">5</div>
+        <div class="stat-label">记忆队列</div>
+        <small>最旧 → 最新</small>
+      </div>
+    </div>
+    <div class="note"><strong>核心特征：</strong>零随机。没有骰子、没有抽牌、没有洗牌。唯一的不确定性，是对手此刻在想什么。</div>
+  </section>
+
+  <!-- 2. setup -->
+  <section id="setup">
+    <div class="section-head">
+      <div class="kicker">02 / 初始状态</div>
+      <h2>开局摆好五样东西</h2>
+    </div>
+    <div class="table-wrap card">
+      <table>
+        <thead><tr><th>项目</th><th>初始值</th><th>上限</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>生命</td><td class="num">20</td><td class="num">—</td><td>降到 0 或以下即输</td></tr>
+          <tr><td>攻击力</td><td class="num">1</td><td class="num">10</td><td>红牌的攻击基础</td></tr>
+          <tr><td>防御力</td><td class="num">1</td><td class="num">10</td><td>绿牌的防御基础</td></tr>
+          <tr><td>创意力</td><td class="num">4</td><td class="num">10</td><td>三蓝的攻击基础</td></tr>
+          <tr><td>记忆队列</td><td class="num">空</td><td class="num">5 格</td><td>双方公开，按“最旧 → 最新”排列</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><strong>三种颜色：</strong>红 R＝冲动（攻击）；绿 G＝守御（防御）；蓝 B＝灵感（创意）。三种颜色无限供应。</div>
+  </section>
+
+  <!-- 3. turn flow -->
+  <section id="turn">
+    <div class="section-head">
+      <div class="kicker">03 / 回合流程</div>
+      <h2>每回合五个动作</h2>
+      <p>双方同时暗选；翻开后，先遗忘，再入队，最后结算。</p>
+    </div>
+    <div class="flow">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>暗选</h3>
+        <p>双方各自秘密选一张颜色。不能看对方这一手。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>亮牌</h3>
+        <p>两张牌同时翻开。此时才看到对方本轮的选择。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>遗忘</h3>
+        <p>若队列已满 5 格：弹出最旧一张，对应属性 +1（上限 10）。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>入队</h3>
+        <p>把本轮新牌放到队列最右端。队列始终公开。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <h3>结算</h3>
+        <p>伤害 = max(0, 对方攻击 − 自己防御)。双方同时受伤。</p>
+      </div>
+    </div>
+    <div class="note">
+      <strong>三个时序细节：</strong>
+      ① 先弹出升级，再入队，再结算——弹出的属性提升本轮立即生效；
+      ② 弹出的旧牌不再参与连击，连击只看当前队列；
+      ③ 队列公开，但本轮牌在翻开前是暗的。
+    </div>
+  </section>
+
+  <!-- 4. queue -->
+  <section id="queue">
+    <div class="section-head">
+      <div class="kicker">04 / 记忆队列</div>
+      <h2>整个战场就是一条 5 格队列</h2>
+      <p>队列满 5 格后，每回合都是“左边弹出、右边进入”。弹出的颜色决定永久升级哪一项属性。</p>
+    </div>
+    <div class="queue-card card">
+      <div class="queue-side">
+        <div class="mini-label">满 5 格时</div>
+        <strong>最旧弹出</strong><br>
+        <span class="pill gold">对应属性 +1</span>
+      </div>
+      <div>
+        <div class="slots">
+          <div class="slot r">R</div>
+          <div class="slot r">R</div>
+          <div class="slot g">G</div>
+          <div class="slot g">G</div>
+          <div class="slot b">B</div>
+        </div>
+        <div class="queue-ends"><span>最旧</span><span>最新</span></div>
+      </div>
+      <div class="queue-side" style="text-align:right">
+        <div class="mini-label">本轮</div>
+        <strong>新牌入队</strong><br>
+        <span class="pill">放到最右</span>
+      </div>
+    </div>
+    <div class="queue-caption">弹出 R → 攻击力 +1；弹出 G → 防御力 +1；弹出 B → 创意力 +1。属性到 10 后不再增长。</div>
+  </section>
+
+  <!-- 5. effects -->
+  <section id="effects">
+    <div class="section-head">
+      <div class="kicker">05 / 基础效果</div>
+      <h2>四张表看懂所有攻击与防御</h2>
+      <p>“连续两张”＝本轮与上一轮同色。“三连封锁”＝本轮与过去两轮同色。</p>
+    </div>
+    <div class="table-wrap card">
+      <table>
+        <thead><tr><th>本轮出牌</th><th>攻击输出</th><th>防御输出</th><th>关键词</th></tr></thead>
+        <tbody>
+          <tr class="row-r"><td><span class="tchip r">R</span> 红（单张）</td><td class="num">攻击力</td><td class="num">0</td><td>攻击回合裸奔</td></tr>
+          <tr class="row-r"><td><span class="tchip r">R</span><span class="tchip r">R</span> 连续两张红</td><td class="num">2 × 攻击力 + 1</td><td class="num">0</td><td>双红爆发</td></tr>
+          <tr class="row-g"><td><span class="tchip g">G</span> 绿（单张）</td><td class="num">0</td><td class="num">防御力</td><td>守御</td></tr>
+          <tr class="row-g"><td><span class="tchip g">G</span><span class="tchip g">G</span> 连续两张绿</td><td class="num">防御力 + 1</td><td class="num">2 × 防御力</td><td>双绿反击</td></tr>
+          <tr class="row-b"><td><span class="tchip b">B</span> 蓝（单张）</td><td class="num">0</td><td class="num">0</td><td>蓝本身不攻击</td></tr>
+          <tr class="row-b"><td><span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip b">B</span> 三蓝触发</td><td class="num">创意力</td><td class="num">0</td><td>高额爆发（3 蓝不连续）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <strong>三蓝触发条件：</strong>队列满 5 格 · 5 格中恰好 3 张蓝，且这 3 张蓝<strong>不能连续</strong>（5 格内不能出现 BBB） · 本轮出蓝。
+      如果 BBB 正好是最后三张，先触发三连封锁。
+    </div>
+    <div class="note" style="border-left-color:var(--red);background:#fff1f2;color:#6b2a30">
+      <strong>三连封锁：</strong>本轮与过去两轮同色 → 本轮攻击 0、防御 0、无连击。牌仍入队，未来弹出仍升级。
+      <strong>第三张绿也没有防御</strong>——三连的回合就是纯挨打回合。
+    </div>
+  </section>
+
+  <!-- 6. rgb -->
+  <section id="rgb">
+    <div class="section-head">
+      <div class="kicker">06 / 三异色叠加（当前默认）</div>
+      <h2>最近三张凑齐 R / G / B，就多打一下</h2>
+      <p>只看最近三张（本轮 + 前两轮），不要求队列满 5 格。</p>
+    </div>
+    <div class="rgb-card">
+      <div class="rgb-line">
+        <span class="chip r">R</span><span class="chip g">G</span><span class="chip b">B</span>
+        <span style="color:#7b8794;font-weight:700">→</span>
+        <span class="formula">攻击 = 本轮基础攻击 + 中位数(攻击力, 防御力, 创意力)</span>
+      </div>
+      <div class="table-wrap" style="box-shadow:none;background:transparent">
+        <table style="min-width:0;background:transparent">
+          <thead><tr><th>攻击力</th><th>防御力</th><th>创意力</th><th>中位数</th></tr></thead>
+          <tbody>
+            <tr><td class="num">1</td><td class="num">1</td><td class="num">8</td><td class="num"><strong>1</strong></td></tr>
+            <tr><td class="num">3</td><td class="num">5</td><td class="num">8</td><td class="num"><strong>5</strong></td></tr>
+            <tr><td class="num">5</td><td class="num">2</td><td class="num">8</td><td class="num"><strong>5</strong></td></tr>
+            <tr><td class="num">10</td><td class="num">4</td><td class="num">7</td><td class="num"><strong>7</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:13.5px;color:#4b5563;margin-top:12px">
+        <strong>基础攻击</strong>＝本轮颜色原本能造成的攻击：单红＝攻击力；双红＝2×攻击力+1；双绿＝防御力+1；三蓝＝创意力；其他＝0。<br>
+        <strong>互斥：</strong>三色与双红/双绿不能同时触发；<strong>可与三蓝叠加</strong>。三连封锁优先。<br>
+        <strong>防御不变：</strong>绿回合仍有防御；红/蓝回合仍是 0。绿结尾的三色 = “一边防御一边攻击”。
+      </p>
+    </div>
+  </section>
+
+  <!-- 7. demos -->
+  <section id="demos">
+    <div class="section-head">
+      <div class="kicker">07 / 关键判定</div>
+      <h2>三蓝、三色、三连，一眼分清</h2>
+    </div>
+    <div class="demo-grid">
+      <div class="demo card">
+        <h3><span class="pill">三蓝</span> 满 5 · 恰好 3 蓝（不连续） · 本轮出蓝</h3>
+        <div class="window">
+          <div class="slot b">B</div>
+          <div class="slot b">B</div>
+          <div class="slot r">R</div>
+          <div class="slot g">G</div>
+          <div class="slot b">B</div>
+        </div>
+        <ul class="checklist">
+          <li>队列满 5 格</li>
+          <li>5 格中恰好 3 张蓝，且三蓝不连续（无 BBB）</li>
+          <li>本轮出的是蓝</li>
+        </ul>
+        <p style="font-size:13px;color:var(--muted);margin-top:10px">→ 攻击 = 创意力；防御 = 0。</p>
+      </div>
+      <div class="demo card">
+        <h3><span class="pill gold">三异色</span> 最近三张 R/G/B 各一</h3>
+        <div class="window">
+          <div class="slot r">R</div>
+          <div class="slot g">G</div>
+          <div class="slot b">B</div>
+        </div>
+        <ul class="checklist">
+          <li>只看最近三张，不要求满 5 格</li>
+          <li>顺序不限</li>
+          <li>攻击 += 中位数(攻, 防, 创)</li>
+          <li>防御按本轮颜色正常结算</li>
+        </ul>
+        <p style="font-size:13px;color:var(--muted);margin-top:10px">→ 与双红/双绿互斥；可与三蓝叠加。</p>
+      </div>
+      <div class="demo card" style="grid-column:1/-1">
+        <h3><span class="pill" style="background:#fff1f2;border-color:#f3c6ca;color:#a92c37">三连封锁</span> 本轮 + 过去两轮同色</h3>
+        <div class="triple">
+          <div class="slot r">R</div>
+          <div class="slot r">R</div>
+          <div class="slot r">R</div>
+          <span class="cross">×</span>
+          <span class="zero">本轮 0 / 0</span>
+        </div>
+        <p style="font-size:13.5px;color:#4b5563;margin:0">
+          无攻击、无防御、无连击；牌仍入队，未来弹出仍升级。第三张绿也没有防御——三连回合纯挨打。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. examples -->
+  <section id="examples">
+    <div class="section-head">
+      <div class="kicker">08 / 完整示例</div>
+      <h2>从四回合到一次爆发</h2>
+    </div>
+
+    <div class="example card">
+      <h3>8.1 基础四回合：你 RRGG，对手 BBGG</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>回合</th><th>你</th><th>对手</th><th>你的队列</th><th>对手队列</th><th>结果</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>红 攻1/防0</td><td>蓝 攻0/防0</td><td><span class="tchip r">R</span></td><td><span class="tchip b">B</span></td><td>对手 −1 → 19</td></tr>
+            <tr><td>2</td><td>红 攻3/防0（双红）</td><td>蓝 攻0/防0</td><td><span class="tchip r">R</span><span class="tchip r">R</span></td><td><span class="tchip b">B</span><span class="tchip b">B</span></td><td>对手 −3 → 16</td></tr>
+            <tr><td>3</td><td>绿 攻0/防1</td><td>绿 攻0/防1</td><td><span class="tchip r">R</span><span class="tchip r">R</span><span class="tchip g">G</span></td><td><span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip g">G</span></td><td>互挡，0</td></tr>
+            <tr><td>4</td><td>绿 攻2/防2（双绿）</td><td>绿 攻2/防2（双绿）</td><td><span class="tchip r">R</span><span class="tchip r">R</span><span class="tchip g">G</span><span class="tchip g">G</span></td><td><span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip g">G</span><span class="tchip g">G</span></td><td>互相抵消，0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:14px;color:#4b5563">
+        <strong>第 5 回合的教训：</strong>对手队列是 <span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip g">G</span><span class="tchip g">G</span>，再出一张蓝 → <span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip g">G</span><span class="tchip g">G</span><span class="tchip b">B</span>，满 5、恰好 3 蓝且三蓝不连续（无 BBB）、本轮出蓝 → 三蓝触发，攻击＝创意力 4。
+        你出红吃 4 还手 1；出蓝吃 4；出绿则三连封锁，整轮 0/0 纯吃 4。<strong>三选一，最少吃 4 点。</strong>
+      </p>
+      <div class="note" style="margin-top:12px">此例没有触发三异色，用来先理解基础规则。</div>
+    </div>
+
+    <div class="example card" style="margin-top:18px">
+      <h3>8.2 三异色 + 三蓝同时触发：BBRGB</h3>
+      <p style="color:var(--muted);font-size:14px">你的队列（最旧 → 最新）为 <span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip r">R</span><span class="tchip g">G</span>，本轮出 <span class="tchip b">B</span>；此时攻1 / 防1 / 创8。</p>
+      <div class="window">
+        <div class="slot b">B</div>
+        <div class="slot b">B</div>
+        <div class="slot r">R</div>
+        <div class="slot g">G</div>
+        <div class="slot b">B</div>
+      </div>
+      <div class="result">
+        <div>三蓝基础攻击<br><strong>创意力 8</strong></div>
+        <div>三色中位数<br><strong>median(1,1,8) = 1</strong></div>
+        <div>最终攻击<br><strong style="color:var(--blue-deep)">9</strong></div>
+        <div>防御<br><strong>0</strong></div>
+      </div>
+      <p style="font-size:13.5px;color:#4b5563;margin-top:12px">
+        如果队列只有 <span class="tchip r">R</span><span class="tchip g">G</span>，本轮出 <span class="tchip b">B</span>：基础攻击 0（单蓝不攻击），三色给中位数（例如 3）→ 攻击 3。<br>
+        如果是 <span class="tchip r">R</span><span class="tchip b">B</span> 后出 <span class="tchip g">G</span>：基础攻击 0，三色给中位数（例如 4）→ 攻击 4，且防御＝防御力。<strong>一边防御一边攻击。</strong>
+      </p>
+    </div>
+
+    <div class="example card" style="margin-top:18px">
+      <h3>8.3 弹出升级：旧记忆变成永久属性</h3>
+      <p style="color:var(--muted);font-size:14px">队列已满 <span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip r">R</span><span class="tchip g">G</span><span class="tchip b">B</span>，本轮出 <span class="tchip g">G</span>。</p>
+      <div class="result">
+        <div>① 弹出最旧 <span class="tchip b">B</span><br><strong>创意力 +1</strong></div>
+        <div>② 队列变 <span class="tchip b">B</span><span class="tchip r">R</span><span class="tchip g">G</span><span class="tchip b">B</span><br><strong>再入队 G</strong></div>
+        <div>③ 最近三张 <span class="tchip g">G</span><span class="tchip b">B</span><span class="tchip g">G</span><br><strong>不触发三色</strong></div>
+        <div>④ 本轮单绿<br><strong>攻击 0 / 防御 = 防御力</strong></div>
+      </div>
+      <p style="font-size:13.5px;color:#4b5563;margin-top:12px">虽然本轮是绿、不直接用创意力，但弹出的 B 已经把创意力永久提高了——<strong>你今天出的每张牌，都在为几回合后的爆发买单。</strong></p>
+    </div>
+  </section>
+
+  <!-- 9. win -->
+  <section id="win">
+    <div class="section-head">
+      <div class="kicker">09 / 伤害与胜负</div>
+      <h2>同时结算，先到 0 者输</h2>
+    </div>
+    <div class="win-grid">
+      <div class="win-card card">
+        <div class="big">≤ 0</div>
+        <p>把对方生命打到 0 或以下即获胜。伤害 = max(0, 对方攻击 − 自己防御)；防御高于攻击时伤害为 0，没有治疗。</p>
+      </div>
+      <div class="win-card card">
+        <div class="big">同亡</div>
+        <p>双方同时 ≤0：生命更接近 0 者胜（−2 胜 −5；0 胜 −3）。生命完全相同才平。生命可以降到 0 以下。</p>
+      </div>
+    </div>
+    <div class="note"><strong>关于 400 回合：</strong>它只是程序/比赛的安全上限，不是核心规则。正式对局通常 10–20 回合结束；若约定打到上限仍未分胜负，可判平。</div>
+  </section>
+
+  <!-- 10. faq -->
+  <section id="faq">
+    <div class="section-head">
+      <div class="kicker">10 / 常见误读</div>
+      <h2>新手最容易搞错的九件事</h2>
+    </div>
+
+    <details class="faq"><summary>三蓝是“至少 3 张蓝”吗？</summary><p>不是。必须<strong>恰好 3 张蓝</strong>；4 张或 5 张蓝都不触发。</p></details>
+    <details class="faq"><summary>三蓝只要队列里有 3 张蓝就行吗？</summary><p>还要<strong>队列满 5 格</strong>、<strong>本轮出蓝</strong>、且<strong>这 3 张蓝不连续（5 格内没有 BBB）</strong>。</p></details>
+    <details class="faq"><summary>三色需要队列满 5 格吗？</summary><p>不需要。只看最近三张（本轮 + 前两轮）是否 R/G/B 各一。</p></details>
+    <details class="faq"><summary>三色能和双红 / 双绿叠加吗？</summary><p>不能。双红/双绿要求最近两张同色，三色要求最近三张全不同，结构上互斥。</p></details>
+    <details class="faq"><summary>三色能和双蓝 / 三蓝叠加吗？</summary><p>能。三蓝给基础攻击，三色再加中位数；例如 <span class="tchip b">B</span><span class="tchip b">B</span><span class="tchip r">R</span><span class="tchip g">G</span><span class="tchip b">B</span> 就是“创意力 + 中位数”。</p></details>
+    <details class="faq"><summary>三连封锁的绿牌还有防御吗？</summary><p>没有。整轮攻击 0、防御 0；第三张绿也救不了你。</p></details>
+    <details class="faq"><summary>弹出的牌还算连击吗？</summary><p>不算。连击只看当前队列里的最后两张/三张；弹出的旧牌已经离开队列。</p></details>
+    <details class="faq"><summary>弹出升级本轮生效吗？</summary><p>生效。顺序是“弹出升级 → 新牌入队 → 结算”。</p></details>
+    <details class="faq"><summary>同时死亡怎么判？</summary><p>生命更接近 0 者胜；生命完全相同才平。</p></details>
+  </section>
+
+  <!-- 11. quick -->
+  <section id="quick">
+    <div class="section-head">
+      <div class="kicker">11 / 一页速查</div>
+      <h2>开局前看这一块就够了</h2>
+    </div>
+    <div class="quick">
+<pre><span class="y">初始</span>：生命 20 / 攻击 1 / 防御 1 / 创意 4 / 队列空（5 格）
+
+<span class="y">每回合</span>：
+  ① 双方暗选
+  ② 同时亮牌
+  ③ 队列满 5 → 弹出最旧，对应属性 +1（上限 10）
+  ④ 新牌入队（最右）
+  ⑤ 结算：伤害 = max(0, 对方攻击 − 自己防御)
+
+<span class="y">基础攻击 / 防御</span>：
+  <span class="r">红</span>      = 攻击力 / 0
+  <span class="r">双红</span>    = 2×攻击力+1 / 0
+  <span class="g">绿</span>      = 0 / 防御力
+  <span class="g">双绿</span>    = 防御力+1 / 2×防御力
+  <span class="b">蓝</span>      = 0 / 0
+  <span class="b">三蓝</span>    = 创意力 / 0
+            （满 5 · 恰好 3 蓝且不连续 · 本轮出蓝）
+
+<span class="y">三异色（默认）</span>：
+  最近三张 = R/G/B 各一 → 攻击 += 中位数(攻, 防, 创)
+  无队列长度要求；与双红/双绿互斥；可与三蓝叠加
+
+<span class="y">三连封锁</span>：
+  本轮 + 前两轮同色 → 本轮 0/0，无连击
+  （牌仍入队；未来弹出仍升级）
+
+<span class="y">胜负</span>：
+  对方生命 ≤0 即胜
+  同时 ≤0：生命更接近 0 者胜；完全相同平
+  400 回合只是比赛安全上限，不是核心终局</pre>
+    </div>
+  </section>
+
+  <!-- 12. design note -->
+  <section id="design">
+    <div class="section-head">
+      <div class="kicker">12 / 设计备注</div>
+      <h2>为什么是“一维”</h2>
+    </div>
+    <div class="card" style="padding:22px">
+      <p style="margin-top:0"><strong>一维序列，而不是二维棋盘。</strong>整个战场就是一条 5 格公开队列；深度来自时间（韵律、连击、相位），而不是空间。</p>
+      <p><strong>半透明暗牌。</strong>铺垫公开（队列），当前选择暗藏（同时翻开）。</p>
+      <p><strong>历史转属性。</strong>弹出最旧牌会永久强化对应属性；弃牌不是损耗，而是成长。</p>
+      <p><strong>零随机。</strong>唯一的不确定性，是对手此刻在想什么。</p>
+      <p style="margin-bottom:0"><strong>三异色是当前默认。</strong>它把“最近三张全不同”变成一次额外攻击；经典 v3.4 可在开局约定关闭。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <strong>意识迷途</strong>（暂定名） · 规则版本 v3.4 + add_med<br>
+  若用于比赛，请在开局前确认是否启用三异色、是否设置回合上限。
+</footer>
+
+</body>
+</html>

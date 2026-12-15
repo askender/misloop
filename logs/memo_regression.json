@@ -1,0 +1,150 @@
+{
+  "games": 1,
+  "seed": 20261109,
+  "max_rounds": 400,
+  "results": {
+    "dual_BG3": {
+      "w": 2,
+      "d": 0,
+      "l": 2,
+      "pair_scores": {
+        "dual_GR4": 1.0,
+        "rl_champion": 0.0
+      },
+      "rating": 0.5,
+      "avg_margin": -4.5
+    },
+    "dual_GR4": {
+      "w": 0,
+      "d": 0,
+      "l": 4,
+      "pair_scores": {
+        "dual_BG3": 0.0,
+        "rl_champion": 0.0
+      },
+      "rating": 0.0,
+      "avg_margin": -6.5
+    },
+    "rl_champion": {
+      "w": 4,
+      "d": 0,
+      "l": 0,
+      "pair_scores": {
+        "dual_BG3": 1.0,
+        "dual_GR4": 1.0
+      },
+      "rating": 1.0,
+      "avg_margin": 11.0
+    }
+  },
+  "matches": [
+    {
+      "a": "dual_BG3",
+      "b": "dual_GR4",
+      "games_per_seat": 1,
+      "score_a": 1.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 11,
+          "hp_a": 6,
+          "hp_b": -2,
+          "margin_a": 8,
+          "seq_a": "GGBBGBGBBGB",
+          "seq_b": "RGGRRGGRRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 11,
+          "hp_a": -2,
+          "hp_b": 6,
+          "margin_a": -8,
+          "seq_a": "RGGRRGGRRRR",
+          "seq_b": "GGBBGBGBBGB",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "dual_BG3",
+      "b": "rl_champion",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 15,
+          "hp_a": -7,
+          "hp_b": 10,
+          "margin_a": -17,
+          "seq_a": "GBGGBGGBBGBGGGG",
+          "seq_b": "GGRRGGRRGRGRGRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 15,
+          "hp_a": 10,
+          "hp_b": -7,
+          "margin_a": 17,
+          "seq_a": "GGRRGGRRGRGRGRR",
+          "seq_b": "GBGGBGGBBGBGGGG",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    },
+    {
+      "a": "dual_GR4",
+      "b": "rl_champion",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 13,
+          "hp_a": -2,
+          "hp_b": 3,
+          "margin_a": -5,
+          "seq_a": "RGGRRGRGRGRRR",
+          "seq_b": "GGRRRRGRGRRGR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 13,
+          "hp_a": 3,
+          "hp_b": -2,
+          "margin_a": 5,
+          "seq_a": "GGRRRRGRGRRGR",
+          "seq_b": "RGGRRGRGRGRRR",
+          "capped": false,
+          "stats_a": {},
+          "stats_b": {}
+        }
+      ]
+    }
+  ]
+}

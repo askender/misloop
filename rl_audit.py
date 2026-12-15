@@ -23,8 +23,8 @@ from duel_env import BlockDuelEnv
 CYCLES = ["".join(p) for n in range(1, 6) for p in product("RGB", repeat=n)]
 
 
-def play(model, seq, games, eps, seed0):
-    env = BlockDuelEnv(opponent="cycle:" + seq, hp=20, seed=seed0)
+def play(model, seq, games, eps, seed0, rules="default"):
+    env = BlockDuelEnv(opponent="cycle:" + seq, hp=20, seed=seed0, rules=rules)
     rng = np.random.default_rng(seed0 + 17)
     rec = [0, 0, 0]                          # RL 胜/平/负
     margins, returns = [], []
@@ -51,13 +51,13 @@ def play(model, seq, games, eps, seed0):
             "return": round(float(np.mean(returns)), 3)}
 
 
-def audit(model_name, games, eps, seed0):
+def audit(model_name, games, eps, seed0, rules="default"):
     model = DQN.load(model_name)
     rows = []
     t0 = time.time()
     for i, seq in enumerate(CYCLES, 1):
-        greedy = play(model, seq, 1, 0.0, seed0)
-        sampled = play(model, seq, games, eps, seed0 + 1000)
+        greedy = play(model, seq, 1, 0.0, seed0, rules)
+        sampled = play(model, seq, games, eps, seed0 + 1000, rules)
         rows.append({"seq": seq, "greedy": greedy, "sampled": sampled})
         if i % 50 == 0:
             print(f"  {model_name}: {i}/363, {time.time()-t0:.0f}s", flush=True)
@@ -74,12 +74,14 @@ def main():
     ap.add_argument("--eps", type=float, default=0.05, help="采样时随机动作概率")
     ap.add_argument("--seed", type=int, default=30000)
     ap.add_argument("--top", type=int, default=20)
+    ap.add_argument("--rules", choices=("default", "v34", "add_min", "add_med"),
+                    default="default", help="规则变体（default=三异色叠加）")
     ap.add_argument("--out", default="logs/rl_cycle_audit.json")
     args = ap.parse_args()
 
-    output = {"games": args.games, "eps": args.eps, "models": {}}
+    output = {"games": args.games, "eps": args.eps, "rules": args.rules, "models": {}}
     for name in args.models:
-        rows = audit(name, args.games, args.eps, args.seed)
+        rows = audit(name, args.games, args.eps, args.seed, args.rules)
         output["models"][name] = rows
         print(f"\n== {name}: 最难打的固定循环（按 RL 采样胜率升序）==")
         print(f"  {'循环':<7}{'贪心W-D-L':<12}{'采样W-D-L':<12}{'采样胜率':>9}{'HP差':>8}")

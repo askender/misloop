@@ -1,0 +1,237 @@
+{
+  "games": 2,
+  "seed": 20261109,
+  "max_rounds": 400,
+  "results": {
+    "detect_once_BG3": {
+      "w": 0,
+      "d": 0,
+      "l": 6,
+      "pair_scores": {
+        "detect_change_BG3": 0.0,
+        "smart_full": 0.0,
+        "rl_league": 0.0
+      },
+      "rating": 0.0,
+      "avg_margin": -18.0
+    },
+    "detect_change_BG3": {
+      "w": 2,
+      "d": 0,
+      "l": 4,
+      "pair_scores": {
+        "detect_once_BG3": 1.0,
+        "smart_full": 0.0,
+        "rl_league": 0.0
+      },
+      "rating": 0.3333333333333333,
+      "avg_margin": 0.0
+    },
+    "smart_full": {
+      "w": 4,
+      "d": 2,
+      "l": 0,
+      "pair_scores": {
+        "detect_once_BG3": 1.0,
+        "detect_change_BG3": 1.0,
+        "rl_league": 0.5
+      },
+      "rating": 0.8333333333333334,
+      "avg_margin": 5.0
+    },
+    "rl_league": {
+      "w": 4,
+      "d": 2,
+      "l": 0,
+      "pair_scores": {
+        "detect_once_BG3": 1.0,
+        "detect_change_BG3": 1.0,
+        "smart_full": 0.5
+      },
+      "rating": 0.8333333333333334,
+      "avg_margin": 13.0
+    }
+  },
+  "matches": [
+    {
+      "a": "detect_once_BG3",
+      "b": "detect_change_BG3",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 14,
+          "hp_a": 0,
+          "hp_b": 20,
+          "margin_a": -20,
+          "seq_a": "GBGGBGGGGGGGGG",
+          "seq_b": "GBGGBGGGBBGGBB"
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 14,
+          "hp_a": 20,
+          "hp_b": 0,
+          "margin_a": 20,
+          "seq_a": "GBGGBGGGBBGGBB",
+          "seq_b": "GBGGBGGGGGGGGG"
+        }
+      ]
+    },
+    {
+      "a": "detect_once_BG3",
+      "b": "smart_full",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": 0,
+          "hp_b": 19,
+          "margin_a": -19,
+          "seq_a": "GBGGBGGGGGGG",
+          "seq_b": "GRRGRGGGRRGR"
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": 19,
+          "hp_b": 0,
+          "margin_a": 19,
+          "seq_a": "GRRGRGGGRRGR",
+          "seq_b": "GBGGBGGGGGGG"
+        }
+      ]
+    },
+    {
+      "a": "detect_once_BG3",
+      "b": "rl_league",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 25,
+          "hp_a": -5,
+          "hp_b": 10,
+          "margin_a": -15,
+          "seq_a": "GBGGBGGGGBGGGBGGGBGGGBGGG",
+          "seq_b": "GGRRGGGRGRGGRBBGRGBGBGBGB"
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 25,
+          "hp_a": 10,
+          "hp_b": -5,
+          "margin_a": 15,
+          "seq_a": "GGRRGGGRGRGGRBBGRGBGBGBGB",
+          "seq_b": "GBGGBGGGGBGGGBGGGBGGGBGGG"
+        }
+      ]
+    },
+    {
+      "a": "detect_change_BG3",
+      "b": "smart_full",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 12,
+          "hp_a": -6,
+          "hp_b": -1,
+          "margin_a": -5,
+          "seq_a": "GBGGBGBBGGBB",
+          "seq_b": "GRRGRGGRRGRR"
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 12,
+          "hp_a": -1,
+          "hp_b": -6,
+          "margin_a": 5,
+          "seq_a": "GRRGRGGRRGRR",
+          "seq_b": "GBGGBGBBGGBB"
+        }
+      ]
+    },
+    {
+      "a": "detect_change_BG3",
+      "b": "rl_league",
+      "games_per_seat": 1,
+      "score_a": 0.0,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": -1.0,
+          "rounds": 24,
+          "hp_a": -1,
+          "hp_b": 14,
+          "margin_a": -15,
+          "seq_a": "GBGGBGGBGGBBGBGGBGGGGGGG",
+          "seq_b": "GGRRGGGRGGRGBGRGRGGBBBGR"
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 1.0,
+          "rounds": 24,
+          "hp_a": 14,
+          "hp_b": -1,
+          "margin_a": 15,
+          "seq_a": "GGRRGGGRGGRGBGRGRGGBBBGR",
+          "seq_b": "GBGGBGGBGGBBGBGGBGGGGGGG"
+        }
+      ]
+    },
+    {
+      "a": "smart_full",
+      "b": "rl_league",
+      "games_per_seat": 1,
+      "score_a": 0.5,
+      "records": [
+        {
+          "seat": 0,
+          "game": 0,
+          "value_a": 0.0,
+          "rounds": 400,
+          "hp_a": 6,
+          "hp_b": 15,
+          "margin_a": -9,
+          "seq_a": "GRGRRGGGGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGR",
+          "seq_b": "GGRRRGGRRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGBGRGRGBGRGRGBGRGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBG"
+        },
+        {
+          "seat": 1,
+          "game": 0,
+          "value_a": 0.0,
+          "rounds": 400,
+          "hp_a": 15,
+          "hp_b": 6,
+          "margin_a": 9,
+          "seq_a": "GGRRRGGRRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGBGRGRGBGRGRGBGRGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGRGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBGBG",
+          "seq_b": "GRGRRGGGGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGRGR"
+        }
+      ]
+    }
+  ]
+}

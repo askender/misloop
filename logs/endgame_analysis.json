@@ -1,0 +1,78 @@
+{
+  "matrix_solver_audit": {
+    "random_integer_matrices": 20000,
+    "old_support_enumeration_value_mismatches_vs_lp": 49,
+    "after_lp_fallback_value_mismatches": 0,
+    "all_returned_strategies_pass_nash_inequalities": true
+  },
+  "reachable_states_from_real_opening": {
+    "r0": 1,
+    "r1": 9,
+    "r2": 81,
+    "r3": 729,
+    "r4": 6561,
+    "r5": 59049,
+    "r6": 531441,
+    "duplicates_through_r6": 0
+  },
+  "single_endgame_scaling": {
+    "a": "3,2,1,4,GBR",
+    "b": "2,1,2,3,RBG",
+    "depths": [
+      {"d": 4, "states": 71, "seconds": 0.01, "value": 0.4},
+      {"d": 5, "states": 251, "seconds": 0.05, "value": 0.333333},
+      {"d": 6, "states": 891, "seconds": 0.17, "value": 0.333333},
+      {"d": 7, "states": 3012, "seconds": 0.57, "value": 0.333333},
+      {"d": 8, "states": 9624, "seconds": 2.38, "value": 0.333333},
+      {"d": 9, "states": 28089, "seconds": 5.41, "value": 0.333333},
+      {"d": 10, "states": 76868, "seconds": 15.49, "value": 0.333333}
+    ]
+  },
+  "micro_database": {
+    "seed_hp": 2,
+    "seed_attr": 2,
+    "seed_queue": 1,
+    "depth": 4,
+    "seed_sides": 64,
+    "seed_pairs": 2080,
+    "cached_matrix_states": 232998,
+    "mixed_states": 3636,
+    "mixed_fraction": 0.015602,
+    "elapsed_seconds": 27.88,
+    "gzip_bytes_approx": 739000
+  },
+  "stopped_larger_build": {
+    "seed_hp": 2,
+    "seed_attr": 2,
+    "seed_queue": 2,
+    "depth": 5,
+    "seed_pairs": 21736,
+    "stopped_at_seed": 15850,
+    "cached_matrix_states_at_stop": 3457290,
+    "seconds_at_last_progress": 586.2,
+    "completed": false
+  },
+  "raw_cartesian_estimates": [
+    {
+      "hp": 20, "attr": 10, "queue": 5, "depth": 400,
+      "per_side": 7280000,
+      "unordered_pairs": 26499203640000,
+      "horizon_entries": 10599681456000000,
+      "raw_32_bytes": 339190206592000000
+    },
+    {
+      "hp": 5, "attr": 10, "queue": 5, "depth": 50,
+      "per_side": 1820000,
+      "unordered_pairs": 1656200910000,
+      "horizon_entries": 82810045500000,
+      "raw_32_bytes": 2649921456000000
+    },
+    {
+      "hp": 2, "attr": 10, "queue": 5, "depth": 10,
+      "per_side": 728000,
+      "unordered_pairs": 264992364000,
+      "horizon_entries": 2649923640000,
+      "raw_32_bytes": 84797556480000
+    }
+  ]
+}

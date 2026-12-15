@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>意识迷途 · 可玩版</title>
+<style>
+  :root{
+    --bg:#0e1319;
+    --panel:#171e27;
+    --panel2:#1c2531;
+    --ink:#eef2f7;
+    --muted:#93a0b4;
+    --line:#2a3543;
+    --red:#ef5b66;
+    --red-deep:#b42f3b;
+    --green:#43c28d;
+    --green-deep:#1f7a55;
+    --blue:#5d9bff;
+    --blue-deep:#2c60c4;
+    --gold:#d8a84e;
+    --shadow:0 18px 44px rgba(0,0,0,.36);
+  }
+  *{box-sizing:border-box}
+  html,body{min-height:100%}
+  body{
+    margin:0;color:var(--ink);
+    font-family:ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:
+      radial-gradient(1100px 600px at 8% -10%, rgba(93,155,255,.18), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(239,91,102,.12), transparent 55%),
+      var(--bg);
+    min-height:100vh;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+    background-size:44px 44px;
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.9),transparent 90%);
+  }
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 18px 44px}
+
+  /* ---------- header ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:20;
+    backdrop-filter:blur(14px);
+    background:rgba(14,19,25,.82);
+    border-bottom:1px solid rgba(42,53,67,.8);
+  }
+  .topbar-inner{max-width:1180px;margin:0 auto;padding:18px 18px 14px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+  .brand h1{margin:0;font-family:ui-serif,"Songti SC","Noto Serif CJK SC",serif;font-size:24px;line-height:1.25;letter-spacing:.08em;padding-top:2px}
+  .brand p{margin:2px 0 0;color:var(--muted);font-size:12px}
+  .settings{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .field{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}
+  select{
+    background:#141b24;color:var(--ink);border:1px solid var(--line);border-radius:9px;
+    padding:7px 9px;font-size:12px;outline:none;
+  }
+  select:focus{border-color:var(--gold)}
+  .check{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px;cursor:pointer}
+  .check input{accent-color:var(--gold)}
+  .btn{
+    border:1px solid var(--line);background:#141b24;color:var(--ink);
+    border-radius:10px;padding:8px 12px;font-size:12px;cursor:pointer;transition:.16s;
+  }
+  .btn:hover{border-color:#40506a;transform:translateY(-1px)}
+  .btn.primary{background:linear-gradient(180deg,#e0b75c,#b8842b);border-color:#e0b75c;color:#20180a;font-weight:800}
+  .btn.ghost{background:transparent}
+
+  /* ---------- board ---------- */
+  .game{margin-top:20px}
+  .board{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,.72fr) minmax(0,1fr);gap:16px;align-items:stretch}
+  .player{
+    background:linear-gradient(180deg,rgba(28,37,49,.96),rgba(20,27,36,.96));
+    border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);
+    transition:border-color .2s, box-shadow .2s;
+    min-width:0;
+  }
+  .player.active{border-color:rgba(216,168,78,.75);box-shadow:0 0 0 1px rgba(216,168,78,.25),var(--shadow)}
+  .player-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .player-name{font-size:18px;font-weight:800;letter-spacing:.02em}
+  .player-sub{font-size:11px;color:var(--muted);margin-top:2px}
+  .hp{text-align:right;line-height:1}
+  .hp b{font-family:ui-serif,"Songti SC",serif;font-size:30px;font-weight:700}
+  .hp small{display:block;font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:3px}
+  .hp.negative b{color:var(--red)}
+  .hp-track{height:9px;background:#0d1218;border-radius:999px;margin:12px 0 14px;overflow:hidden;border:1px solid rgba(255,255,255,.04)}
+  .hp-fill{height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,#ef5b66,#d8a84e);transition:width .35s ease}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+  .stat{
+    background:#111821;border:1px solid rgba(255,255,255,.05);border-radius:10px;
+    padding:7px 8px;font-size:11px;color:var(--muted);display:flex;justify-content:space-between;align-items:baseline;
+    transition:background .2s, border-color .2s;
+  }
+  .stat b{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .stat.flash{background:rgba(216,168,78,.18);border-color:rgba(216,168,78,.55)}
+  .queue-label{font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:7px;display:flex;justify-content:space-between}
+  .queue-label span{letter-spacing:0;text-transform:none;color:#6d7a8c}
+  .queue{display:flex;gap:6px}
+  .qslot{
+    flex:1;aspect-ratio:1/1;min-width:0;border-radius:11px;display:grid;place-items:center;
+    font-weight:800;font-size:17px;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+  }
+  .qslot.empty{background:rgba(255,255,255,.02);border:1px dashed rgba(255,255,255,.12);box-shadow:none}
+  .qslot.r{background:linear-gradient(145deg,#ff727c,var(--red-deep))}
+  .qslot.g{background:linear-gradient(145deg,#5bd8a2,var(--green-deep))}
+  .qslot.b{background:linear-gradient(145deg,#78adff,var(--blue-deep))}
+  .status{margin-top:12px;font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+  .status::before{content:"";width:7px;height:7px;border-radius:50%;background:#4b5668}
+  .status.choosing{color:var(--gold)}
+  .status.choosing::before{background:var(--gold);box-shadow:0 0 10px rgba(216,168,78,.8)}
+  .status.locked{color:var(--green)}
+  .status.locked::before{background:var(--green)}
+
+  /* ---------- mid ---------- */
+  .mid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:10px 0}
+  .round-badge{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .round-badge b{color:var(--ink);font-family:ui-serif,"Songti SC",serif;font-size:18px;letter-spacing:0}
+  .vs{font-family:ui-serif,"Songti SC",serif;font-size:34px;color:#4f5c70;line-height:1}
+  .result{font-size:13px;color:#c9d2df;line-height:1.7;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+  .result .tags{display:flex;gap:5px;flex-wrap:wrap;justify-content:center}
+  .turn{font-size:12px;color:var(--muted)}
+  .tag{display:inline-block;padding:2px 7px;border-radius:999px;font-size:10px;font-weight:700;background:rgba(216,168,78,.14);color:#e8c979;border:1px solid rgba(216,168,78,.28)}
+  .tag.red{background:rgba(239,91,102,.14);color:#ff9aa2;border-color:rgba(239,91,102,.3)}
+  .tag.green{background:rgba(67,194,141,.14);color:#8fe7be;border-color:rgba(67,194,141,.3)}
+  .tag.blue{background:rgba(93,155,255,.14);color:#a9c7ff;border-color:rgba(93,155,255,.3)}
+
+  /* ---------- controls ---------- */
+  .controls{margin-top:16px;background:linear-gradient(180deg,rgba(28,37,49,.96),rgba(20,27,36,.96));border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow)}
+  .controls-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+  .controls-head strong{font-size:14px}
+  .hint{font-size:11px;color:var(--muted)}
+  .ai-note{font-size:11px;color:#8b97a9;line-height:1.6;margin:-4px 0 10px}
+  .colors{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .color-btn{
+    appearance:none;border-radius:14px;padding:13px 14px;text-align:left;cursor:pointer;
+    border:1px solid rgba(255,255,255,.1);color:var(--ink);background:#141b24;
+    display:flex;flex-direction:column;gap:1px;transition:.16s;font-family:inherit;
+  }
+  .color-btn:hover:not(:disabled){transform:translateY(-2px);border-color:rgba(255,255,255,.28)}
+  .color-btn:disabled{opacity:.38;cursor:not-allowed;transform:none}
+  .color-btn .big{font-size:24px;font-weight:900;line-height:1.1}
+  .color-btn .name{font-size:13px;font-weight:800}
+  .color-btn .desc{font-size:10px;color:var(--muted)}
+  .color-btn.r{background:linear-gradient(160deg,rgba(239,91,102,.22),rgba(239,91,102,.05));border-color:rgba(239,91,102,.34)}
+  .color-btn.g{background:linear-gradient(160deg,rgba(67,194,141,.22),rgba(67,194,141,.05));border-color:rgba(67,194,141,.34)}
+  .color-btn.b{background:linear-gradient(160deg,rgba(93,155,255,.22),rgba(93,155,255,.05));border-color:rgba(93,155,255,.34)}
+  .color-btn.r .big{color:#ff8f98}
+  .color-btn.g .big{color:#7fe0b2}
+  .color-btn.b .big{color:#9ec0ff}
+
+  /* ---------- log ---------- */
+  .log-panel{margin-top:16px;background:rgba(23,30,39,.92);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+  .log-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+  .log-head h2{margin:0;font-family:ui-serif,"Songti SC",serif;font-size:16px;font-weight:700}
+  .log-head span{font-size:11px;color:var(--muted)}
+  #log{list-style:none;margin:0;padding:0;max-height:290px;overflow:auto}
+  .log-item{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:12px;line-height:1.7}
+  .log-item:last-child{border-bottom:none}
+  .log-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .log-top b{font-size:12px}
+  .log-actions{color:var(--muted)}
+  .log-line{color:#a9b4c3;font-size:11.5px;margin-top:2px}
+  .log-line strong{color:#e6ebf3}
+  .mini{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;color:#fff;font-size:10px;font-weight:800;vertical-align:middle;margin:0 1px}
+  .mini.r{background:var(--red)} .mini.g{background:var(--green)} .mini.b{background:var(--blue)}
+  .empty-log{color:#6d7a8c;font-size:12px;padding:8px 0}
+
+  /* ---------- modal ---------- */
+  .overlay{
+    position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;
+    background:rgba(6,9,13,.74);backdrop-filter:blur(7px);
+    opacity:0;pointer-events:none;transition:opacity .18s;
+  }
+  .overlay.show{opacity:1;pointer-events:auto}
+  .modal{
+    width:100%;max-width:470px;background:linear-gradient(180deg,#1c2531,#151c25);
+    border:1px solid #334154;border-radius:20px;padding:24px;box-shadow:0 30px 80px rgba(0,0,0,.55);
+    transform:translateY(8px);transition:transform .18s;
+  }
+  .overlay.show .modal{transform:translateY(0)}
+  .modal h2{margin:0 0 6px;font-family:ui-serif,"Songti SC",serif;font-size:26px}
+  .modal p{color:#b6c1d0;font-size:13px;line-height:1.8}
+  .modal .actions{display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+  .modal.rules{max-width:760px;max-height:84vh;overflow:auto;text-align:left}
+  .modal.rules h3{font-size:14px;margin:16px 0 6px;color:#e8c979}
+  .modal.rules table{width:100%;border-collapse:collapse;font-size:12px;margin:6px 0}
+  .modal.rules th,.modal.rules td{padding:7px 8px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left}
+  .modal.rules th{color:var(--muted);font-size:11px}
+  .modal.rules a{color:#9ec0ff}
+  .close-x{position:sticky;top:0;float:right;border:none;background:transparent;color:#93a0b4;font-size:22px;cursor:pointer}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:860px){
+    .board{grid-template-columns:1fr}
+    .mid{order:2;padding:2px 0}
+    .player{order:1}
+    #pB{order:3}
+    .settings{width:100%}
+  }
+  @media (max-width:560px){
+    .topbar-inner{padding:12px 14px}
+    .colors{grid-template-columns:1fr}
+    .color-btn{flex-direction:row;align-items:center;gap:10px}
+    .color-btn .big{font-size:22px;width:28px;text-align:center}
+    .stats{grid-template-columns:repeat(3,1fr)}
+    .qslot{font-size:15px;border-radius:9px}
+    .result{min-height:44px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <h1>意识迷途</h1>
+      <p>可玩版 · 三色 · 一条 5 格记忆队列</p>
+    </div>
+    <div class="settings">
+      <label class="field">模式
+        <select id="mode">
+          <option value="ai">人 vs AI</option>
+          <option value="hotseat">双人同屏</option>
+        </select>
+      </label>
+      <label class="field">AI
+        <select id="aiLevel">
+          <option value="adaptive" selected>正常 · 自适应（4/5层）</option>
+          <option value="strong">简单 · 4层预判</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="addMed" checked> 三异色叠加</label>
+      <button class="btn ghost" id="rulesBtn">规则</button>
+      <button class="btn primary" id="restartBtn">重新开始</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <main class="game">
+    <section class="board">
+      <section class="player" id="pA">
+        <div class="player-head">
+          <div>
+            <div class="player-name" id="nameA">你</div>
+            <div class="player-sub" id="subA">玩家 A</div>
+          </div>
+          <div class="hp" id="hpBoxA"><b id="hpA">20</b><small>HP</small></div>
+        </div>
+        <div class="hp-track"><div class="hp-fill" id="hpFillA"></div></div>
+        <div class="stats" id="statsA">
+          <span class="stat" data-stat="atk">攻 <b>1</b></span>
+          <span class="stat" data-stat="dfn">防 <b>1</b></span>
+          <span class="stat" data-stat="cre">创 <b>4</b></span>
+        </div>
+        <div class="queue-label">记忆队列 <span>最旧 → 最新</span></div>
+        <div class="queue" id="queueA"></div>
+        <div class="status" id="statusA">选择中</div>
+      </section>
+
+      <section class="mid">
+        <div class="round-badge">第 <b id="roundNum">1</b> 回合</div>
+        <div class="vs">VS</div>
+        <div class="result" id="result">选择一张颜色，双方同时翻开。</div>
+        <div class="turn" id="turnLabel">你的回合</div>
+      </section>
+
+      <section class="player" id="pB">
+        <div class="player-head">
+          <div>
+            <div class="player-name" id="nameB">AI</div>
+            <div class="player-sub" id="subB">玩家 B</div>
+          </div>
+          <div class="hp" id="hpBoxB"><b id="hpB">20</b><small>HP</small></div>
+        </div>
+        <div class="hp-track"><div class="hp-fill" id="hpFillB"></div></div>
+        <div class="stats" id="statsB">
+          <span class="stat" data-stat="atk">攻 <b>1</b></span>
+          <span class="stat" data-stat="dfn">防 <b>1</b></span>
+          <span class="stat" data-stat="cre">创 <b>4</b></span>
+        </div>
+        <div class="queue-label">记忆队列 <span>最旧 → 最新</span></div>
+        <div class="queue" id="queueB"></div>
+        <div class="status" id="statusB">等待</div>
+      </section>
+    </section>
+
+    <section class="controls">
+      <div class="controls-head">
+        <strong id="controlLabel">你的回合</strong>
+        <span class="hint" id="hint">红/蓝出牌不设防；队列公开，当前牌暗藏。</span>
+      </div>
+      <div class="ai-note" id="aiNote"></div>
+      <div class="colors">
+        <button class="color-btn r" data-color="R">
+          <span class="big">R</span>
+          <span class="name">红 · 冲动</span>
+          <span class="desc">攻击 / 不设防</span>
+        </button>
+        <button class="color-btn g" data-color="G">
+          <span class="big">G</span>
+          <span class="name">绿 · 守御</span>
+          <span class="desc">防御 / 双绿反击</span>
+        </button>
+        <button class="color-btn b" data-color="B">
+          <span class="big">B</span>
+          <span class="name">蓝 · 灵感</span>
+          <span class="desc">蓄力 / 三蓝爆发</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="log-panel">
+      <div class="log-head"><h2>对局记录</h2><span>每回合同时结算</span></div>
+      <ol id="log"><li class="empty-log">还没有回合。选择一张颜色开始。</li></ol>
+    </section>
+  </main>
+</div>
+
+<div class="overlay" id="endOverlay">
+  <div class="modal">
+    <h2 id="endTitle">对局结束</h2>
+    <p id="endSub"></p>
+    <p id="endBody"></p>
+    <div class="actions">
+      <button class="btn primary" id="endRestart">再来一局</button>
+      <button class="btn ghost" id="endRules">查看规则</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="rulesOverlay">
+  <div class="modal rules">
+    <button class="close-x" id="rulesClose" aria-label="关闭">×</button>
+    <h2>意识迷途 · 快速规则</h2>
+    <p>双人同时暗出红 / 绿 / 蓝；队列满 5 格后，最旧一张弹出并永久升级对应属性。先把对方 20 点生命打空者赢。</p>
+    <h3>初始</h3>
+    <p>生命 20 · 攻击 1 · 防御 1 · 创意 4 · 记忆队列空（5 格）。</p>
+    <h3>每回合</h3>
+    <p>① 双方暗选 → ② 同时亮牌 → ③ 队列满 5 则弹出最旧、对应属性 +1 → ④ 新牌入队 → ⑤ 结算：伤害 = max(0, 对方攻击 − 自己防御)，双方同时受伤。</p>
+    <h3>基础攻击 / 防御</h3>
+    <table>
+      <tr><th>出牌</th><th>攻击</th><th>防御</th></tr>
+      <tr><td>红（单张）</td><td>攻击力</td><td>0</td></tr>
+      <tr><td>红（连续两张）</td><td>2×攻击力+1</td><td>0</td></tr>
+      <tr><td>绿（单张）</td><td>0</td><td>防御力</td></tr>
+      <tr><td>绿（连续两张）</td><td>防御力+1</td><td>2×防御力</td></tr>
+      <tr><td>蓝（单张）</td><td>0</td><td>0</td></tr>
+      <tr><td>三蓝触发</td><td>创意力</td><td>0</td></tr>
+    </table>
+    <h3>三蓝</h3>
+    <p>队列满 5 格 · 恰好 3 张蓝 · 本轮出蓝 · 三蓝不连续（无 BBB）。</p>
+    <h3>三异色（默认开启）</h3>
+    <p>最近三张恰为 R/G/B 各一（不要求满 5 格）→ 本轮攻击 += 中位数(攻, 防, 创)。与双红/双绿互斥，可与三蓝叠加；防御不变。</p>
+    <h3>三连封锁</h3>
+    <p>本轮与过去两轮同色 → 本轮 0/0，无连击；牌仍入队，未来弹出仍升级。第三张绿也没有防御。</p>
+    <h3>胜负</h3>
+    <p>对方生命 ≤0 即胜；双方同时 ≤0 时，生命更接近 0 者胜；完全相同平。400 回合仅为安全上限。</p>
+    <p><a href="意识迷途-规则书.html" target="_blank" rel="noopener">打开完整规则书 →</a></p>
+  </div>
+</div>
+
+<script>
+// ===== ENGINE =====
+const COLORS = ['R','G','B'];
+const COLOR_NAME = {R:'红', G:'绿', B:'蓝'};
+const STAT_KEY = {R:'atk', G:'dfn', B:'cre'};
+const STAT_NAME = {atk:'攻击', dfn:'防御', cre:'创意'};
+const CAP = 10;
+
+function makeSide(){
+  return {hp:20, atk:1, dfn:1, cre:4, queue:[]};
+}
+
+function makeState(addMed=true){
+  return {
+    A: makeSide(),
+    B: makeSide(),
+    round: 1,
+    over: false,
+    winner: null,          // 'A' | 'B' | 'draw'
+    log: [],
+    cfg: {addMed: !!addMed}
+  };
+}
+
+function cloneState(state){
+  return JSON.parse(JSON.stringify(state));
+}
+
+function upgrade(side, color){
+  const key = STAT_KEY[color];
+  const before = side[key];
+  side[key] = Math.min(CAP, before + 1);
+  return {stat:key, delta:side[key] - before};
+}
+
+function outputs(side, addMed){
+  const q = side.queue;
+  const c = q[q.length - 1];
+  const tags = [];
+
+  // 三连封锁优先：本轮 + 过去两轮同色
+  if(q.length >= 3 && q[q.length - 3] === q[q.length - 2] && q[q.length - 2] === c){
+    return {atk:0, def:0, tags:['三连封锁'], blocked:true};
+  }
+
+  const pair = q.length >= 2 && q[q.length - 2] === c;
+  const bCount = q.filter(x => x === 'B').length;
+  const blueOk = q.length === 5 && bCount === 3 && c === 'B' &&
+                 !q.join('').includes('BBB');
+
+  let def = (pair && c === 'G') ? side.dfn * 2 : side.dfn;
+  if(c !== 'G') def = 0;
+
+  let atk = 0;
+  if(pair && c === 'R'){
+    atk = side.atk * 2 + 1;
+    tags.push('双红');
+  } else if(pair && c === 'G'){
+    atk = side.dfn + 1;
+    tags.push('双绿');
+  } else if(blueOk){
+    atk = side.cre;
+    tags.push('三蓝');
+  } else if(c === 'R'){
+    atk = side.atk;
+  }
+
+  // 三异色叠加（add_med）：最近三张恰为 R/G/B 各一
+  if(addMed && q.length >= 3 && new Set(q.slice(-3)).size === 3){
+    const med = [side.atk, side.dfn, side.cre].sort((a,b) => a-b)[1];
+    atk += med;
+    tags.push('三色+' + med);
+  }
+
+  return {atk, def, tags, blocked:false};
+}
+
+function endCheck(state){
+  const A = state.A, B = state.B;
+  if(A.hp <= 0 && B.hp <= 0){
+    state.over = true;
+    state.winner = A.hp === B.hp ? 'draw' : (A.hp > B.hp ? 'A' : 'B');
+  } else if(A.hp <= 0){
+    state.over = true; state.winner = 'B';
+  } else if(B.hp <= 0){
+    state.over = true; state.winner = 'A';
+  } else if(state.round > 400){
+    state.over = true; state.winner = 'draw';
+  }
+}
+
+function applyRound(state, actA, actB){
+  const log = {
+    round: state.round,
+    actions: {A: actA, B: actB},
+    pops: [],
+    outs: {},
+    dmg: {},
+    hpBefore: {A: state.A.hp, B: state.B.hp}
+  };
+
+  // 先弹出升级，再入队
+  for(const key of ['A','B']){
+    const side = state[key];
+    if(side.queue.length === 5){
+      const old = side.queue.shift();
+      const up = upgrade(side, old);
+      log.pops.push({side:key, color:old, stat:up.stat, delta:up.delta});
+    }
+    side.queue.push(key === 'A' ? actA : actB);
+  }
+
+  const oa = outputs(state.A, state.cfg.addMed);
+  const ob = outputs(state.B, state.cfg.addMed);
+  log.outs = {A: oa, B: ob};
+
+  const dmgA = Math.max(0, ob.atk - oa.def);
+  const dmgB = Math.max(0, oa.atk - ob.def);
+  state.A.hp -= dmgA;
+  state.B.hp -= dmgB;
+  log.dmg = {A: dmgA, B: dmgB};
+  log.hpAfter = {A: state.A.hp, B: state.B.hp};
+
+  state.round++;
+  endCheck(state);
+  log.over = state.over;
+  log.winner = state.winner;
+  return log;
+}
+
+function countB(side){
+  return side.queue.filter(x => x === 'B').length;
+}
+
+function evaluate(state, me='B'){
+  if(state.over){
+    if(state.winner === 'draw') return 0;
+    return state.winner === me ? 1000 : -1000;
+  }
+  const my = state[me];
+  const op = state[me === 'A' ? 'B' : 'A'];
+  return 10 * (my.hp - op.hp)
+       + 0.8 * ((my.atk + my.dfn + my.cre) - (op.atk + op.dfn + op.cre))
+       + 0.3 * (countB(my) - countB(op));
+}
+
+// 快速模拟一回合（不写日志，供搜索使用）
+function simulateRound(state, actA, actB){
+  for(const key of ['A','B']){
+    const side = state[key];
+    if(side.queue.length === 5){
+      const old = side.queue.shift();
+      upgrade(side, old);
+    }
+    side.queue.push(key === 'A' ? actA : actB);
+  }
+  const oa = outputs(state.A, state.cfg.addMed);
+  const ob = outputs(state.B, state.cfg.addMed);
+  state.A.hp -= Math.max(0, ob.atk - oa.def);
+  state.B.hp -= Math.max(0, oa.atk - ob.def);
+  state.round++;
+  endCheck(state);
+}
+
+// 期望搜索：AI 取 max，对手按均匀出牌取平均；depth = 预判回合数
+function expectiValue(state, depth){
+  if(state.over || depth <= 0) return evaluate(state, 'B');
+  let best = -Infinity;
+  for(const ai of COLORS){
+    let sum = 0;
+    for(const pl of COLORS){
+      const sim = cloneState(state);
+      simulateRound(sim, pl, ai);
+      sum += expectiValue(sim, depth - 1);
+    }
+    const v = sum / 3;
+    if(v > best) best = v;
+  }
+  return best;
+}
+
+function expectiChoose(state, depth){
+  let best = [], bv = -Infinity;
+  for(const ai of COLORS){
+    let sum = 0;
+    for(const pl of COLORS){
+      const sim = cloneState(state);
+      simulateRound(sim, pl, ai);
+      sum += expectiValue(sim, depth - 1);
+    }
+    const v = sum / 3;
+    if(v > bv + 1e-9){ bv = v; best = [ai]; }
+    else if(Math.abs(v - bv) <= 1e-9) best.push(ai);
+  }
+  return best[Math.floor(Math.random() * best.length)];
+}
+
+function aiChoose(state, level='normal'){
+  if(level === 'easy') return COLORS[Math.floor(Math.random() * 3)];
+  if(level === 'strong') return expectiChoose(state, 4);
+  if(level === 'adaptive') return expectiChoose(state, state.A.queue.includes('G') ? 5 : 4);
+  if(level === 'deep') return expectiChoose(state, 5);
+  // 稳健：一阶期望（对玩家三种出牌取平均）
+  let best = [], bestScore = -Infinity;
+  for(const a of COLORS){
+    let sum = 0;
+    for(const opp of COLORS){
+      const sim = cloneState(state);
+      applyRound(sim, opp, a);       // 玩家 A，AI B
+      sum += evaluate(sim, 'B');
+    }
+    const score = sum / 3 + Math.random() * 0.12;
+    if(score > bestScore + 1e-9){ bestScore = score; best = [a]; }
+    else if(Math.abs(score - bestScore) <= 1e-9){ best.push(a); }
+  }
+  return best[Math.floor(Math.random() * best.length)];
+}
+// ===== UI =====
+
+const $ = id => document.getElementById(id);
+const colorBtns = Array.from(document.querySelectorAll('.color-btn'));
+
+let state;
+let mode = 'ai';
+let aiLevel = 'normal';
+let phase = 'choose';          // choose | p2 | resolving | over
+let pendingA = null;
+let pendingB = null;
+let endShown = false;
+
+function names(){
+  return mode === 'ai'
+    ? {A:'你', B:'AI', subA:'玩家 A', subB:'AI 对手'}
+    : {A:'玩家 1', B:'玩家 2', subA:'先手方', subB:'后手方'};
+}
+
+const AI_DESC = {
+  adaptive: '正常 · 自适应：对手出绿后切 5 层；修 GGRR 等 13 个绿重零胜；对 v8c 0-20。',
+  strong: '简单 · 4层预判：对 v8c 16-16；363 循环零胜 13（绿重，GGRR 等）。',
+  deep: '深搜5层（测试）：修 GGRR 等绿重零胜；对 v8c 0-12；约 200ms/手。',
+  normal: '一阶（测试）：363 循环零胜 19（红绿双色对），RRGG 可直接打穿；对 v8c 0-20。',
+  easy: '随机（测试）：任何稳定套路都能克。'
+};
+
+function chipHTML(color, cls='mini'){
+  return `<span class="${cls} ${color.toLowerCase()}">${color}</span>`;
+}
+
+function initGame(){
+  state = makeState($('addMed').checked);
+  mode = $('mode').value;
+  aiLevel = $('aiLevel').value;
+  phase = 'choose';
+  pendingA = pendingB = null;
+  endShown = false;
+  $('log').innerHTML = '<li class="empty-log">还没有回合。选择一张颜色开始。</li>';
+  $('result').textContent = '选择一张颜色，双方同时翻开。';
+  $('endOverlay').classList.remove('show');
+  render();
+}
+
+function updatePlayer(key, side){
+  const n = names();
+  const nameEl = $(key === 'A' ? 'nameA' : 'nameB');
+  const subEl = $(key === 'A' ? 'subA' : 'subB');
+  nameEl.textContent = n[key];
+  subEl.textContent = key === 'A' ? n.subA : n.subB;
+
+  const hpEl = $(key === 'A' ? 'hpA' : 'hpB');
+  const hpBox = $(key === 'A' ? 'hpBoxA' : 'hpBoxB');
+  hpEl.textContent = side.hp;
+  hpBox.classList.toggle('negative', side.hp <= 0);
+  const fill = $(key === 'A' ? 'hpFillA' : 'hpFillB');
+  fill.style.width = Math.max(0, Math.min(20, side.hp)) / 20 * 100 + '%';
+
+  const stats = $(key === 'A' ? 'statsA' : 'statsB');
+  stats.querySelector('[data-stat="atk"] b').textContent = side.atk;
+  stats.querySelector('[data-stat="dfn"] b').textContent = side.dfn;
+  stats.querySelector('[data-stat="cre"] b').textContent = side.cre;
+
+  const queueEl = $(key === 'A' ? 'queueA' : 'queueB');
+  queueEl.innerHTML = '';
+  for(let i=0; i<5; i++){
+    const d = document.createElement('div');
+    if(i < side.queue.length){
+      const c = side.queue[i];
+      d.className = 'qslot ' + c.toLowerCase();
+      d.textContent = c;
+      d.title = COLOR_NAME[c] + (i === side.queue.length - 1 ? '（最新）' : '');
+    } else {
+      d.className = 'qslot empty';
+    }
+    queueEl.appendChild(d);
+  }
+
+  const status = $(key === 'A' ? 'statusA' : 'statusB');
+  status.className = 'status';
+  if(state.over){
+    status.textContent = '对局结束';
+  } else if(mode === 'ai'){
+    if(key === 'A'){
+      if(phase === 'choosing') status.textContent = '选择中';
+      else if(phase === 'choose'){ status.textContent = '选择中'; status.classList.add('choosing'); }
+      else if(phase === 'resolving'){ status.textContent = '已锁定'; status.classList.add('locked'); }
+      else status.textContent = '等待';
+    } else {
+      if(phase === 'resolving'){ status.textContent = 'AI 选择中'; status.classList.add('choosing'); }
+      else status.textContent = '等待';
+    }
+  } else {
+    if(key === 'A'){
+      if(phase === 'choose'){ status.textContent = '选择中'; status.classList.add('choosing'); }
+      else if(phase === 'p2'){ status.textContent = '已锁定'; status.classList.add('locked'); }
+      else if(phase === 'resolving'){ status.textContent = '结算中'; status.classList.add('locked'); }
+      else status.textContent = '等待';
+    } else {
+      if(phase === 'p2'){ status.textContent = '选择中'; status.classList.add('choosing'); }
+      else if(phase === 'resolving'){ status.textContent = '结算中'; status.classList.add('locked'); }
+      else status.textContent = '等待';
+    }
+  }
+
+  const panel = $(key === 'A' ? 'pA' : 'pB');
+  let active = false;
+  if(!state.over){
+    if(mode === 'ai') active = (key === 'A' && phase === 'choose');
+    else active = (key === 'A' && phase === 'choose') || (key === 'B' && phase === 'p2');
+  }
+  panel.classList.toggle('active', active);
+
+  // HP 数字闪烁
+  if(side.hp <= 6) hpEl.style.color = 'var(--red)';
+  else hpEl.style.color = '';
+}
+
+function renderControls(){
+  const canChoose = !state.over && phase !== 'resolving';
+  colorBtns.forEach(b => b.disabled = !canChoose);
+
+  let label = '';
+  if(state.over) label = '对局结束';
+  else if(phase === 'resolving') label = '结算中…';
+  else if(mode === 'ai') label = '你的回合';
+  else if(phase === 'choose') label = '玩家 1 的回合';
+  else if(phase === 'p2') label = '玩家 2 的回合（玩家 1 已锁定）';
+
+  $('controlLabel').textContent = label;
+  $('turnLabel').textContent = label;
+  const add = state.cfg.addMed ? '三异色：开' : '三异色：关';
+  $('hint').textContent = `红/蓝出牌不设防；队列公开，当前牌暗藏。${add}`;
+  $('roundNum').textContent = state.over ? Math.max(1, state.round - 1) : state.round;
+  const aiNote = $('aiNote');
+  if(mode === 'hotseat') aiNote.textContent = '双人同屏模式：无 AI。';
+  else aiNote.textContent = AI_DESC[aiLevel] || '';
+}
+
+function renderResult(log){
+  if(!log) return;
+  const n = names();
+  const a = log.actions.A, b = log.actions.B;
+  const tags = [...new Set([...log.outs.A.tags, ...log.outs.B.tags])];
+  const tagHTML = tags.length
+    ? `<div class="tags">${tags.map(t => `<span class="tag ${t.startsWith('三连') ? 'red' : t.startsWith('三色') ? 'gold' : ''}">${t}</span>`).join('')}</div>`
+    : '';
+  $('result').innerHTML =
+    `<div>${n.A} ${chipHTML(a)} / ${n.B} ${chipHTML(b)}</div>` +
+    `<div class="log-line">${n.A} 攻${log.outs.A.atk}/防${log.outs.A.def} · ${n.B} 攻${log.outs.B.atk}/防${log.outs.B.def}</div>` +
+    `<div class="log-line">伤害：${n.A} −${log.dmg.A} · ${n.B} −${log.dmg.B}</div>` +
+    tagHTML;
+}
+
+function renderLog(){
+  if(!state.log.length){
+    $('log').innerHTML = '<li class="empty-log">还没有回合。选择一张颜色开始。</li>';
+    return;
+  }
+  const n = names();
+  $('log').innerHTML = state.log.map(log => {
+    const a = log.actions.A, b = log.actions.B;
+    const popHTML = log.pops.map(p => {
+      const who = p.side === 'A' ? n.A : n.B;
+      return `<div class="log-line">遗忘：${who} 弹出 ${chipHTML(p.color)} ${COLOR_NAME[p.color]} → ${STAT_NAME[p.stat]} ${p.delta > 0 ? '+' + p.delta : '已满'}</div>`;
+    }).join('');
+    const tags = [...new Set([...log.outs.A.tags, ...log.outs.B.tags])];
+    const tagHTML = tags.length ? `<div class="tags" style="margin-top:3px">${tags.map(t => `<span class="tag ${t.startsWith('三连') ? 'red' : t.startsWith('三色') ? 'gold' : ''}">${t}</span>`).join('')}</div>` : '';
+    return `<li class="log-item">
+      <div class="log-top"><b>第 ${log.round} 回合</b>
+        <span class="log-actions">${n.A} ${chipHTML(a)} / ${n.B} ${chipHTML(b)}</span>
+      </div>
+      <div class="log-line">攻防：${n.A} 攻${log.outs.A.atk}/防${log.outs.A.def} · ${n.B} 攻${log.outs.B.atk}/防${log.outs.B.def}</div>
+      <div class="log-line">伤害：${n.A} <strong>−${log.dmg.A}</strong> · ${n.B} <strong>−${log.dmg.B}</strong></div>
+      ${popHTML}${tagHTML}
+    </li>`;
+  }).join('');
+}
+
+function render(){
+  updatePlayer('A', state.A);
+  updatePlayer('B', state.B);
+  renderControls();
+  renderResult(state.log[0] || null);
+  renderLog();
+}
+
+function flashPops(log){
+  log.pops.forEach(p => {
+    const panel = $(p.side === 'A' ? 'pA' : 'pB');
+    const el = panel.querySelector(`.stat[data-stat="${p.stat}"]`);
+    if(el){
+      el.classList.add('flash');
+      setTimeout(() => el.classList.remove('flash'), 720);
+    }
+  });
+}
+
+function finishRound(a, b){
+  const log = applyRound(state, a, b);
+  state.log.unshift(log);
+  pendingA = pendingB = null;
+
+  if(state.over){
+    phase = 'over';
+    render();
+    setTimeout(() => showEnd(), 260);
+  } else {
+    phase = 'choose';
+    render();
+    setTimeout(() => flashPops(log), 60);
+  }
+}
+
+function choose(color){
+  if(state.over || phase === 'resolving') return;
+
+  if(mode === 'ai'){
+    if(phase !== 'choose') return;
+    pendingA = color;
+    phase = 'resolving';
+    render();
+    $('result').textContent = '你已锁定，AI 正在选择…';
+    setTimeout(() => {
+      const ai = aiChoose(state, aiLevel);
+      finishRound(color, ai);
+    }, 420);
+  } else {
+    if(phase === 'choose'){
+      pendingA = color;
+      phase = 'p2';
+      render();
+      $('result').textContent = '玩家 1 已锁定，等待玩家 2 选择。';
+    } else if(phase === 'p2'){
+      pendingB = color;
+      phase = 'resolving';
+      render();
+      $('result').textContent = '双方已锁定，正在结算…';
+      setTimeout(() => finishRound(pendingA, color), 300);
+    }
+  }
+}
+
+function showEnd(){
+  if(endShown) return;
+  endShown = true;
+  const n = names();
+  let title, body;
+  if(state.winner === 'draw'){
+    title = '平局';
+    body = '双方生命完全相同，或达到安全回合上限。';
+  } else {
+    const w = state.winner === 'A' ? n.A : n.B;
+    title = mode === 'ai'
+      ? (state.winner === 'A' ? '你赢了' : 'AI 赢了')
+      : `${w} 获胜`;
+    body = state.A.hp <= 0 && state.B.hp <= 0
+      ? '双方同时归零，生命更接近 0 的一方获胜。'
+      : '先把对方生命打到 0 或以下的一方获胜。';
+  }
+  $('endTitle').textContent = title;
+  $('endSub').textContent = `第 ${state.round - 1} 回合 · 最终生命 ${n.A} ${state.A.hp} / ${n.B} ${state.B.hp}`;
+  $('endBody').textContent = body;
+  $('endOverlay').classList.add('show');
+}
+
+function openRules(){
+  $('rulesOverlay').classList.add('show');
+}
+function closeRules(){
+  $('rulesOverlay').classList.remove('show');
+}
+
+// events
+colorBtns.forEach(btn => btn.addEventListener('click', () => choose(btn.dataset.color)));
+$('restartBtn').addEventListener('click', initGame);
+$('endRestart').addEventListener('click', initGame);
+$('rulesBtn').addEventListener('click', openRules);
+$('endRules').addEventListener('click', openRules);
+$('rulesClose').addEventListener('click', closeRules);
+$('rulesOverlay').addEventListener('click', e => { if(e.target === $('rulesOverlay')) closeRules(); });
+$('endOverlay').addEventListener('click', e => { if(e.target === $('endOverlay')) $('endOverlay').classList.remove('show'); });
+$('mode').addEventListener('change', initGame);
+$('aiLevel').addEventListener('change', () => { aiLevel = $('aiLevel').value; renderControls(); });
+$('addMed').addEventListener('change', () => {
+  if(state) state.cfg.addMed = $('addMed').checked;
+  renderControls();
+});
+
+document.addEventListener('keydown', e => {
+  if(e.target && ['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)) return;
+  if($('rulesOverlay').classList.contains('show')) return;
+  const k = e.key.toUpperCase();
+  if(['R','G','B'].includes(k)) choose(k);
+});
+
+// 测试档默认隐藏：?dev=1 显示全部；?ai=normal|deep|easy 直接启用
+const params = new URLSearchParams(location.search);
+const hidden = [
+  ['normal', '一阶（测试）'],
+  ['deep', '深搜5层（测试）'],
+  ['easy', '随机（测试）']
+];
+const wanted = params.get('ai');
+const allowHidden = params.get('dev') === '1' || hidden.some(([v]) => wanted === v);
+if(allowHidden){
+  hidden.forEach(([v, t]) => {
+    const opt = document.createElement('option');
+    opt.value = v; opt.textContent = t;
+    $('aiLevel').appendChild(opt);
+  });
+  if(hidden.some(([v]) => wanted === v)) $('aiLevel').value = wanted;
+}
+initGame();
+</script>
+</body>
+</html>

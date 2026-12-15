@@ -1,0 +1,90 @@
+{
+ "rules": "default",
+ "depth": 4,
+ "commit": 0,
+ "cap": 100,
+ "names": [
+  "GR",
+  "BG",
+  "BR",
+  "RGB"
+ ],
+ "matrix": {
+  "GR": {
+   "GR": 0.5,
+   "BG": 1.0,
+   "BR": 1.0,
+   "RGB": 0.5
+  },
+  "BG": {
+   "GR": 0.0,
+   "BG": 0.5,
+   "BR": 1.0,
+   "RGB": 0.0
+  },
+  "BR": {
+   "GR": 0.0,
+   "BG": 0.0,
+   "BR": 0.5,
+   "RGB": 0.0
+  },
+  "RGB": {
+   "GR": 0.5,
+   "BG": 1.0,
+   "BR": 1.0,
+   "RGB": 0.5
+  }
+ },
+ "ratings": {
+  "GR": 0.8333333333333334,
+  "BG": 0.3333333333333333,
+  "BR": 0.0,
+  "RGB": 0.8333333333333334
+ },
+ "cycles": [],
+ "records": [
+  {
+   "a": "GR",
+   "b": "BG",
+   "score_a": 1.0,
+   "result_a_seatA": 1,
+   "result_a_seatB": 2
+  },
+  {
+   "a": "GR",
+   "b": "BR",
+   "score_a": 1.0,
+   "result_a_seatA": 1,
+   "result_a_seatB": 2
+  },
+  {
+   "a": "GR",
+   "b": "RGB",
+   "score_a": 0.5,
+   "result_a_seatA": 0,
+   "result_a_seatB": 0
+  },
+  {
+   "a": "BG",
+   "b": "BR",
+   "score_a": 1.0,
+   "result_a_seatA": 1,
+   "result_a_seatB": 2
+  },
+  {
+   "a": "BG",
+   "b": "RGB",
+   "score_a": 0.0,
+   "result_a_seatA": 2,
+   "result_a_seatB": 1
+  },
+  {
+   "a": "BR",
+   "b": "RGB",
+   "score_a": 0.0,
+   "result_a_seatA": 2,
+   "result_a_seatB": 1
+  }
+ ],
+ "time_s": 7.0
+}

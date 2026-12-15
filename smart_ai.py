@@ -223,7 +223,7 @@ class SmartAIBot:
             cands.append((cd, ph))
         scored = []
         for nm, ph in cands:
-            desc, m = simulate(nm, self.locked, ph, opp_side, my_side, rd, self.cfg)
+            desc, m = simulate(nm, self.locked, ph, opp_side, my_side, rd - 1, self.cfg)
             self.sims_used += 1
             ocls = 2 if desc.startswith("胜") else (1 if desc.startswith("平") else 0)
             scored.append((ocls, m, nm, ph, desc))
@@ -268,7 +268,9 @@ class SelfDualBot:
         self.reset()
 
     def reset(self):
-        self.memo = {}
+        # 价值缓存只依赖公开 Side/深度/配置，可跨局复用；限制内存而不改变决策。
+        if not hasattr(self, "memo") or len(self.memo) > 1_000_000:
+            self.memo = {}
         self.my_hist = ""
 
     def _value(self, me, opp, d):

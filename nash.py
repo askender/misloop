@@ -31,6 +31,30 @@ def _solve3(A, b):
     return [M[i][3] / M[i][i] for i in range(3)]
 
 
+def solve_matrix_lp(M):
+    """退化支撑时用线性规划求精确矩阵纳什（行 max / 列 min）。"""
+    from scipy.optimize import linprog
+
+    # 行玩家: max v，满足每列 v - Σ_i p_i M[i][j] <= 0。
+    row = linprog([0.0, 0.0, 0.0, -1.0],
+                  A_ub=[[-M[i][j] for i in range(3)] + [1.0] for j in range(3)],
+                  b_ub=[0.0] * 3, A_eq=[[1.0, 1.0, 1.0, 0.0]], b_eq=[1.0],
+                  bounds=[(0, None)] * 3 + [(None, None)], method="highs")
+    if not row.success:
+        raise RuntimeError(f"行玩家矩阵 LP 失败: {row.message}")
+    # 列玩家: min v，满足每行 Σ_j M[i][j] q_j - v <= 0。
+    col = linprog([0.0, 0.0, 0.0, 1.0],
+                  A_ub=[list(M[i]) + [-1.0] for i in range(3)],
+                  b_ub=[0.0] * 3, A_eq=[[1.0, 1.0, 1.0, 0.0]], b_eq=[1.0],
+                  bounds=[(0, None)] * 3 + [(None, None)], method="highs")
+    if not col.success:
+        raise RuntimeError(f"列玩家矩阵 LP 失败: {col.message}")
+    v = row.x[3]
+    if abs(v - col.x[3]) > 1e-7:
+        raise RuntimeError(f"双向矩阵 LP 价值不一致: {v} vs {col.x[3]}")
+    return v, list(row.x[:3]), list(col.x[:3])
+
+
 def solve_matrix(M, eps=1e-9):
     """行玩家最大化的 3×3 零和矩阵 → (value, p_row, p_col)。"""
     SADDLE[1] += 1
@@ -81,10 +105,8 @@ def solve_matrix(M, eps=1e-9):
             s = sum(p); p = [x / s for x in p]
             s = sum(q); q = [x / s for x in q]
             return v, p, q
-    # 4) 兜底：纯最大最小
-    p = [0.0] * 3; p[vi] = 1.0
-    q = [0.0] * 3; q[vj] = 1.0
-    return M[vi][vj], p, q
+    # 4) 退化支撑（如 2×3 / 3×2）：纯 max-min 不一定是均衡，用 LP 精确兜底
+    return solve_matrix_lp(M)
 
 
 # ---------------------------------------------------------------- 深度受限均衡

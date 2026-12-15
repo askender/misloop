@@ -1,0 +1,60 @@
+          dual_BG3 vs dual_GR4            场均得分 1.000  (每座 1 局)
+          dual_BG3 vs detect_once_BG3     场均得分 1.000  (每座 1 局)
+          dual_BG3 vs detect_change_BG3   场均得分 1.000  (每座 1 局)
+          dual_BG3 vs counter_web20       场均得分 1.000  (每座 1 局)
+          dual_BG3 vs smart_full          场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_league_eps       场均得分 0.200  (每座 20 局)
+          dual_BG3 vs rl_champion         场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion_eps     场均得分 0.050  (每座 20 局)
+          dual_GR4 vs detect_once_BG3     场均得分 1.000  (每座 1 局)
+          dual_GR4 vs detect_change_BG3   场均得分 1.000  (每座 1 局)
+          dual_GR4 vs counter_web20       场均得分 1.000  (每座 1 局)
+          dual_GR4 vs smart_full          场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_league           场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_league_eps       场均得分 1.000  (每座 20 局)
+          dual_GR4 vs rl_champion         场均得分 0.000  (每座 1 局)
+          dual_GR4 vs rl_champion_eps     场均得分 0.188  (每座 20 局)
+   detect_once_BG3 vs detect_change_BG3   场均得分 0.000  (每座 1 局)
+   detect_once_BG3 vs counter_web20       场均得分 1.000  (每座 1 局)
+   detect_once_BG3 vs smart_full          场均得分 0.000  (每座 1 局)
+   detect_once_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+   detect_once_BG3 vs rl_league_eps       场均得分 0.050  (每座 20 局)
+   detect_once_BG3 vs rl_champion         场均得分 0.000  (每座 1 局)
+   detect_once_BG3 vs rl_champion_eps     场均得分 0.025  (每座 20 局)
+ detect_change_BG3 vs counter_web20       场均得分 1.000  (每座 1 局)
+ detect_change_BG3 vs smart_full          场均得分 0.000  (每座 1 局)
+ detect_change_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+ detect_change_BG3 vs rl_league_eps       场均得分 0.175  (每座 20 局)
+ detect_change_BG3 vs rl_champion         场均得分 0.000  (每座 1 局)
+ detect_change_BG3 vs rl_champion_eps     场均得分 0.025  (每座 20 局)
+     counter_web20 vs smart_full          场均得分 1.000  (每座 1 局)
+     counter_web20 vs rl_league           场均得分 0.000  (每座 1 局)
+     counter_web20 vs rl_league_eps       场均得分 0.100  (每座 20 局)
+     counter_web20 vs rl_champion         场均得分 0.000  (每座 1 局)
+     counter_web20 vs rl_champion_eps     场均得分 0.175  (每座 20 局)
+        smart_full vs rl_league           场均得分 0.500  (每座 1 局)
+        smart_full vs rl_league_eps       场均得分 0.350  (每座 20 局)
+        smart_full vs rl_champion         场均得分 0.000  (每座 1 局)
+        smart_full vs rl_champion_eps     场均得分 0.100  (每座 20 局)
+         rl_league vs rl_league_eps       场均得分 0.200  (每座 20 局)
+         rl_league vs rl_champion         场均得分 1.000  (每座 1 局)
+         rl_league vs rl_champion_eps     场均得分 0.838  (每座 20 局)
+     rl_league_eps vs rl_champion         场均得分 0.775  (每座 20 局)
+     rl_league_eps vs rl_champion_eps     场均得分 0.637  (每座 20 局)
+       rl_champion vs rl_champion_eps     场均得分 0.537  (每座 20 局)
+
+== 总排名（配对等权；胜1/平0.5）==
+  算法                        评分     胜     平     负     平均HP差
+  rl_champion            0.751    28    29    37     +2.05
+  rl_league              0.726    50     5    39     -5.45
+  rl_champion_eps        0.714   241    32    87     +5.84
+  rl_league_eps          0.704   252     3   105     +5.00
+  dual_GR4               0.688    57     1    36     +0.49
+  dual_BG3               0.472    18     0    76     -8.72
+  smart_full             0.439    24     2    68     -5.39
+  detect_change_BG3      0.244    12     0    82    -11.03
+  counter_web20          0.142    13     0    81     -0.31
+  detect_once_BG3        0.119     5     0    89    -13.15
+
+完整逐局结果: logs/arena20_with_champion_seed2.json | 总耗时 58.4s

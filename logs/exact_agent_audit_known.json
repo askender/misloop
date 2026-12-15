@@ -1,0 +1,3637 @@
+{
+ "rules": "default",
+ "detect_periods": 2,
+ "cap": 100,
+ "rows": [
+  {
+   "cycle": "R",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "G",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "B",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "RB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "GG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "GB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 24,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 16,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 16,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 25,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 17,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 26,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 27,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RRBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "RGBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "RBBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 28,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 16,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "GRBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 16,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 16,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 17,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 16,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 18,
+   "fallback": 0
+  },
+  {
+   "cycle": "GGBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 18,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 18,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 20,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 19,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "GBBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 8,
+   "fallback": 0
+  },
+  {
+   "cycle": "BRBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 29,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 17,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 17,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 17,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 19,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BGBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 12,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 30,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 13,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 15,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 14,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 18,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 11,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 9,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 31,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 10,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 32,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  },
+  {
+   "cycle": "BBBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2,
+   "locks": 0,
+   "unlocks": 0,
+   "exact": 100,
+   "fallback": 0
+  }
+ ]
+}

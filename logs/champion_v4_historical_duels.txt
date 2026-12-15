@@ -1,0 +1,71 @@
+          dual_BG3 vs dual_GR4            场均得分 1.000  (每座 1 局)
+          dual_BG3 vs rl_smart            场均得分 1.000  (每座 1 局)
+          dual_BG3 vs rl_mix              场均得分 1.000  (每座 1 局)
+          dual_BG3 vs rl_mix_ft           场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_league           场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion         场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion_v2      场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+          dual_BG3 vs rl_champion_v4_eps  场均得分 0.175  (每座 20 局)
+          dual_GR4 vs rl_smart            场均得分 0.000  (每座 1 局)
+          dual_GR4 vs rl_mix              场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_mix_ft           场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_league           场均得分 1.000  (每座 1 局)
+          dual_GR4 vs rl_champion         场均得分 0.000  (每座 1 局)
+          dual_GR4 vs rl_champion_v2      场均得分 0.000  (每座 1 局)
+          dual_GR4 vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+          dual_GR4 vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+          dual_GR4 vs rl_champion_v4_eps  场均得分 0.400  (每座 20 局)
+          rl_smart vs rl_mix              场均得分 1.000  (每座 1 局)
+          rl_smart vs rl_mix_ft           场均得分 1.000  (每座 1 局)
+          rl_smart vs rl_league           场均得分 0.000  (每座 1 局)
+          rl_smart vs rl_champion         场均得分 1.000  (每座 1 局)
+          rl_smart vs rl_champion_v2      场均得分 0.000  (每座 1 局)
+          rl_smart vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+          rl_smart vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+          rl_smart vs rl_champion_v4_eps  场均得分 0.150  (每座 20 局)
+            rl_mix vs rl_mix_ft           场均得分 0.000  (每座 1 局)
+            rl_mix vs rl_league           场均得分 1.000  (每座 1 局)
+            rl_mix vs rl_champion         场均得分 0.000  (每座 1 局)
+            rl_mix vs rl_champion_v2      场均得分 0.000  (每座 1 局)
+            rl_mix vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+            rl_mix vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+            rl_mix vs rl_champion_v4_eps  场均得分 0.237  (每座 20 局)
+         rl_mix_ft vs rl_league           场均得分 0.000  (每座 1 局)
+         rl_mix_ft vs rl_champion         场均得分 1.000  (每座 1 局)
+         rl_mix_ft vs rl_champion_v2      场均得分 0.000  (每座 1 局)
+         rl_mix_ft vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+         rl_mix_ft vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+         rl_mix_ft vs rl_champion_v4_eps  场均得分 0.212  (每座 20 局)
+         rl_league vs rl_champion         场均得分 1.000  (每座 1 局)
+         rl_league vs rl_champion_v2      场均得分 1.000  (每座 1 局)
+         rl_league vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+         rl_league vs rl_champion_v4      场均得分 1.000  (每座 1 局)
+         rl_league vs rl_champion_v4_eps  场均得分 0.850  (每座 20 局)
+       rl_champion vs rl_champion_v2      场均得分 0.000  (每座 1 局)
+       rl_champion vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+       rl_champion vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+       rl_champion vs rl_champion_v4_eps  场均得分 0.237  (每座 20 局)
+    rl_champion_v2 vs rl_champion_v3      场均得分 0.000  (每座 1 局)
+    rl_champion_v2 vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+    rl_champion_v2 vs rl_champion_v4_eps  场均得分 0.125  (每座 20 局)
+    rl_champion_v3 vs rl_champion_v4      场均得分 0.000  (每座 1 局)
+    rl_champion_v3 vs rl_champion_v4_eps  场均得分 0.150  (每座 20 局)
+    rl_champion_v4 vs rl_champion_v4_eps  场均得分 0.575  (每座 20 局)
+
+== 总排名（配对等权；胜1/平0.5）==
+  算法                        评分     胜     平     负     平均HP差
+  rl_champion_v4         0.857    24    30     4     +3.72
+  rl_champion_v3         0.815    22     0    36     -6.53
+  rl_champion_v4_eps     0.689   259    33   108     +5.09
+  rl_league              0.685    46     0    12     +4.48
+  rl_champion_v2         0.613    17     0    41     -1.79
+  rl_smart               0.415    14     0    44     -4.22
+  dual_GR4               0.340    22     0    36     -5.91
+  rl_champion            0.324    15     1    42     -2.71
+  rl_mix_ft              0.321    14     1    43     -5.74
+  dual_BG3               0.318    13     0    45    -11.14
+  rl_mix                 0.124    11     1    46     -5.28
+
+完整逐局结果: logs/champion_v4_historical_duels.json | 总耗时 6.0s

@@ -33,6 +33,7 @@
   "league"       28 对手对抗训练池（原池 + 已知固定循环/双色克星）
 """
 import numpy as np
+from itertools import product
 
 try:
     import gymnasium as gym
@@ -99,6 +100,30 @@ class FixedCyclePolicy:
         pass
 
 
+_MODEL_CACHE = {}
+
+
+class RLModelPolicy:
+    """历史 DQN 检查点作为 seat B 对手；观测始终以出牌者自己为 agent。"""
+
+    def __init__(self, model_path):
+        if model_path not in _MODEL_CACHE:
+            from stable_baselines3 import DQN
+            _MODEL_CACHE[model_path] = DQN.load(model_path)
+        self.model = _MODEL_CACHE[model_path]
+
+    def reset(self):
+        pass
+
+    def act(self, a_state, b_state, rd):
+        obs = encode_obs(b_state, a_state, rd - 1, 60)
+        action, _ = self.model.predict(obs, deterministic=True)
+        return str(COLORS[int(action)])
+
+    def observe(self, agent_move, rd):
+        pass
+
+
 class SmartAIPolicy:
     """smartAI（seat B）。known=先知候选集；fallback=未锁定兜底（cycle/d2）。"""
 
@@ -133,6 +158,22 @@ class SelfDualPolicy:
         pass
 
 
+class TriPolicy:
+    """全色（RGB）保守 max-min（seat B），无固定循环/无对手识别。"""
+
+    def __init__(self, cfg, depth=3):
+        self.pol = gm.minimax_policy(depth, cfg)
+
+    def reset(self):
+        pass
+
+    def act(self, a_state, b_state, rd):
+        return self.pol(b_state, a_state, rd)
+
+    def observe(self, agent_move, rd):
+        pass
+
+
 def make_opponent(name, cfg, seed=None):
     """按名称构造 seat B 对手。"""
     if name == "random":
@@ -147,10 +188,16 @@ def make_opponent(name, cfg, seed=None):
         return pol
     if name.startswith("cycle:"):
         return FixedCyclePolicy(name[6:])
+    if name.startswith("model:"):
+        return RLModelPolicy(name[6:])
     if name.startswith("dual:"):
         # dual:GR:d3 —— 纯双色应变，无开局固定发育
         _, colors, depth = name.split(":")
         return SelfDualPolicy(cfg, colors=colors, depth=int(depth[1:]))
+    if name.startswith("tri:"):
+        # tri:d3 —— 全色（RGB）保守 max-min 应变
+        depth = name.split(":")[1]
+        return TriPolicy(cfg, depth=int(depth[1:]))
     if name.startswith("develop:"):
         # develop:BBGG:5:d3 —— 前 5 手强模式发育，之后双色应变
         _, opening, develop, depth = name.split(":")
@@ -174,6 +221,107 @@ LEAGUE_POOL = MIX_POOL + [
     "develop:BBGG:5:d3", "develop:GBBGB:5:d3",
 ]
 
+# 冠军针对池：GR d4 / BG d3 各出现 10 次（各 10/46≈21.7%，合计 43.5%），
+# 其余 26 个联赛对手各占 1/46，检验"提高困难对手训练量"而非仅仅见过。
+CHAMPION_POOL = LEAGUE_POOL + ["dual:GR:d4"] * 9 + ["dual:BG:d3"] * 9
+
+# 第二轮针对池：保留上述全部对手，再加入 champion 的四个采样零胜循环。
+# 总 50 份；GR d4/BG d3 各占 10/50=20%，新克星各占 1/50。
+CHAMPION_V2_POOL = CHAMPION_POOL + [
+    "cycle:GRRRG", "cycle:BGGBB", "cycle:BGBBG", "cycle:BRRBB",
+]
+
+HISTORICAL_RL = ["rl_dqn_smart", "rl_dqn_mix", "rl_dqn_mix_ft",
+                 "rl_dqn_league", "rl_dqn_champion", "rl_dqn_champion_v2"]
+
+# 历史检查点联赛：v2 全部对手 + v2 新克星 + 全部六个历史 RL。
+# 再补两份 GR/BG，使目标权重各 12/64=18.75%，避免被新增对手过度稀释。
+CHAMPION_V3_POOL = (CHAMPION_V2_POOL
+                    + ["dual:GR:d4"] * 2 + ["dual:BG:d3"] * 2
+                    + ["cycle:RRGG", "cycle:GGRGR", "cycle:RGGR", "cycle:RRGGR"]
+                    + ["model:" + name for name in HISTORICAL_RL])
+
+# v4：全部 v3 对手 + v3 检查点。作者指定的四个序列在 v3 已存在，
+# 再追加表示其权重翻倍（1/64→2/69），而不是误报为首次出现。
+CHAMPION_V4_POOL = CHAMPION_V3_POOL + [
+    "model:rl_dqn_champion_v3",
+    "cycle:RRGG", "cycle:GGRGR", "cycle:RGGR", "cycle:RRGGR",
+]
+
+# v5：v4 全部对手 + v4 检查点 + 当前已知新弱点/新形态。
+# RBRBB 是 v4 的 100 局零胜循环，翻倍强调；GRRGR/BRRGR 是低胜率点；
+# tri:d3 是首个“全色自适应”陪练（不是固定循环），防止只练固定套路。
+CHAMPION_V5_POOL = CHAMPION_V4_POOL + [
+    "model:rl_dqn_champion_v4",
+    "cycle:RBRBB", "cycle:RBRBB",
+    "cycle:GRRGR", "cycle:BRRGR",
+    "tri:d3", "tri:d3",
+]
+
+# v6：针对“修一个出一个”做三件事——
+#   ① v4 自对弈权重从 1 提到 6（v5 检查点也入池 2 份，保留血统自对弈）；
+#   ② tri 自适应加到双深度（d3×4、d4×1），双色应变补交叉深度（GR d3 / BG d4）；
+#   ③ 加入 v5 审计新暴露的弱点循环：RRBBB、BRBRB、GB(=GBGB)、BBBGG、RGRBR。
+# 总 97 份；v4 自对弈 6/97≈6.2%，v5 2/97，tri 5/97，GR d4 12/97，BG d3 12/97。
+CHAMPION_V6_POOL = CHAMPION_V5_POOL + [
+    "model:rl_dqn_champion_v4", "model:rl_dqn_champion_v4",
+    "model:rl_dqn_champion_v4", "model:rl_dqn_champion_v4",
+    "model:rl_dqn_champion_v4",
+    "model:rl_dqn_champion_v5", "model:rl_dqn_champion_v5",
+    "tri:d3", "tri:d3", "tri:d4",
+    "dual:GR:d3", "dual:GR:d3", "dual:BG:d4", "dual:BG:d4",
+    "cycle:RRBBB", "cycle:RRBBB",
+    "cycle:BRBRB", "cycle:BRBRB",
+    "cycle:GB", "cycle:BBBGG", "cycle:RGRBR",
+]
+
+# v7“广覆盖”实验：精选池 ×4（保留难度权重）+ 全部 363 个 <=5 循环各一份。
+# 目的不是再修某几个点，而是检验“均匀覆盖整个循环空间”能否抑制
+# “修一个出一个”（v5 的 6 个弱点全修、新增 8 个、重叠 0）。总 751 份。
+ALL_CYCLES = ["".join(t) for L in range(1, 6) for t in product("RGB", repeat=L)]
+CHAMPION_V7_BROAD_POOL = CHAMPION_V6_POOL * 4 + ["cycle:" + c for c in ALL_CYCLES]
+
+# v8：add_med 成为新默认后的“全弱点清零 + 压制历史强模型”池。
+# 靶点 = v7 在 add_med 下的 4 个弱点 + v6_med 的 5 个弱点 + v7 在 v34 下的 4 个弱点
+# （并集 10 个），每个 ×8；再加 v7/v6_med/v6/v5 高权重自对弈，以及 tri d3/d4、
+# smart/d2 等深度搜索代理。基础仍是 v7 广覆盖池（751 份）。
+V8_TARGET_CYCLES = ["RBBGB", "BRRB", "GRGRR", "RBRR", "GRR",
+                    "RRBG", "RGGGR", "BGBR", "RBGGG", "BRRG"]
+CHAMPION_V8_POOL = (CHAMPION_V7_BROAD_POOL
+                    + ["model:rl_dqn_champion_v7"] * 8
+                    + ["model:rl_dqn_champion_v6_med"] * 8
+                    + ["model:rl_dqn_champion_v6"] * 4
+                    + ["model:rl_dqn_champion_v5"] * 4
+                    + ["tri:d3"] * 4
+                    + ["tri:d4"] * 2
+                    + ["smart"] * 4
+                    + ["smart_detect"] * 4
+                    + ["d2"] * 4
+                    + ["cycle:" + c for c in V8_TARGET_CYCLES] * 8)
+
+# v8b：v8 收尾微调。v8 已清零全部 10 个已知靶点，但新出现 BGBRB(0-1-19)、
+# GBGRR(2-1-17) 两个真实弱点；这里对它们 ×16、次弱点 GRB/GGRRB ×8，
+# 并保留 v8 自对弈与原广覆盖池，避免再次“修一个出一个”。
+CHAMPION_V8B_POOL = (CHAMPION_V8_POOL
+                     + ["cycle:BGBRB"] * 16
+                     + ["cycle:GBGRR"] * 16
+                     + ["cycle:GRB"] * 8
+                     + ["cycle:GGRRB"] * 8
+                     + ["model:rl_dqn_champion_v8"] * 8
+                     + ["model:rl_dqn_champion_v7"] * 4
+                     + ["model:rl_dqn_champion_v6_med"] * 4)
+
+# v8c：v8 与 v8b 的合并收尾。v8 胜 v6 但有 BGBRB；v8b 修 BGBRB 却输 v6
+# 且新增 BBGBR/RRGGG/BRBG/GBRBB。这里从 v8 出发，同时高权重覆盖两代弱点，
+# 并把 v6 加权（×8）以避免再次丢掉对 v6 的压制。
+V8C_TARGET_CYCLES = ["BGBRB", "GBGRR", "BBGBR", "RRGGG",
+                     "BRBG", "GBRBB", "GRB", "GGRRB"]
+CHAMPION_V8C_POOL = (CHAMPION_V8_POOL
+                     + ["cycle:" + c for c in V8C_TARGET_CYCLES] * 8
+                     + ["model:rl_dqn_champion_v8"] * 4
+                     + ["model:rl_dqn_champion_v8b"] * 4
+                     + ["model:rl_dqn_champion_v6"] * 8)
+
 
 def make_opponent_mixed(pool, cfg, rng):
     """混合陪练: 每局从池中随机抽一个对手（curriculum 用）。"""
@@ -185,8 +333,14 @@ class _BaseEnv:
     """gym 风格核心逻辑（gymnasium 存在与否皆可用）。"""
 
     def _setup(self, opponent="smart", hp=20, max_rounds=60,
-               reward_shaping=0.05, seed=None):
-        self.cfg = gm.Config(hp_start=hp)
+               reward_shaping=0.05, seed=None, rules="default"):
+        rules_kw = {
+            "default": {"rgb_add_med": True},   # 新默认玩法：三异色叠加（中位数）
+            "v34": {"rgb_add_med": False},      # 历史 v3.4 原规则
+            "add_min": {"rgb_add_med": False, "rgb_add_min": True},
+            "add_med": {"rgb_add_med": True},
+        }[rules]
+        self.cfg = gm.Config(hp_start=hp, **rules_kw)
         self.opponent_name = opponent
         self.max_rounds = max_rounds
         self.shaping = reward_shaping
@@ -204,6 +358,26 @@ class _BaseEnv:
             return make_opponent_mixed(MIX_POOL, self.cfg, self._rng)
         if self.opponent_name == "league":           # 加入已知克星的对抗训练池
             return make_opponent_mixed(LEAGUE_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion":         # GR d4/BG d3 高权重针对池
+            return make_opponent_mixed(CHAMPION_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v2":      # 再加入四个新零胜循环
+            return make_opponent_mixed(CHAMPION_V2_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v3":      # 历史 RL 检查点 + 新旧克星
+            return make_opponent_mixed(CHAMPION_V3_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v4":      # v3 全部对手 + v3 + 指定循环加权
+            return make_opponent_mixed(CHAMPION_V4_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v5":      # v4 全部对手 + v4 + 新弱点/三色自适应
+            return make_opponent_mixed(CHAMPION_V5_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v6":      # v5 全部对手 + v4 自对弈加权 + 双深度应变
+            return make_opponent_mixed(CHAMPION_V6_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v7":      # v6 精选池×4 + 全部 363 循环广覆盖
+            return make_opponent_mixed(CHAMPION_V7_BROAD_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v8":      # add_med 新默认：全弱点靶点 + 历史强模型
+            return make_opponent_mixed(CHAMPION_V8_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v8b":     # v8 收尾：BGBRB/GBGRR 等新弱点过采样
+            return make_opponent_mixed(CHAMPION_V8B_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v8c":     # v8/v8b 合并收尾 + v6 加权
+            return make_opponent_mixed(CHAMPION_V8C_POOL, self.cfg, self._rng)
         return make_opponent(self.opponent_name, self.cfg,
                              None if self._seed is None else int(self._rng.integers(1 << 31)))
 
@@ -262,10 +436,11 @@ if gym is not None:
         metadata = {"render_modes": ["ansi"], "render_fps": 4}
 
         def __init__(self, opponent="smart", hp=20, max_rounds=60,
-                     reward_shaping=0.05, render_mode=None, seed=None):
+                     reward_shaping=0.05, render_mode=None, seed=None,
+                     rules="default"):
             super().__init__()
             self.render_mode = render_mode
-            self._setup(opponent, hp, max_rounds, reward_shaping, seed)
+            self._setup(opponent, hp, max_rounds, reward_shaping, seed, rules)
 
         def reset(self, *, seed=None, options=None):
             super().reset(seed=seed)
@@ -285,8 +460,9 @@ if gym is not None:
 else:
     class BlockDuelEnv(_BaseEnv):                  # 无 gymnasium 的同风格退化
         def __init__(self, opponent="smart", hp=20, max_rounds=60,
-                     reward_shaping=0.05, render_mode=None, seed=None):
-            self._setup(opponent, hp, max_rounds, reward_shaping, seed)
+                     reward_shaping=0.05, render_mode=None, seed=None,
+                     rules="default"):
+            self._setup(opponent, hp, max_rounds, reward_shaping, seed, rules)
 
         def reset(self, seed=None, options=None):
             if seed is not None:
