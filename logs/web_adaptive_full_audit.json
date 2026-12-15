@@ -1,0 +1,2906 @@
+[
+ {
+  "cycle": "GGBB",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2
+ },
+ {
+  "cycle": "GGBRR",
+  "seatA": "L",
+  "seatB": "L",
+  "W": 0,
+  "D": 0,
+  "L": 2
+ },
+ {
+  "cycle": "R",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "G",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "B",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RRBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RGBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "RBBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GRBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GGBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "GBBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BRBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BGBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBRBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBGBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBRR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBRG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBRB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBGR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBGG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBGB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBBR",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBBG",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ },
+ {
+  "cycle": "BBBBB",
+  "seatA": "W",
+  "seatB": "W",
+  "W": 2,
+  "D": 0,
+  "L": 0
+ }
+]

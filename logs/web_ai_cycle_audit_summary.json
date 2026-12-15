@@ -196,13 +196,40 @@
    "v8c_wins": 20,
    "ai_wins": 0,
    "draws": 0
+  },
+  "adaptive": {
+   "games": 20,
+   "v8c_wins": 20,
+   "ai_wins": 0,
+   "draws": 0
   }
  },
  "ai_levels": {
-  "strong4": "与 v8c 16-16；363 循环零胜 13（绿重）；约 25ms/手",
-  "deep5": "修复强4的 13 个绿重零胜；对 v8c 0-12；约 200ms/手；全量 363 未审计",
-  "normal1": "旧版；363 循环零胜 19（红绿双色对）；对 v8c 0-20",
-  "rules": "v8c 动作近似约 70%；363 循环零胜 63；对 v8c 0-20；最弱档",
-  "easy": "随机；任何稳定套路都能克"
+  "novice_4layer": "新手 · 4层预判：363 循环零胜 13（绿重，GGRR 等）；对 v8c 16-16",
+  "simple_adaptive": "简单 · 自适应：修 GGRR 等 13 个绿重零胜；剩 GGBB/GGBRR；对 v8c 0-20",
+  "medium_v8c": "中等 · 识途（v8c）：363 循环零胜 0；≤20% 5（BG/BGBG/GGBR/BRBGB/GBGBB）；对 4层 16-16、对自适应 20-0",
+  "hidden": "一阶 / 深搜5层 / 随机 仅在 ?dev=1 或 ?ai=... 下可见"
+ },
+ "adaptive_full_363": {
+  "games": 726,
+  "W": 722,
+  "D": 0,
+  "L": 4,
+  "winrate": 0.994,
+  "zero_win": [
+   "GGBB",
+   "GGBRR"
+  ],
+  "le20": [
+   "GGBB",
+   "GGBRR"
+  ],
+  "note": "full 363 <=5 cycles, both seats, add_med"
+ },
+ "v8c_web_inference": {
+  "random_cases": 300,
+  "action_mismatch": 0,
+  "max_q_diff": 1.13e-06,
+  "first_move": "G"
  }
 }

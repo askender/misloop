@@ -1,0 +1,8 @@
+{
+ "random_cases": 300,
+ "action_mismatch": 0,
+ "max_q_diff": 1.13e-06,
+ "first_move": "G",
+ "weights_bytes": 93196,
+ "weights_b64": 124264
+}
