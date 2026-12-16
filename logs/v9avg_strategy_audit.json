@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "target": "v9avg (rl_dqn_champion_v9avg)",
+  "dataset": {
+    "states": 10438,
+    "features": 73,
+    "sources": "363 循环双座位 + BG/BR/v8c/v7/v8b/v8/dual/tri/random",
+    "action_counts": {"R": 4227, "G": 5022, "B": 1189},
+    "action_share": {"G": 0.481, "R": 0.405, "B": 0.114}
+  },
+  "feature_importance_depth4": {
+    "opp_qlen": 0.352,
+    "rd": 0.304,
+    "opp_cntG": 0.217,
+    "own3_G": 0.078,
+    "opp_cntR": 0.026,
+    "hp_diff": 0.022
+  },
+  "semantic_rules_4": [
+    "第 1–2 回合：出 G。",
+    "第 3–4 回合：对手可见队列 R ≥3 张 → B；否则 → R。",
+    "第 5 回合起，对手可见队列全 G：第 5–79 回合 → R；第 80 回合及以后 → B（安全上限边缘）。",
+    "第 5 回合起，对手队列不是全 G：自己队列从左数第 4 格是 G → R；否则 → G。（第 5 回合该格是上一手；第 6 回合起是倒数第二手。）"
+  ],
+  "tree_table": [
+    {"leaves": 3,  "depth": 2,  "action_test_acc": 0.6116, "full_wins_363": 0,   "seat_wins_726": 0,   "draws": 48,  "losses": 678},
+    {"leaves": 5,  "depth": 3,  "action_test_acc": 0.6873, "full_wins_363": 0,   "seat_wins_726": 0,   "draws": 48,  "losses": 678},
+    {"leaves": 8,  "depth": 4,  "action_test_acc": 0.6882, "full_wins_363": 321, "seat_wins_726": 642, "draws": 26,  "losses": 58},
+    {"leaves": 12, "depth": 5,  "action_test_acc": 0.7208, "full_wins_363": 228, "seat_wins_726": 456, "draws": 12,  "losses": 258},
+    {"leaves": 17, "depth": 6,  "action_test_acc": 0.7375, "full_wins_363": 252, "seat_wins_726": 504, "draws": 30,  "losses": 192},
+    {"leaves": 40, "depth": 8,  "action_test_acc": 0.7998, "full_wins_363": 298, "seat_wins_726": 596, "draws": 42,  "losses": 88},
+    {"leaves": 92, "depth": 10, "action_test_acc": 0.8266, "full_wins_363": 307, "seat_wins_726": 614, "draws": 36,  "losses": 76},
+    {"leaves": 147,"depth": 12, "action_test_acc": 0.8309, "full_wins_363": 307, "seat_wins_726": 614, "draws": 30,  "losses": 82},
+    {"leaves": null,"depth": null, "action_test_acc": 1.0, "full_wins_363": 361, "seat_wins_726": 722, "draws": 0, "losses": 4, "model": "v9avg"}
+  ],
+  "depth4_h2h": {
+    "bg_priority": [2, 0, 0],
+    "br_priority": [2, 0, 0],
+    "v8c": [1, 0, 1],
+    "v7": [1, 0, 1],
+    "dual_BG3": [2, 0, 0]
+  },
+  "correction": "早期版本的 opp_pair_G 误用了自己的队列；那版 17 叶/288 不是正确的对手双绿语义。修正后最优是深度 4、8 叶、4 条语义规则、321/363。",
+  "conclusion": [
+    "v9avg 的可解释近似可以用 4 条规则表达：前两回合 G；第 3–4 回合红多转 B；第 5 回合起对手全绿转 R，否则看自己队列第 4 格是否为 G。",
+    "4 条规则 321/363；3/5 叶极简树只有 0（几乎只出 G）；更深树不升反降（307 左右），说明再细分主要是过拟合。",
+    "动作复刻率与胜负不单调：深度 4 只有 68.8% 动作一致，却拿到 321 胜；深度 10 有 82.7% 一致，只有 307 胜。",
+    "可解释极限（此特征集）：4 条规则约 321/363；v9avg 361/363。差距主要在对 v8c/v7 等连续对手（规则版 1-1，v9avg 2-0）。"
+  ]
+}

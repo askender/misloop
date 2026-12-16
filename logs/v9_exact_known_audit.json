@@ -1,0 +1,2186 @@
+{
+ "model": "rl_dqn_champion_v9avg",
+ "known_cycle": true,
+ "rows": [
+  {
+   "cycle": "R",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "G",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "B",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RRBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RGBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "RBBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GRBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GGBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "GBBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BRBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BGBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBRBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBGBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBRR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBRG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBRB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBGR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBGG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBGB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBBR",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBBG",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  },
+  {
+   "cycle": "BBBBB",
+   "seatA": "胜",
+   "seatB": "胜",
+   "wins": 2
+  }
+ ],
+ "full": 363,
+ "wins": 726
+}

@@ -1,0 +1,18 @@
+exact entries 9684
+with teacher 9823
+after teacher conflict filter 9813
+relabel conflicts 42 unresolved 0
+train acc 0.9955161809921265
+iter0 zero 46 seat losses 92
+relabel conflicts 64 unresolved 0
+iter 1 data 19501 acc 0.996769368648529
+iter 1 zero 15 seat losses 30
+relabel conflicts 62 unresolved 0
+iter 2 data 20567 acc 0.9963533878326416
+iter 2 zero 13 seat losses 26
+relabel conflicts 62 unresolved 0
+iter 3 data 20893 acc 0.9960752129554749
+iter 3 zero 5 seat losses 10
+relabel conflicts 62 unresolved 0
+iter 4 data 20247 acc 0.9967896342277527
+iter 4 zero 1 seat losses 2

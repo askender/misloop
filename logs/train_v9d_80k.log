@@ -1,0 +1,54 @@
+从 rl_dqn_champion_v9c.zip 微调；新增训练 80000 步，lr=5e-05
+Eval num_timesteps=8000, episode_reward=1.13 +/- 0.90
+Episode length: 10.75 +/- 1.22
+New best mean reward!
+Eval num_timesteps=16000, episode_reward=1.25 +/- 1.05
+Episode length: 12.80 +/- 2.94
+New best mean reward!
+Eval num_timesteps=24000, episode_reward=1.24 +/- 0.85
+Episode length: 13.00 +/- 3.89
+Eval num_timesteps=32000, episode_reward=1.05 +/- 1.01
+Episode length: 10.20 +/- 1.33
+Eval num_timesteps=40000, episode_reward=1.44 +/- 0.69
+Episode length: 11.85 +/- 5.05
+New best mean reward!
+Eval num_timesteps=48000, episode_reward=1.29 +/- 1.04
+Episode length: 11.95 +/- 2.01
+Eval num_timesteps=56000, episode_reward=1.70 +/- 0.30
+Episode length: 11.50 +/- 1.16
+New best mean reward!
+Eval num_timesteps=64000, episode_reward=1.67 +/- 0.34
+Episode length: 12.10 +/- 1.92
+Eval num_timesteps=72000, episode_reward=1.75 +/- 0.29
+Episode length: 11.95 +/- 2.27
+New best mean reward!
+Eval num_timesteps=80000, episode_reward=1.62 +/- 0.27
+Episode length: 12.20 +/- 1.86
+训练完成: 80000 步, 用时 91s
+模型已存: rl_dqn_champion_v9d.zip
+
+== 评估（训练后贪心）: 贪心(单一轨迹) 与 采样ε=5%（各 10 局） ==
+  对手            模式            胜    平    负   平均HP差  平均回报
+  smart         贪心           10    0    0     +11.00    +1.55
+  smart         采样            8    0    2      +7.80    +0.99
+  smart_detect  贪心           10    0    0      +3.00    +1.15
+  smart_detect  采样            9    0    1      +3.60    +0.98
+  d2            贪心           10    0    0      +4.00    +1.20
+  d2            采样           10    0    0      +5.50    +1.27
+  cycle:BBGG    贪心           10    0    0     +11.00    +1.55
+  cycle:BBGG    采样           10    0    0      +9.40    +1.47
+  cycle:RRG     贪心            0    0   10      -5.00    -1.25
+  cycle:RRG     采样            1    0    9      -3.70    -0.98
+  cycle:GGRR    贪心           10    0    0      +4.00    +1.20
+  cycle:GGRR    采样            9    0    1      +4.30    +1.01
+  cycle:BBRR    贪心           10    0    0      +4.00    +1.20
+  cycle:BBRR    采样            8    0    2      +2.40    +0.72
+  cycle:BRRB    贪心           10    0    0      +5.00    +1.25
+  cycle:BRRB    采样            8    0    2      +2.60    +0.73
+  random        贪心           10    0    0     +15.40    +1.77
+  random        采样           10    0    0     +15.60    +1.78
+
+== 对照: 随机智能体 ==
+  smart             0    0   10     -10.30    -1.52
+  cycle:BBGG        0    0   10     -14.60    -1.73
+  random            5    0    5      +1.40    +0.07

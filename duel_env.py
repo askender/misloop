@@ -100,6 +100,30 @@ class FixedCyclePolicy:
         pass
 
 
+class TwoColorBPriorityPolicy:
+    """双色 {B, X}：优先 B；若出 B 会让队列 B 数超过 3，则改出 X。
+
+    X = G 或 R。计数按正式时序：队列满 5 先弹出最旧一张，再看剩余 B 数；
+    剩余 B 数 >= 3 时，再入 B 会变成 4 张，所以改出 X。
+    """
+
+    def __init__(self, other):
+        assert other in ("G", "R")
+        self.other = other
+
+    def reset(self):
+        pass
+
+    def act(self, a_state, b_state, rd):
+        q = list(b_state.queue)
+        if len(q) == 5:
+            q.pop(0)
+        return self.other if q.count("B") >= 3 else "B"
+
+    def observe(self, agent_move, rd):
+        pass
+
+
 _MODEL_CACHE = {}
 
 
@@ -178,6 +202,10 @@ def make_opponent(name, cfg, seed=None):
     """按名称构造 seat B 对手。"""
     if name == "random":
         return RandomPolicy(seed)
+    if name == "bg_priority":
+        return TwoColorBPriorityPolicy("G")
+    if name == "br_priority":
+        return TwoColorBPriorityPolicy("R")
     if name == "smart":
         return SmartAIPolicy(cfg, known=("BBGG", "RRG", "GGRR"), fallback="d2")
     if name == "smart_detect":
@@ -322,6 +350,104 @@ CHAMPION_V8C_POOL = (CHAMPION_V8_POOL
                      + ["model:rl_dqn_champion_v8b"] * 4
                      + ["model:rl_dqn_champion_v6"] * 8)
 
+# v9：以 v8c 为底，专门补“所有 ≤5 字符串循环 + 双色 B 优先策略”。
+# 基础 V8C_POOL 已含全部 363 个 cycle: 字符串；这里再做三件事：
+#   ① BG/BR 两种 B 优先策略各 ×96（合计约 14% 抽样权重）；
+#   ② 5 个稳定克星周期（BG/BGBG/BRBGB/GBGBB/GGBR）各 ×32；
+#   ③ v8c/v8/v8b/v6 高权重自对弈，避免只修新弱点而丢掉旧对手。
+V9_TARGET_CYCLES = ["BG", "BGBG", "BRBGB", "GBGBB", "GGBR"]
+CHAMPION_V9_POOL = (CHAMPION_V8C_POOL
+                    + ["bg_priority"] * 96
+                    + ["br_priority"] * 96
+                    + ["cycle:" + c for c in V9_TARGET_CYCLES] * 32
+                    + ["model:rl_dqn_champion_v8c"] * 32
+                    + ["model:rl_dqn_champion_v8"] * 8
+                    + ["model:rl_dqn_champion_v8b"] * 8
+                    + ["model:rl_dqn_champion_v6"] * 8)
+
+# v9b：v9 首轮审计残余。除 4 个双负循环外，G 家族/GGRR 是 100 回合平局
+# （v9 不愿主动进攻），dual:BG:d3 双座位输。这里专打这 10 个字符串 + dual BG，
+# 同时保留 BG/BR 优先策略与 v8c/v8/v8b 权重，避免修一个丢一个。
+V9B_TARGET_CYCLES = ["RGBBR", "RBBRB", "BGRGG", "BBBRG",
+                     "G", "GG", "GGG", "GGGG", "GGGGG", "GGRR"]
+CHAMPION_V9B_POOL = (CHAMPION_V9_POOL
+                     + ["cycle:" + c for c in V9B_TARGET_CYCLES] * 64
+                     + ["dual:BG:d3"] * 64
+                     + ["dual:BG:d4"] * 32
+                     + ["bg_priority"] * 64
+                     + ["br_priority"] * 64
+                     + ["model:rl_dqn_champion_v9"] * 32
+                     + ["model:rl_dqn_champion_v8c"] * 32
+                     + ["model:rl_dqn_champion_v8"] * 16
+                     + ["model:rl_dqn_champion_v8b"] * 16)
+
+# v9c：v9b 过拟合后的平衡修复。全 363 循环再各 ×4 重放，弱目标只 ×32，
+# 并用 1e-4 低学习率从 v9 微调，尽量只改弱目标而不丢已有 349 个胜局。
+V9C_TARGET_CYCLES = V9B_TARGET_CYCLES + ["BBGG"]
+CHAMPION_V9C_POOL = (CHAMPION_V9_POOL
+                     + ["cycle:" + c for c in ALL_CYCLES] * 4
+                     + ["cycle:" + c for c in V9C_TARGET_CYCLES] * 32
+                     + ["dual:BG:d3"] * 64
+                     + ["dual:BG:d4"] * 32
+                     + ["bg_priority"] * 64
+                     + ["br_priority"] * 64
+                     + ["model:rl_dqn_champion_v9"] * 64
+                     + ["model:rl_dqn_champion_v8c"] * 32
+                     + ["model:rl_dqn_champion_v8"] * 16
+                     + ["model:rl_dqn_champion_v8b"] * 16)
+
+# v9d：v9c 残余（B家族/RBB/RRBB 平局，GGRB/RRGRG/RBRBB 双负，v7 双负）。
+# 全 363 再 ×8 重放 + 弱目标 ×64 + v7 ×64；5e-5 小步，尽量不破坏已有胜局。
+V9D_TARGET_CYCLES = ["GGRB", "RRGRG", "RBRBB",
+                     "B", "BB", "BBB", "BBBB", "BBBBB", "RBB", "RRBB"]
+CHAMPION_V9D_POOL = (CHAMPION_V9C_POOL
+                     + ["cycle:" + c for c in ALL_CYCLES] * 8
+                     + ["cycle:" + c for c in V9D_TARGET_CYCLES] * 64
+                     + ["model:rl_dqn_champion_v7"] * 64
+                     + ["model:rl_dqn_champion_v9c"] * 64
+                     + ["model:rl_dqn_champion_v8c"] * 32
+                     + ["model:rl_dqn_champion_v8b"] * 16
+                     + ["model:rl_dqn_champion_v8"] * 16
+                     + ["bg_priority"] * 32
+                     + ["br_priority"] * 32
+                     + ["dual:BG:d3"] * 32)
+
+# v9e：v9avg 仅剩 RRGRG/BRBGG 两个双负；极小步定向（20k, lr=1e-5）。
+# 全 363 ×8 重放，目标 ×128，并保留 v7/v8c/BG/BR/dualBG。
+V9E_TARGET_CYCLES = ["RRGRG", "BRBGG"]
+CHAMPION_V9E_POOL = (CHAMPION_V9C_POOL
+                     + ["cycle:" + c for c in ALL_CYCLES] * 8
+                     + ["cycle:" + c for c in V9E_TARGET_CYCLES] * 128
+                     + ["model:rl_dqn_champion_v9avg"] * 64
+                     + ["model:rl_dqn_champion_v8c"] * 32
+                     + ["model:rl_dqn_champion_v7"] * 64
+                     + ["bg_priority"] * 32
+                     + ["br_priority"] * 32
+                     + ["dual:BG:d3"] * 32)
+
+# v9f：v9e 只差 GGRB 一个双负；平局可接受，目标是 0 负。
+# GGRB ×256，RRGRG/BRBGG 保留 ×64，v9e/v8c/v7/BG/BR/dualBG 重放。
+V9F_TARGET_CYCLES = ["GGRB", "RRGRG", "BRBGG"]
+CHAMPION_V9F_POOL = (CHAMPION_V9E_POOL
+                     + ["cycle:GGRB"] * 256
+                     + ["cycle:RRGRG"] * 64
+                     + ["cycle:BRBGG"] * 64
+                     + ["model:rl_dqn_champion_v9e"] * 64
+                     + ["model:rl_dqn_champion_v9avg"] * 32
+                     + ["model:rl_dqn_champion_v8c"] * 32
+                     + ["model:rl_dqn_champion_v7"] * 64
+                     + ["bg_priority"] * 32
+                     + ["br_priority"] * 32
+                     + ["dual:BG:d3"] * 32)
+
+# v9g：v9e 只差 GGRB；更保守的 5k/lr=1e-6，GGRB ×1024，其他只做轻量重放。
+V9G_TARGET_CYCLES = ["GGRB", "RRGRG", "BRBGG"]
+CHAMPION_V9G_POOL = (CHAMPION_V9E_POOL
+                     + ["cycle:GGRB"] * 1024
+                     + ["cycle:RRGRG"] * 64
+                     + ["cycle:BRBGG"] * 64
+                     + ["model:rl_dqn_champion_v9e"] * 128)
+
 
 def make_opponent_mixed(pool, cfg, rng):
     """混合陪练: 每局从池中随机抽一个对手（curriculum 用）。"""
@@ -378,6 +504,20 @@ class _BaseEnv:
             return make_opponent_mixed(CHAMPION_V8B_POOL, self.cfg, self._rng)
         if self.opponent_name == "champion_v8c":     # v8/v8b 合并收尾 + v6 加权
             return make_opponent_mixed(CHAMPION_V8C_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v9":      # v8c + 全 363 + BG/BR B优先策略
+            return make_opponent_mixed(CHAMPION_V9_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v9b":     # v9 残余：G家族/GGRR/4双负 + dual BG
+            return make_opponent_mixed(CHAMPION_V9B_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v9c":     # 平衡版：全 363 重放 + 弱目标适度加权
+            return make_opponent_mixed(CHAMPION_V9C_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v9d":     # v9c 残余 + v7，全 363 再 ×8
+            return make_opponent_mixed(CHAMPION_V9D_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v9e":     # v9avg 仅剩 RRGRG/BRBGG，极小步定向
+            return make_opponent_mixed(CHAMPION_V9E_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v9f":     # v9e 只差 GGRB；目标 0 负
+            return make_opponent_mixed(CHAMPION_V9F_POOL, self.cfg, self._rng)
+        if self.opponent_name == "champion_v9g":     # 更保守：GGRB ×1024, 5k/lr=1e-6
+            return make_opponent_mixed(CHAMPION_V9G_POOL, self.cfg, self._rng)
         return make_opponent(self.opponent_name, self.cfg,
                              None if self._seed is None else int(self._rng.integers(1 << 31)))
 

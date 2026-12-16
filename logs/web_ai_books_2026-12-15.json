@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-15",
+  "rules": "add_med",
+  "page": "docs/意识迷途-可玩版.html",
+  "adaptive_gogb_book": {
+    "trigger": "AI 为 B；第 5 回合结束，对手前 5 手恰好为 GGRRG/GGBBG/GGBRR，且 AI 前 5 手为 RRGRR；第 6 手起按 known3 严格胜线执行，对手偏离立即回退 4/5 层自适应。",
+    "book_lines": {
+      "GGRR": "RRGRRRGGGRR",
+      "GGBB": "RRGRRGGRRRGG",
+      "GGBRR": "RRGRRRRGGRR"
+    },
+    "results_ai_B_vs_fixed_cycle": {
+      "GGRR": {"winner": "B", "hpA": 0, "hpB": 3, "rounds": 11, "seqA": "GGRRGGRRGGR", "seqB": "RRGRRRGGGRR"},
+      "GGBB": {"winner": "B", "hpA": 0, "hpB": 1, "rounds": 12, "seqA": "GGBBGGBBGGBB", "seqB": "RRGRRGGRRRGG"},
+      "GGBRR": {"winner": "B", "hpA": -2, "hpB": 1, "rounds": 11, "seqA": "GGBRRGGBRRG", "seqB": "RRGRRRRGGRR"}
+    },
+    "note": "GGBB/GGBRR 是原 722-0-4 中的零胜循环（双座位审计各两局）；网页 AI 固定为 B 座位，本表是 B 座位结果。补书后网页 B 座位三局全胜；A 座位与完整双座位审计尚未重跑。其它循环不触发，行为不变。"
+  },
+  "v8c_bg": {
+    "finding": "网页 v8c（AI 为 B）对纯 B/G 交替（BG/BGBG）仍会输；这是 363 审计中 BG/BGBG 的 20% 低胜弱点。用户用 B/G 组合赢 v8c 的观察可复现（纯 BG 交替）。",
+    "page_before_guard": {
+      "BG_cycle": {"winner": "A", "hpA": 7, "hpB": -1, "rounds": 13, "seqA": "BGBGBGBGBGBGB", "seqB": "GGRRGGRRGBGGG"}
+    },
+    "literal_bg_rule": {
+      "rule": "优先 B；若打出 B 后（先弹出最旧）队列 B 数 > 3 则改出 G",
+      "page_v8c_AI_B": {"winner": "B", "hpA": -1, "hpB": 14, "rounds": 11, "seqA": "BBBGGBBBGGB", "seqB": "GGRRRGGRRGG"},
+      "note": "按这个字面规则，网页 v8c 反而赢；用户实际使用的规则/序列可能是纯 BG 交替，或计数时机不同。"
+    },
+    "python_seat_correct": {
+      "cap_100": {
+        "post_gt3": {"v8c_wins": 0, "draws": 1, "bg_wins": 1, "v8c_A": "平 20/14 rd100", "v8c_B": "BG胜 18/-5 rd11"},
+        "BG_cycle": {"v8c_wins": 0, "draws": 0, "bg_wins": 2, "v8c_A": "负 -1/7 rd13", "v8c_B": "BG胜 -1/-5 rd15"}
+      },
+      "cap_400": {
+        "post_gt3": {"v8c_wins": 1, "draws": 0, "bg_wins": 1, "v8c_A": "胜 20/-17 rd256", "v8c_B": "BG胜 18/-5 rd11"},
+        "BG_cycle": {"v8c_wins": 0, "draws": 0, "bg_wins": 2}
+      },
+      "note": "Python RLModelPolicy 的 v8c 与网页内嵌推理并非逐手一致；网页版对字面 post>3 规则更强，但对纯 BG 交替仍输。"
+    },
+    "guard": {
+      "trigger": "第 6 手起，若对手前 5 手为 BGBGB 或 GBGBG，v8c 改走 4 层预判。",
+      "results_after_guard": {
+        "BG_cycle": {"winner": "B", "hpA": -5, "hpB": 2, "rounds": 13, "seqA": "BGBGBGBGBGBGB", "seqB": "GGRRGGRBGRBGG"},
+        "BGBG_cycle": {"winner": "B", "hpA": -5, "hpB": 2, "rounds": 13, "seqA": "BGBGBGBGBGBGB", "seqB": "GGRRGGRBGRBGG"},
+        "BGBGB_cycle": {"winner": "B", "hpA": -2, "hpB": 7, "rounds": 11, "seqA": "BGBGBBGBGBB", "seqB": "GGRRGGBRRGG"}
+      },
+      "note": "只影响前 5 手恰为 BGBGB/GBGBG 的窄集合；其它对局不变。更一般的修复需要在 v9 训练池中加入 BG/BGBG 与 BG 优先策略。"
+    }
+  }
+}

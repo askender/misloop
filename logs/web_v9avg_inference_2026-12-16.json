@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "page": "docs/意识迷途-可玩版.html",
+  "change": "网页中等 AI 从 v8c 替换为 v9avg",
+  "architecture": {
+    "v8c": {"input": 49, "layers": [128, 128], "params": 23299, "weights_bytes": 93196},
+    "v9avg": {"input": 49, "layers": [128, 128], "params": 23299, "weights_bytes": 93196}
+  },
+  "param_change": "无；参数量相同 23,299，权重 blob 93,196 bytes / base64 124,264 chars。v9avg 是两个同结构检查点的权重平均，不是更大网络。",
+  "v8c_rule_fallback": "旧网页 v8c 有 BG 护栏：对手前 5 手 BGBGB/GBGBG → 第 6 手起 4 层预判。该护栏只存在于网页版，不是 raw v8c 模型。",
+  "v9avg_guard": "已移除 BG 护栏；v9avg 本身对 BG/BR 双座位 2-0，不需要。",
+  "page_inference_checks": {
+    "first_move": "G",
+    "BG": {"winner": "B", "hpA": -5, "hpB": 5, "rounds": 13},
+    "BR": {"winner": "B", "hpA": -6, "hpB": 2, "rounds": 11},
+    "GGBB": {"winner": "B", "hpA": -4, "hpB": 1, "rounds": 15},
+    "RRGRG": {"winner": "A", "hpA": -6, "hpB": -8, "rounds": 12, "note": "v9avg 已知 5 循环弱点"},
+    "BRBGG": {"winner": "A", "hpA": 2, "hpB": -1, "rounds": 24, "note": "v9avg 已知 5 循环弱点"}
+  },
+  "python_v9avg_audit": {
+    "full_wins": "361/363",
+    "draws": 0,
+    "loss_cycles": ["RRGRG", "BRBGG"],
+    "loss_lengths": [5, 5],
+    "all_le4_full_wins": true,
+    "h2h_2_0": ["bg_priority", "br_priority", "v8c", "v8b", "v8", "v7", "v6", "v5", "tri:d3", "tri:d4", "dual:BG:d3", "dual:GR:d4"]
+  }
+}

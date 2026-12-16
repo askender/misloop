@@ -49,7 +49,7 @@
 | 文件 | 用途 |
 |---|---|
 | `game.py` | 核心引擎（默认 add_med） |
-| `duel_env.py` | gymnasium 环境、脚本/历史 RL 对手池（v4–v8c） |
+| `duel_env.py` | gymnasium 环境、脚本/历史 RL 对手池（v4–v9）+ BG/BR B优先策略 |
 | `train_rl.py` | DQN 训练、微调、评估 |
 | `arena.py` | 20 血双座位实战联赛（支持 --rules / exact_v8c） |
 | `rl_audit.py` | 363 个 ≤5 固定循环审计 |
@@ -64,7 +64,10 @@
 | `endgame.py` | **有限时域**残局求解与规模实验 |
 | `infinite_endgame.py` | **无限时域**完整状态图 + SCC + 矩阵不动点 |
 | `rational_full.py` | 固定双色子博弈 + 色对选择元博弈 |
-| `rl_dqn_champion_v8c.zip` | 当前 add_med 最强纯 RL |
+| `rl_dqn_champion_v9e.zip` | v9 最终单模型（平局可接受标准）：356 胜/6 平/仅 GGRB 双负；+GGRB 精确线 0 负；对 BG/BR/v8c/v7 等 2-0 |
+| `rl_dqn_champion_v9avg.zip` | 上一版单模型：361/363 双座位全胜，但输 RRGRG/BRBGG；保留对比 |
+| `v9_agent.py` | v9e + known3 已知循环精确执行；明牌 363/363（726/726） |
+| `rl_dqn_champion_v8c.zip` | 上一代 add_med 最强纯 RL；保留作历史对比 |
 | `logs/rl_cycle_v8c_add_med.json` | v8c 363 循环审计 |
 | `logs/exact_agent_audit_known.json` | 混合代理明牌 363/363 审计 |
 

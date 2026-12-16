@@ -1,0 +1,8265 @@
+{
+ "model": "rl_dqn_champion_v9c",
+ "rules": "add_med",
+ "cycles": [
+  {
+   "seq": "R",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -9,
+    "rd": 12,
+    "seqA": "GGRRRBRBRBRR",
+    "seqB": "RRRRRRRRRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 19,
+    "rd": 12,
+    "seqA": "RRRRRRRRRRRR",
+    "seqB": "GGRRRBRBRBRR"
+   }
+  },
+  {
+   "seq": "G",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -1,
+    "rd": 24,
+    "seqA": "GGRRRRRRRRRRRRGGBBBGBGBB",
+    "seqB": "GGGGGGGGGGGGGGGGGGGGGGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 20,
+    "rd": 24,
+    "seqA": "GGGGGGGGGGGGGGGGGGGGGGGG",
+    "seqB": "GGRRRRRRRRRRRRGGBBBGBGBB"
+   }
+  },
+  {
+   "seq": "B",
+   "w": 0,
+   "d": 2,
+   "l": 0,
+   "g1": {
+    "r": 0,
+    "hpA": 20,
+    "hpB": 1,
+    "rd": 100,
+    "seqA": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   },
+   "g2": {
+    "r": 0,
+    "hpA": 1,
+    "hpB": 20,
+    "rd": 100,
+    "seqA": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   }
+  },
+  {
+   "seq": "RR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -9,
+    "rd": 12,
+    "seqA": "GGRRRBRBRBRR",
+    "seqB": "RRRRRRRRRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 19,
+    "rd": 12,
+    "seqA": "RRRRRRRRRRRR",
+    "seqB": "GGRRRBRBRBRR"
+   }
+  },
+  {
+   "seq": "RG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -1,
+    "rd": 16,
+    "seqA": "GGRRGGBRGBGRGBGR",
+    "seqB": "RGRGRGRGRGRGRGRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 17,
+    "rd": 16,
+    "seqA": "RGRGRGRGRGRGRGRG",
+    "seqB": "GGRRGGBRGBGRGBGR"
+   }
+  },
+  {
+   "seq": "RB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRGBRGGRGG",
+    "seqB": "RBRBRBRBRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 9,
+    "rd": 11,
+    "seqA": "RBRBRBRBRBR",
+    "seqB": "GGRGBRGGRGG"
+   }
+  },
+  {
+   "seq": "GR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -3,
+    "rd": 23,
+    "seqA": "GGRRGBRGBGRGRGBGRGRGBGR",
+    "seqB": "GRGRGRGRGRGRGRGRGRGRGRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 18,
+    "rd": 23,
+    "seqA": "GRGRGRGRGRGRGRGRGRGRGRG",
+    "seqB": "GGRRGBRGBGRGRGBGRGRGBGR"
+   }
+  },
+  {
+   "seq": "GG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -1,
+    "rd": 24,
+    "seqA": "GGRRRRRRRRRRRRGGBBBGBGBB",
+    "seqB": "GGGGGGGGGGGGGGGGGGGGGGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 20,
+    "rd": 24,
+    "seqA": "GGGGGGGGGGGGGGGGGGGGGGGG",
+    "seqB": "GGRRRRRRRRRRRRGGBBBGBGBB"
+   }
+  },
+  {
+   "seq": "GB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 17,
+    "seqA": "GGRRRGGRGGBGRGBGR",
+    "seqB": "GBGBGBGBGBGBGBGBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 17,
+    "seqA": "GBGBGBGBGBGBGBGBG",
+    "seqB": "GGRRRGGRGGBGRGBGR"
+   }
+  },
+  {
+   "seq": "BR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -6,
+    "rd": 11,
+    "seqA": "GGRGGRBGGRR",
+    "seqB": "BRBRBRBRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 2,
+    "rd": 11,
+    "seqA": "BRBRBRBRBRB",
+    "seqB": "GGRGGRBGGRR"
+   }
+  },
+  {
+   "seq": "BG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -5,
+    "rd": 13,
+    "seqA": "GGRRGGRGGRRGG",
+    "seqB": "BGBGBGBGBGBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 5,
+    "rd": 13,
+    "seqA": "BGBGBGBGBGBGB",
+    "seqB": "GGRRGGRGGRRGG"
+   }
+  },
+  {
+   "seq": "BB",
+   "w": 0,
+   "d": 2,
+   "l": 0,
+   "g1": {
+    "r": 0,
+    "hpA": 20,
+    "hpB": 1,
+    "rd": 100,
+    "seqA": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   },
+   "g2": {
+    "r": 0,
+    "hpA": 1,
+    "hpB": 20,
+    "rd": 100,
+    "seqA": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   }
+  },
+  {
+   "seq": "RRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -9,
+    "rd": 12,
+    "seqA": "GGRRRBRBRBRR",
+    "seqB": "RRRRRRRRRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 19,
+    "rd": 12,
+    "seqA": "RRRRRRRRRRRR",
+    "seqB": "GGRRRBRBRBRR"
+   }
+  },
+  {
+   "seq": "RRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGGBRRGG",
+    "seqB": "RRGRRGRRGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 4,
+    "rd": 11,
+    "seqA": "RRGRRGRRGRR",
+    "seqB": "GGRRGGBRRGG"
+   }
+  },
+  {
+   "seq": "RRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGBGRBG",
+    "seqB": "RRBRRBRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 8,
+    "rd": 10,
+    "seqA": "RRBRRBRRBR",
+    "seqB": "GGRRGBGRBG"
+   }
+  },
+  {
+   "seq": "RGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 0,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGBRRGGBGG",
+    "seqB": "RGRRGRRGRRGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "RGRRGRRGRRGRR",
+    "seqB": "GGRRGBRRGGBGG"
+   }
+  },
+  {
+   "seq": "RGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -6,
+    "rd": 16,
+    "seqA": "GGRRGGBRGGRGGBGG",
+    "seqB": "RGGRGGRGGRGGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 12,
+    "rd": 16,
+    "seqA": "RGGRGGRGGRGGRGGR",
+    "seqB": "GGRRGGBRGGRGGBGG"
+   }
+  },
+  {
+   "seq": "RGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRRBGGRGGRGB",
+    "seqB": "RGBRGBRGBRGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 3,
+    "rd": 13,
+    "seqA": "RGBRGBRGBRGBR",
+    "seqB": "GGRRBGGRGGRGB"
+   }
+  },
+  {
+   "seq": "RBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -5,
+    "rd": 12,
+    "seqA": "GGRGBRGBGRGG",
+    "seqB": "RBRRBRRBRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 4,
+    "rd": 12,
+    "seqA": "RBRRBRRBRRBR",
+    "seqB": "GGRGBRGBGRGG"
+   }
+  },
+  {
+   "seq": "RBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRRBGRBGGBGG",
+    "seqB": "RBGRBGRBGRBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 7,
+    "rd": 13,
+    "seqA": "RBGRBGRBGRBGR",
+    "seqB": "GGRRBGRBGGBGG"
+   }
+  },
+  {
+   "seq": "RBB",
+   "w": 0,
+   "d": 2,
+   "l": 0,
+   "g1": {
+    "r": 0,
+    "hpA": -1,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRRGBGGBR",
+    "seqB": "RBBRBBRBBRB"
+   },
+   "g2": {
+    "r": 0,
+    "hpA": -1,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "RBBRBBRBBRB",
+    "seqB": "GGRRRGBGGBR"
+   }
+  },
+  {
+   "seq": "GRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGBRGBRG",
+    "seqB": "GRRGRRGRRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 6,
+    "rd": 11,
+    "seqA": "GRRGRRGRRGR",
+    "seqB": "GGRRGBRGBRG"
+   }
+  },
+  {
+   "seq": "GRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -3,
+    "rd": 14,
+    "seqA": "GGRRGRRGGBRRGG",
+    "seqB": "GRGGRGGRGGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 5,
+    "rd": 14,
+    "seqA": "GRGGRGGRGGRGGR",
+    "seqB": "GGRRGRRGGBRRGG"
+   }
+  },
+  {
+   "seq": "GRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRGGRBRGG",
+    "seqB": "GRBGRBGRBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 8,
+    "rd": 11,
+    "seqA": "GRBGRBGRBGR",
+    "seqB": "GGRRGGRBRGG"
+   }
+  },
+  {
+   "seq": "GGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -3,
+    "rd": 15,
+    "seqA": "GGRRGGRGRGGRBGR",
+    "seqB": "GGRGGRGGRGGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 6,
+    "rd": 15,
+    "seqA": "GGRGGRGGRGGRGGR",
+    "seqB": "GGRRGGRGRGGRBGR"
+   }
+  },
+  {
+   "seq": "GGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -1,
+    "rd": 24,
+    "seqA": "GGRRRRRRRRRRRRGGBBBGBGBB",
+    "seqB": "GGGGGGGGGGGGGGGGGGGGGGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 20,
+    "rd": 24,
+    "seqA": "GGGGGGGGGGGGGGGGGGGGGGGG",
+    "seqB": "GGRRRRRRRRRRRRGGBBBGBGBB"
+   }
+  },
+  {
+   "seq": "GGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -5,
+    "rd": 21,
+    "seqA": "GGRRGRGGGRGRGGBGGRBGG",
+    "seqB": "GGBGGBGGBGGBGGBGGBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 16,
+    "rd": 21,
+    "seqA": "GGBGGBGGBGGBGGBGGBGGB",
+    "seqB": "GGRRGRGGGRGRGGBGGRBGG"
+   }
+  },
+  {
+   "seq": "GBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -4,
+    "rd": 14,
+    "seqA": "GGRRGGRGGRGBGG",
+    "seqB": "GBRGBRGBRGBRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 5,
+    "rd": 14,
+    "seqA": "GBRGBRGBRGBRGB",
+    "seqB": "GGRRGGRGGRGBGG"
+   }
+  },
+  {
+   "seq": "GBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": 0,
+    "rd": 17,
+    "seqA": "GGRRGGRBGGBBGRGGR",
+    "seqB": "GBGGBGGBGGBGGBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 13,
+    "rd": 17,
+    "seqA": "GBGGBGGBGGBGGBGGB",
+    "seqB": "GGRRGGRBGGBBGRGGR"
+   }
+  },
+  {
+   "seq": "GBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRGRRGGBRGB",
+    "seqB": "GBBGBBGBBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 12,
+    "rd": 12,
+    "seqA": "GBBGBBGBBGBB",
+    "seqB": "GGRGRRGGBRGB"
+   }
+  },
+  {
+   "seq": "BRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRGRBGRGG",
+    "seqB": "BRRBRRBRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "BRRBRRBRRBR",
+    "seqB": "GGRRGRBGRGG"
+   }
+  },
+  {
+   "seq": "BRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRGBRGGRGBR",
+    "seqB": "BRGBRGBRGBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 5,
+    "rd": 12,
+    "seqA": "BRGBRGBRGBRG",
+    "seqB": "GGRGBRGGRGBR"
+   }
+  },
+  {
+   "seq": "BRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -4,
+    "rd": 10,
+    "seqA": "GGRGBRGBRR",
+    "seqB": "BRBBRBBRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 5,
+    "rd": 10,
+    "seqA": "BRBBRBBRBB",
+    "seqB": "GGRGBRGBRR"
+   }
+  },
+  {
+   "seq": "BGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGRBGRB",
+    "seqB": "BGRBGRBGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 6,
+    "rd": 10,
+    "seqA": "BGRBGRBGRB",
+    "seqB": "GGRRGRBGRB"
+   }
+  },
+  {
+   "seq": "BGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -1,
+    "rd": 16,
+    "seqA": "GGRRRRGGRBGGBBGR",
+    "seqB": "BGGBGGBGGBGGBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 9,
+    "rd": 16,
+    "seqA": "BGGBGGBGGBGGBGGB",
+    "seqB": "GGRRRRGGRBGGBBGR"
+   }
+  },
+  {
+   "seq": "BGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGGRRGBR",
+    "seqB": "BGBBGBBGBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 15,
+    "rd": 11,
+    "seqA": "BGBBGBBGBBG",
+    "seqB": "GGRRGGRRGBR"
+   }
+  },
+  {
+   "seq": "BBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGRGBR",
+    "seqB": "BBRBBRBBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 3,
+    "rd": 10,
+    "seqA": "BBRBBRBBRB",
+    "seqB": "GGRRGGRGBR"
+   }
+  },
+  {
+   "seq": "BBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRGGRRGGBR",
+    "seqB": "BBGBBGBBGBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 14,
+    "rd": 12,
+    "seqA": "BBGBBGBBGBBG",
+    "seqB": "GGRRGGRRGGBR"
+   }
+  },
+  {
+   "seq": "BBB",
+   "w": 0,
+   "d": 2,
+   "l": 0,
+   "g1": {
+    "r": 0,
+    "hpA": 20,
+    "hpB": 1,
+    "rd": 100,
+    "seqA": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   },
+   "g2": {
+    "r": 0,
+    "hpA": 1,
+    "hpB": 20,
+    "rd": 100,
+    "seqA": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   }
+  },
+  {
+   "seq": "RRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -9,
+    "rd": 12,
+    "seqA": "GGRRRBRBRBRR",
+    "seqB": "RRRRRRRRRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 19,
+    "rd": 12,
+    "seqA": "RRRRRRRRRRRR",
+    "seqB": "GGRRRBRBRBRR"
+   }
+  },
+  {
+   "seq": "RRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "RRRGRRRGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 14,
+    "rd": 10,
+    "seqA": "RRRGRRRGRR",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "RRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRBGGBRG",
+    "seqB": "RRRBRRRBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 3,
+    "rd": 10,
+    "seqA": "RRRBRRRBRR",
+    "seqB": "GGRRBGGBRG"
+   }
+  },
+  {
+   "seq": "RRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGBRGB",
+    "seqB": "RRGRRRGRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 7,
+    "rd": 10,
+    "seqA": "RRGRRRGRRR",
+    "seqB": "GGRRGGBRGB"
+   }
+  },
+  {
+   "seq": "RRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRRGGBRGGRBG",
+    "seqB": "RRGGRRGGRRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 7,
+    "rd": 13,
+    "seqA": "RRGGRRGGRRGGR",
+    "seqB": "GGRRGGBRGGRBG"
+   }
+  },
+  {
+   "seq": "RRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRGGRGGBRG",
+    "seqB": "RRGBRRGBRRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 12,
+    "seqA": "RRGBRRGBRRGB",
+    "seqB": "GGRRGGRGGBRG"
+   }
+  },
+  {
+   "seq": "RRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGBRGGR",
+    "seqB": "RRBRRRBRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 13,
+    "rd": 10,
+    "seqA": "RRBRRRBRRR",
+    "seqB": "GGRRGBRGGR"
+   }
+  },
+  {
+   "seq": "RRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "RRBGRRBGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 9,
+    "rd": 10,
+    "seqA": "RRBGRRBGRR",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "RRBB",
+   "w": 0,
+   "d": 2,
+   "l": 0,
+   "g1": {
+    "r": 0,
+    "hpA": 0,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGRGBR",
+    "seqB": "RRBBRRBBRR"
+   },
+   "g2": {
+    "r": 0,
+    "hpA": 0,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "RRBBRRBBRR",
+    "seqB": "GGRRGGRGBR"
+   }
+  },
+  {
+   "seq": "RGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRGBRGBR",
+    "seqB": "RGRRRGRRRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 10,
+    "rd": 10,
+    "seqA": "RGRRRGRRRG",
+    "seqB": "GGRRGBRGBR"
+   }
+  },
+  {
+   "seq": "RGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -1,
+    "rd": 16,
+    "seqA": "GGRRGGBRGBGRGBGR",
+    "seqB": "RGRGRGRGRGRGRGRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 17,
+    "rd": 16,
+    "seqA": "RGRGRGRGRGRGRGRG",
+    "seqB": "GGRRGGBRGBGRGBGR"
+   }
+  },
+  {
+   "seq": "RGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRGGBRGBGG",
+    "seqB": "RGRBRGRBRGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 9,
+    "rd": 12,
+    "seqA": "RGRBRGRBRGRB",
+    "seqB": "GGRRGGBRGBGG"
+   }
+  },
+  {
+   "seq": "RGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRRGBRGGBRGG",
+    "seqB": "RGGRRGGRRGGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 13,
+    "seqA": "RGGRRGGRRGGRR",
+    "seqB": "GGRRGBRGGBRGG"
+   }
+  },
+  {
+   "seq": "RGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRGGBRGRGG",
+    "seqB": "RGGGRGGGRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 14,
+    "rd": 12,
+    "seqA": "RGGGRGGGRGGG",
+    "seqB": "GGRRGGBRGRGG"
+   }
+  },
+  {
+   "seq": "RGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -4,
+    "rd": 12,
+    "seqA": "GGRRGGBRRBGG",
+    "seqB": "RGGBRGGBRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 6,
+    "rd": 12,
+    "seqA": "RGGBRGGBRGGB",
+    "seqB": "GGRRGGBRRBGG"
+   }
+  },
+  {
+   "seq": "RGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRBRGBRR",
+    "seqB": "RGBRRGBRRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 3,
+    "rd": 10,
+    "seqA": "RGBRRGBRRG",
+    "seqB": "GGRRBRGBRR"
+   }
+  },
+  {
+   "seq": "RGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -1,
+    "rd": 22,
+    "seqA": "GGRRGGRBGRGRGBGRGRGRGG",
+    "seqB": "RGBGRGBGRGBGRGBGRGBGRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 3,
+    "rd": 22,
+    "seqA": "RGBGRGBGRGBGRGBGRGBGRG",
+    "seqB": "GGRRGGRBGRGRGBGRGRGRGG"
+   }
+  },
+  {
+   "seq": "RGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -4,
+    "rd": 12,
+    "seqA": "GGRRGRGGRBGG",
+    "seqB": "RGBBRGBBRGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 4,
+    "rd": 12,
+    "seqA": "RGBBRGBBRGBB",
+    "seqB": "GGRRGRGGRBGG"
+   }
+  },
+  {
+   "seq": "RBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRGBRGGBR",
+    "seqB": "RBRRRBRRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 16,
+    "rd": 10,
+    "seqA": "RBRRRBRRRB",
+    "seqB": "GGRGBRGGBR"
+   }
+  },
+  {
+   "seq": "RBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRGRBGGBRG",
+    "seqB": "RBRGRBRGRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 9,
+    "rd": 11,
+    "seqA": "RBRGRBRGRBR",
+    "seqB": "GGRGRBGGBRG"
+   }
+  },
+  {
+   "seq": "RBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRGBRGGRGG",
+    "seqB": "RBRBRBRBRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 9,
+    "rd": 11,
+    "seqA": "RBRBRBRBRBR",
+    "seqB": "GGRGBRGGRGG"
+   }
+  },
+  {
+   "seq": "RBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRBGRBGR",
+    "seqB": "RBGRRBGRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 4,
+    "rd": 10,
+    "seqA": "RBGRRBGRRB",
+    "seqB": "GGRRBGRBGR"
+   }
+  },
+  {
+   "seq": "RBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 13,
+    "seqA": "GGRRGGRGBRGGR",
+    "seqB": "RBGGRBGGRBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 13,
+    "seqA": "RBGGRBGGRBGGR",
+    "seqB": "GGRRGGRGBRGGR"
+   }
+  },
+  {
+   "seq": "RBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 0,
+    "hpB": -3,
+    "rd": 10,
+    "seqA": "GGRRRGGBRR",
+    "seqB": "RBGBRBGBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "RBGBRBGBRB",
+    "seqB": "GGRRRGGBRR"
+   }
+  },
+  {
+   "seq": "RBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRRGGBRG",
+    "seqB": "RBBRRBBRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 2,
+    "rd": 10,
+    "seqA": "RBBRRBBRRB",
+    "seqB": "GGRRRGGBRG"
+   }
+  },
+  {
+   "seq": "RBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "RBBGRBBGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 10,
+    "seqA": "RBBGRBBGRB",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "RBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRRGGBRG",
+    "seqB": "RBBBRBBBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 17,
+    "rd": 10,
+    "seqA": "RBBBRBBBRB",
+    "seqB": "GGRRRGGBRG"
+   }
+  },
+  {
+   "seq": "GRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRBRGBRG",
+    "seqB": "GRRRGRRRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 13,
+    "rd": 10,
+    "seqA": "GRRRGRRRGR",
+    "seqB": "GGRRBRGBRG"
+   }
+  },
+  {
+   "seq": "GRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGBRRBGG",
+    "seqB": "GRRGGRRGGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "GRRGGRRGGRR",
+    "seqB": "GGRRGBRRBGG"
+   }
+  },
+  {
+   "seq": "GRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGRGBRGG",
+    "seqB": "GRRBGRRBGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 6,
+    "rd": 11,
+    "seqA": "GRRBGRRBGRR",
+    "seqB": "GGRRGRGBRGG"
+   }
+  },
+  {
+   "seq": "GRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -3,
+    "rd": 23,
+    "seqA": "GGRRGBRGBGRGRGBGRGRGBGR",
+    "seqB": "GRGRGRGRGRGRGRGRGRGRGRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 18,
+    "rd": 23,
+    "seqA": "GRGRGRGRGRGRGRGRGRGRGRG",
+    "seqB": "GGRRGBRGBGRGRGBGRGRGBGR"
+   }
+  },
+  {
+   "seq": "GRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 14,
+    "seqA": "GGRRGRGGRGGBRG",
+    "seqB": "GRGGGRGGGRGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 14,
+    "seqA": "GRGGGRGGGRGGGR",
+    "seqB": "GGRRGRGGRGGBRG"
+   }
+  },
+  {
+   "seq": "GRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -3,
+    "hpB": -11,
+    "rd": 20,
+    "seqA": "GGRRRGGBRGRGRGRGRGRR",
+    "seqB": "GRGBGRGBGRGBGRGBGRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -11,
+    "hpB": -3,
+    "rd": 20,
+    "seqA": "GRGBGRGBGRGBGRGBGRGB",
+    "seqB": "GGRRRGGBRGRGRGRGRGRR"
+   }
+  },
+  {
+   "seq": "GRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRRBGRBGG",
+    "seqB": "GRBRGRBRGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 11,
+    "rd": 11,
+    "seqA": "GRBRGRBRGRB",
+    "seqB": "GGRRRBGRBGG"
+   }
+  },
+  {
+   "seq": "GRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -3,
+    "rd": 14,
+    "seqA": "GGRRGRGRGBRGGR",
+    "seqB": "GRBGGRBGGRBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 4,
+    "rd": 14,
+    "seqA": "GRBGGRBGGRBGGR",
+    "seqB": "GGRRGRGRGBRGGR"
+   }
+  },
+  {
+   "seq": "GRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRRBGGBGGR",
+    "seqB": "GRBBGRBBGRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 1,
+    "rd": 12,
+    "seqA": "GRBBGRBBGRBB",
+    "seqB": "GGRRRBGGBGGR"
+   }
+  },
+  {
+   "seq": "GGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRBGRRBGR",
+    "seqB": "GGRRGGRRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 4,
+    "rd": 11,
+    "seqA": "GGRRGGRRGGR",
+    "seqB": "GGRRBGRRBGR"
+   }
+  },
+  {
+   "seq": "GGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -3,
+    "rd": 15,
+    "seqA": "GGRRGGRRGRGGRBG",
+    "seqB": "GGRGGGRGGGRGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 7,
+    "rd": 15,
+    "seqA": "GGRGGGRGGGRGGGR",
+    "seqB": "GGRRGGRRGRGGRBG"
+   }
+  },
+  {
+   "seq": "GGRB",
+   "w": 0,
+   "d": 0,
+   "l": 2,
+   "g1": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 2,
+    "rd": 14,
+    "seqA": "GGRRGRBGRGBGGG",
+    "seqB": "GGRBGGRBGGRBGG"
+   },
+   "g2": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": 0,
+    "rd": 14,
+    "seqA": "GGRBGGRBGGRBGG",
+    "seqB": "GGRRGRBGRGBGGG"
+   }
+  },
+  {
+   "seq": "GGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": 0,
+    "rd": 15,
+    "seqA": "GGRRGGRGRGGRGGR",
+    "seqB": "GGGRGGGRGGGRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 15,
+    "rd": 15,
+    "seqA": "GGGRGGGRGGGRGGG",
+    "seqB": "GGRRGGRGRGGRGGR"
+   }
+  },
+  {
+   "seq": "GGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -1,
+    "rd": 24,
+    "seqA": "GGRRRRRRRRRRRRGGBBBGBGBB",
+    "seqB": "GGGGGGGGGGGGGGGGGGGGGGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 20,
+    "rd": 24,
+    "seqA": "GGGGGGGGGGGGGGGGGGGGGGGG",
+    "seqB": "GGRRRRRRRRRRRRGGBBBGBGBB"
+   }
+  },
+  {
+   "seq": "GGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -6,
+    "rd": 12,
+    "seqA": "GGRRRGGRRGRR",
+    "seqB": "GGGBGGGBGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 16,
+    "rd": 12,
+    "seqA": "GGGBGGGBGGGB",
+    "seqB": "GGRRRGGRRGRR"
+   }
+  },
+  {
+   "seq": "GGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRRGGRRGGRR",
+    "seqB": "GGBRGGBRGGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 7,
+    "rd": 12,
+    "seqA": "GGBRGGBRGGBR",
+    "seqB": "GGRRGGRRGGRR"
+   }
+  },
+  {
+   "seq": "GGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -8,
+    "rd": 19,
+    "seqA": "GGRRGRRRGGBGGBBBGBR",
+    "seqB": "GGBGGGBGGGBGGGBGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": 13,
+    "rd": 19,
+    "seqA": "GGBGGGBGGGBGGGBGGGB",
+    "seqB": "GGRRGRRRGGBGGBBBGBR"
+   }
+  },
+  {
+   "seq": "GGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -4,
+    "rd": 15,
+    "seqA": "GGRRGRGGRGGBRGG",
+    "seqB": "GGBBGGBBGGBBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 7,
+    "rd": 15,
+    "seqA": "GGBBGGBBGGBBGGB",
+    "seqB": "GGRRGRGGRGGBRGG"
+   }
+  },
+  {
+   "seq": "GBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRBGRBRGB",
+    "seqB": "GBRRGBRRGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 1,
+    "rd": 11,
+    "seqA": "GBRRGBRRGBR",
+    "seqB": "GGRRBGRBRGB"
+   }
+  },
+  {
+   "seq": "GBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -8,
+    "rd": 14,
+    "seqA": "GGRRGRGGBRGBGR",
+    "seqB": "GBRGGBRGGBRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": 6,
+    "rd": 14,
+    "seqA": "GBRGGBRGGBRGGB",
+    "seqB": "GGRRGRGGBRGBGR"
+   }
+  },
+  {
+   "seq": "GBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRRGGRGGR",
+    "seqB": "GBRBGBRBGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "GBRBGBRBGBR",
+    "seqB": "GGRRRGGRGGR"
+   }
+  },
+  {
+   "seq": "GBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -4,
+    "rd": 16,
+    "seqA": "GGRRRGRGRGRGRRBG",
+    "seqB": "GBGRGBGRGBGRGBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 3,
+    "rd": 16,
+    "seqA": "GBGRGBGRGBGRGBGR",
+    "seqB": "GGRRRGRGRGRGRRBG"
+   }
+  },
+  {
+   "seq": "GBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -4,
+    "rd": 18,
+    "seqA": "GGRRGRRGGBGGBBGGBB",
+    "seqB": "GBGGGBGGGBGGGBGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 17,
+    "rd": 18,
+    "seqA": "GBGGGBGGGBGGGBGGGB",
+    "seqB": "GGRRGRRGGBGGBBGGBB"
+   }
+  },
+  {
+   "seq": "GBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 17,
+    "seqA": "GGRRRGGRGGBGRGBGR",
+    "seqB": "GBGBGBGBGBGBGBGBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 17,
+    "seqA": "GBGBGBGBGBGBGBGBG",
+    "seqB": "GGRRRGGRGGBGRGBGR"
+   }
+  },
+  {
+   "seq": "GBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRGRGGRBGG",
+    "seqB": "GBBRGBBRGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "GBBRGBBRGBB",
+    "seqB": "GGRGRGGRBGG"
+   }
+  },
+  {
+   "seq": "GBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -3,
+    "rd": 14,
+    "seqA": "GGRGRGGRGGBRGG",
+    "seqB": "GBBGGBBGGBBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 9,
+    "rd": 14,
+    "seqA": "GBBGGBBGGBBGGB",
+    "seqB": "GGRGRGGRGGBRGG"
+   }
+  },
+  {
+   "seq": "GBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": 0,
+    "rd": 17,
+    "seqA": "GGRGGRGGGRGBBGBGB",
+    "seqB": "GBBBGBBBGBBBGBBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 20,
+    "rd": 17,
+    "seqA": "GBBBGBBBGBBBGBBBG",
+    "seqB": "GGRGGRGGGRGBBGBGB"
+   }
+  },
+  {
+   "seq": "BRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRBGGBRG",
+    "seqB": "BRRRBRRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 16,
+    "rd": 10,
+    "seqA": "BRRRBRRRBR",
+    "seqB": "GGRRBGGBRG"
+   }
+  },
+  {
+   "seq": "BRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRBGGRRBG",
+    "seqB": "BRRGBRRGBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 2,
+    "rd": 11,
+    "seqA": "BRRGBRRGBRR",
+    "seqB": "GGRRBGGRRBG"
+   }
+  },
+  {
+   "seq": "BRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGBRGGR",
+    "seqB": "BRRBBRRBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 3,
+    "rd": 10,
+    "seqA": "BRRBBRRBBR",
+    "seqB": "GGRRGBRGGR"
+   }
+  },
+  {
+   "seq": "BRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRGBRGGBRR",
+    "seqB": "BRGRBRGRBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "BRGRBRGRBRG",
+    "seqB": "GGRGBRGGBRR"
+   }
+  },
+  {
+   "seq": "BRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRGBRGGRGGBR",
+    "seqB": "BRGGBRGGBRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 13,
+    "seqA": "BRGGBRGGBRGGB",
+    "seqB": "GGRGBRGGRGGBR"
+   }
+  },
+  {
+   "seq": "BRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRGBRGGBRR",
+    "seqB": "BRGBBRGBBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 2,
+    "rd": 11,
+    "seqA": "BRGBBRGBBRG",
+    "seqB": "GGRGBRGGBRR"
+   }
+  },
+  {
+   "seq": "BRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -6,
+    "rd": 11,
+    "seqA": "GGRGGRBGGRR",
+    "seqB": "BRBRBRBRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 2,
+    "rd": 11,
+    "seqA": "BRBRBRBRBRB",
+    "seqB": "GGRGGRBGGRR"
+   }
+  },
+  {
+   "seq": "BRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -6,
+    "rd": 14,
+    "seqA": "GGRGGRGGRGGRGG",
+    "seqB": "BRBGBRBGBRBGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 4,
+    "rd": 14,
+    "seqA": "BRBGBRBGBRBGBR",
+    "seqB": "GGRGGRGGRGGRGG"
+   }
+  },
+  {
+   "seq": "BRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRGBBGBRGG",
+    "seqB": "BRBBBRBBBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 19,
+    "rd": 11,
+    "seqA": "BRBBBRBBBRB",
+    "seqB": "GGRGBBGBRGG"
+   }
+  },
+  {
+   "seq": "BGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -5,
+    "rd": 12,
+    "seqA": "GGRRGBGGBRGG",
+    "seqB": "BGRRBGRRBGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 9,
+    "rd": 12,
+    "seqA": "BGRRBGRRBGRR",
+    "seqB": "GGRRGBGGBRGG"
+   }
+  },
+  {
+   "seq": "BGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -3,
+    "rd": 18,
+    "seqA": "GGRRGRGRGRGRBGGBGR",
+    "seqB": "BGRGBGRGBGRGBGRGBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 11,
+    "rd": 18,
+    "seqA": "BGRGBGRGBGRGBGRGBG",
+    "seqB": "GGRRGRGRGRGRBGGBGR"
+   }
+  },
+  {
+   "seq": "BGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRGBRGGBR",
+    "seqB": "BGRBBGRBBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 2,
+    "rd": 11,
+    "seqA": "BGRBBGRBBGR",
+    "seqB": "GGRRGBRGGBR"
+   }
+  },
+  {
+   "seq": "BGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGRBGGRGBR",
+    "seqB": "BGGRBGGRBGGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 2,
+    "rd": 13,
+    "seqA": "BGGRBGGRBGGRB",
+    "seqB": "GGRRGRBGGRGBR"
+   }
+  },
+  {
+   "seq": "BGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -7,
+    "rd": 13,
+    "seqA": "GGRRGRGGRRGRR",
+    "seqB": "BGGGBGGGBGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 16,
+    "rd": 13,
+    "seqA": "BGGGBGGGBGGGB",
+    "seqB": "GGRRGRGGRRGRR"
+   }
+  },
+  {
+   "seq": "BGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -2,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRRRRGGBRGGR",
+    "seqB": "BGGBBGGBBGGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "BGGBBGGBBGGBB",
+    "seqB": "GGRRRRGGBRGGR"
+   }
+  },
+  {
+   "seq": "BGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -5,
+    "rd": 11,
+    "seqA": "GGRRGGBRRGG",
+    "seqB": "BGBRBGBRBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 1,
+    "rd": 11,
+    "seqA": "BGBRBGBRBGB",
+    "seqB": "GGRRGGBRRGG"
+   }
+  },
+  {
+   "seq": "BGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -5,
+    "rd": 13,
+    "seqA": "GGRRGGRGGRRGG",
+    "seqB": "BGBGBGBGBGBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 5,
+    "rd": 13,
+    "seqA": "BGBGBGBGBGBGB",
+    "seqB": "GGRRGGRGGRRGG"
+   }
+  },
+  {
+   "seq": "BGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -4,
+    "rd": 16,
+    "seqA": "GGRRGGRGGBGGBBGB",
+    "seqB": "BGBBBGBBBGBBBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 20,
+    "rd": 16,
+    "seqA": "BGBBBGBBBGBBBGBB",
+    "seqB": "GGRRGGRGGBGGBBGB"
+   }
+  },
+  {
+   "seq": "BBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "BBRRBBRRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 3,
+    "rd": 10,
+    "seqA": "BBRRBBRRBB",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "BBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGRBGGR",
+    "seqB": "BBRGBBRGBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 3,
+    "rd": 11,
+    "seqA": "BBRGBBRGBBR",
+    "seqB": "GGRRGGRBGGR"
+   }
+  },
+  {
+   "seq": "BBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRGGBRGB",
+    "seqB": "BBRBBBRBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 18,
+    "rd": 10,
+    "seqA": "BBRBBBRBBB",
+    "seqB": "GGRRGGBRGB"
+   }
+  },
+  {
+   "seq": "BBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "BBGRBBGRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 5,
+    "rd": 10,
+    "seqA": "BBGRBBGRBB",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "BBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGGRGGRRGG",
+    "seqB": "BBGGBBGGBBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 7,
+    "rd": 13,
+    "seqA": "BBGGBBGGBBGGB",
+    "seqB": "GGRRGGRGGRRGG"
+   }
+  },
+  {
+   "seq": "BBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -2,
+    "rd": 15,
+    "seqA": "GGRRGGBGGBBGBGB",
+    "seqB": "BBGBBBGBBBGBBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 20,
+    "rd": 15,
+    "seqA": "BBGBBBGBBBGBBBG",
+    "seqB": "GGRRGGBGGBBGBGB"
+   }
+  },
+  {
+   "seq": "BBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGRRGG",
+    "seqB": "BBBRBBBRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 18,
+    "rd": 10,
+    "seqA": "BBBRBBBRBB",
+    "seqB": "GGRRGGRRGG"
+   }
+  },
+  {
+   "seq": "BBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -2,
+    "rd": 17,
+    "seqA": "GGRRRGGBGGBBBGBGB",
+    "seqB": "BBBGBBBGBBBGBBBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 20,
+    "rd": 17,
+    "seqA": "BBBGBBBGBBBGBBBGB",
+    "seqB": "GGRRRGGBGGBBBGBGB"
+   }
+  },
+  {
+   "seq": "BBBB",
+   "w": 0,
+   "d": 2,
+   "l": 0,
+   "g1": {
+    "r": 0,
+    "hpA": 20,
+    "hpB": 1,
+    "rd": 100,
+    "seqA": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   },
+   "g2": {
+    "r": 0,
+    "hpA": 1,
+    "hpB": 20,
+    "rd": 100,
+    "seqA": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   }
+  },
+  {
+   "seq": "RRRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -9,
+    "rd": 12,
+    "seqA": "GGRRRBRBRBRR",
+    "seqB": "RRRRRRRRRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 19,
+    "rd": 12,
+    "seqA": "RRRRRRRRRRRR",
+    "seqB": "GGRRRBRBRBRR"
+   }
+  },
+  {
+   "seq": "RRRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -3,
+    "rd": 10,
+    "seqA": "GGRRRGGBRR",
+    "seqB": "RRRRGRRRRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 18,
+    "rd": 10,
+    "seqA": "RRRRGRRRRG",
+    "seqB": "GGRRRGGBRR"
+   }
+  },
+  {
+   "seq": "RRRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -5,
+    "rd": 10,
+    "seqA": "GGRRRGGBRR",
+    "seqB": "RRRRBRRRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 18,
+    "rd": 10,
+    "seqA": "RRRRBRRRRB",
+    "seqB": "GGRRRGGBRR"
+   }
+  },
+  {
+   "seq": "RRRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRGGBRRGG",
+    "seqB": "RRRGRRRRGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 14,
+    "rd": 11,
+    "seqA": "RRRGRRRRGRR",
+    "seqB": "GGRRGGBRRGG"
+   }
+  },
+  {
+   "seq": "RRRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGGRRBGG",
+    "seqB": "RRRGGRRRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 11,
+    "rd": 11,
+    "seqA": "RRRGGRRRGGR",
+    "seqB": "GGRRGGRRBGG"
+   }
+  },
+  {
+   "seq": "RRRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGGRBRGG",
+    "seqB": "RRRGBRRRGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 12,
+    "rd": 11,
+    "seqA": "RRRGBRRRGBR",
+    "seqB": "GGRRGGRBRGG"
+   }
+  },
+  {
+   "seq": "RRRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRBGGBRG",
+    "seqB": "RRRBRRRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 13,
+    "rd": 10,
+    "seqA": "RRRBRRRRBR",
+    "seqB": "GGRRBGGBRG"
+   }
+  },
+  {
+   "seq": "RRRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRBGGBRGG",
+    "seqB": "RRRBGRRRBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 12,
+    "rd": 11,
+    "seqA": "RRRBGRRRBGR",
+    "seqB": "GGRRBGGBRGG"
+   }
+  },
+  {
+   "seq": "RRRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRBGGRBG",
+    "seqB": "RRRBBRRRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 18,
+    "rd": 10,
+    "seqA": "RRRBBRRRBB",
+    "seqB": "GGRRBGGRBG"
+   }
+  },
+  {
+   "seq": "RRGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGBRGGR",
+    "seqB": "RRGRRRRGRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 12,
+    "rd": 11,
+    "seqA": "RRGRRRRGRRR",
+    "seqB": "GGRRGGBRGGR"
+   }
+  },
+  {
+   "seq": "RRGRG",
+   "w": 0,
+   "d": 0,
+   "l": 2,
+   "g1": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": -6,
+    "rd": 12,
+    "seqA": "GGRRGGBRGGRR",
+    "seqB": "RRGRGRRGRGRR"
+   },
+   "g2": {
+    "r": 1,
+    "hpA": -6,
+    "hpB": -8,
+    "rd": 12,
+    "seqA": "RRGRGRRGRGRR",
+    "seqB": "GGRRGGBRGGRR"
+   }
+  },
+  {
+   "seq": "RRGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGBRGGR",
+    "seqB": "RRGRBRRGRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RRGRBRRGRBR",
+    "seqB": "GGRRGGBRGGR"
+   }
+  },
+  {
+   "seq": "RRGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRRGGBRBGGR",
+    "seqB": "RRGGRRRGGRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 11,
+    "rd": 12,
+    "seqA": "RRGGRRRGGRRR",
+    "seqB": "GGRRGGBRBGGR"
+   }
+  },
+  {
+   "seq": "RRGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRGGRBGRGG",
+    "seqB": "RRGGGRRGGGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 8,
+    "rd": 12,
+    "seqA": "RRGGGRRGGGRR",
+    "seqB": "GGRRGGRBGRGG"
+   }
+  },
+  {
+   "seq": "RRGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRGGRBGRGG",
+    "seqB": "RRGGBRRGGBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 5,
+    "rd": 12,
+    "seqA": "RRGGBRRGGBRR",
+    "seqB": "GGRRGGRBGRGG"
+   }
+  },
+  {
+   "seq": "RRGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGGRBRGG",
+    "seqB": "RRGBRRRGBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 8,
+    "rd": 11,
+    "seqA": "RRGBRRRGBRR",
+    "seqB": "GGRRGGRBRGG"
+   }
+  },
+  {
+   "seq": "RRGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRGGRBGRGG",
+    "seqB": "RRGBGRRGBGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 7,
+    "rd": 12,
+    "seqA": "RRGBGRRGBGRR",
+    "seqB": "GGRRGGRBGRGG"
+   }
+  },
+  {
+   "seq": "RRGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRRGGRRGBGG",
+    "seqB": "RRGBBRRGBBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 12,
+    "seqA": "RRGBBRRGBBRR",
+    "seqB": "GGRRGGRRGBGG"
+   }
+  },
+  {
+   "seq": "RRBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGBRGGR",
+    "seqB": "RRBRRRRBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 10,
+    "seqA": "RRBRRRRBRR",
+    "seqB": "GGRRGBRGGR"
+   }
+  },
+  {
+   "seq": "RRBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 9,
+    "seqA": "GGRRGGBRR",
+    "seqB": "RRBRGRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 9,
+    "seqA": "RRBRGRRBR",
+    "seqB": "GGRRGGBRR"
+   }
+  },
+  {
+   "seq": "RRBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "RRBRBRRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 10,
+    "seqA": "RRBRBRRBRB",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "RRBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGBRGGR",
+    "seqB": "RRBGRRRBGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RRBGRRRBGRR",
+    "seqB": "GGRRGGBRGGR"
+   }
+  },
+  {
+   "seq": "RRBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGGRRBGG",
+    "seqB": "RRBGGRRBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "RRBGGRRBGGR",
+    "seqB": "GGRRGGRRBGG"
+   }
+  },
+  {
+   "seq": "RRBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGRBGR",
+    "seqB": "RRBGBRRBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 11,
+    "rd": 10,
+    "seqA": "RRBGBRRBGB",
+    "seqB": "GGRRGGRBGR"
+   }
+  },
+  {
+   "seq": "RRBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRGGRBGG",
+    "seqB": "RRBBRRRBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 18,
+    "rd": 10,
+    "seqA": "RRBBRRRBBR",
+    "seqB": "GGRRGGRBGG"
+   }
+  },
+  {
+   "seq": "RRBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRGGRBGR",
+    "seqB": "RRBBGRRBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 12,
+    "rd": 10,
+    "seqA": "RRBBGRRBBG",
+    "seqB": "GGRRGGRBGR"
+   }
+  },
+  {
+   "seq": "RRBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGBRGGR",
+    "seqB": "RRBBBRRBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 8,
+    "rd": 10,
+    "seqA": "RRBBBRRBBB",
+    "seqB": "GGRRGBRGGR"
+   }
+  },
+  {
+   "seq": "RGRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -6,
+    "rd": 11,
+    "seqA": "GGRRGBRGGRR",
+    "seqB": "RGRRRRGRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 13,
+    "rd": 11,
+    "seqA": "RGRRRRGRRRR",
+    "seqB": "GGRRGBRGGRR"
+   }
+  },
+  {
+   "seq": "RGRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRGBRGGBGR",
+    "seqB": "RGRRGRGRRGRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 12,
+    "seqA": "RGRRGRGRRGRG",
+    "seqB": "GGRRGBRGGBGR"
+   }
+  },
+  {
+   "seq": "RGRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGRGBRG",
+    "seqB": "RGRRBRGRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RGRRBRGRRBR",
+    "seqB": "GGRRGGRGBRG"
+   }
+  },
+  {
+   "seq": "RGRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 15,
+    "seqA": "GGRRGGBGRGGBGGR",
+    "seqB": "RGRGRRGRGRRGRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 15,
+    "seqA": "RGRGRRGRGRRGRGR",
+    "seqB": "GGRRGGBGRGGBGGR"
+   }
+  },
+  {
+   "seq": "RGRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -5,
+    "rd": 16,
+    "seqA": "GGRRGGBGBGGBGRGG",
+    "seqB": "RGRGGRGRGGRGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 16,
+    "rd": 16,
+    "seqA": "RGRGGRGRGGRGRGGR",
+    "seqB": "GGRRGGBGBGGBGRGG"
+   }
+  },
+  {
+   "seq": "RGRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -7,
+    "rd": 16,
+    "seqA": "GGRRGGRGRGGBGRGG",
+    "seqB": "RGRGBRGRGBRGRGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 13,
+    "rd": 16,
+    "seqA": "RGRGBRGRGBRGRGBR",
+    "seqB": "GGRRGGRGRGGBGRGG"
+   }
+  },
+  {
+   "seq": "RGRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGGBGRGG",
+    "seqB": "RGRBRRGRBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 13,
+    "rd": 11,
+    "seqA": "RGRBRRGRBRR",
+    "seqB": "GGRRGGBGRGG"
+   }
+  },
+  {
+   "seq": "RGRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGGGRRGG",
+    "seqB": "RGRBGRGRBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 12,
+    "rd": 11,
+    "seqA": "RGRBGRGRBGR",
+    "seqB": "GGRRGGGRRGG"
+   }
+  },
+  {
+   "seq": "RGRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "RGRBBRGRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 13,
+    "rd": 10,
+    "seqA": "RGRBBRGRBB",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "RGGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGBRGGRR",
+    "seqB": "RGGRRRGGRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RGGRRRGGRRR",
+    "seqB": "GGRRGBRGGRR"
+   }
+  },
+  {
+   "seq": "RGGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": -2,
+    "rd": 14,
+    "seqA": "GGRRGGBGGBGRGG",
+    "seqB": "RGGRGRGGRGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 15,
+    "rd": 14,
+    "seqA": "RGGRGRGGRGRGGR",
+    "seqB": "GGRRGGBGGBGRGG"
+   }
+  },
+  {
+   "seq": "RGGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGBGRR",
+    "seqB": "RGGRBRGGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 8,
+    "rd": 10,
+    "seqA": "RGGRBRGGRB",
+    "seqB": "GGRRGGBGRR"
+   }
+  },
+  {
+   "seq": "RGGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": -6,
+    "rd": 14,
+    "seqA": "GGRRGGBGRGGBGG",
+    "seqB": "RGGGRRGGGRRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 15,
+    "rd": 14,
+    "seqA": "RGGGRRGGGRRGGG",
+    "seqB": "GGRRGGBGRGGBGG"
+   }
+  },
+  {
+   "seq": "RGGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -3,
+    "rd": 14,
+    "seqA": "GGRRGRGGRGGBGR",
+    "seqB": "RGGGGRGGGGRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 14,
+    "rd": 14,
+    "seqA": "RGGGGRGGGGRGGG",
+    "seqB": "GGRRGRGGRGGBGR"
+   }
+  },
+  {
+   "seq": "RGGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -8,
+    "rd": 14,
+    "seqA": "GGRRGGRGRRGGBR",
+    "seqB": "RGGGBRGGGBRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": 6,
+    "rd": 14,
+    "seqA": "RGGGBRGGGBRGGG",
+    "seqB": "GGRRGGRGRRGGBR"
+   }
+  },
+  {
+   "seq": "RGGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -8,
+    "rd": 14,
+    "seqA": "GGRRGGBGRGGBGR",
+    "seqB": "RGGBRRGGBRRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": 13,
+    "rd": 14,
+    "seqA": "RGGBRRGGBRRGGB",
+    "seqB": "GGRRGGBGRGGBGR"
+   }
+  },
+  {
+   "seq": "RGGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -6,
+    "rd": 14,
+    "seqA": "GGRRGGGBRGGBGG",
+    "seqB": "RGGBGRGGBGRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 13,
+    "rd": 14,
+    "seqA": "RGGBGRGGBGRGGB",
+    "seqB": "GGRRGGGBRGGBGG"
+   }
+  },
+  {
+   "seq": "RGGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -2,
+    "rd": 14,
+    "seqA": "GGRRGGBGGRGRGG",
+    "seqB": "RGGBBRGGBBRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 11,
+    "rd": 14,
+    "seqA": "RGGBBRGGBBRGGB",
+    "seqB": "GGRRGGBGGRGRGG"
+   }
+  },
+  {
+   "seq": "RGBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRBRBGGBR",
+    "seqB": "RGBRRRGBRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RGBRRRGBRRR",
+    "seqB": "GGRRBRBGGBR"
+   }
+  },
+  {
+   "seq": "RGBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRRBGRGGBGRR",
+    "seqB": "RGBRGRGBRGRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 9,
+    "rd": 13,
+    "seqA": "RGBRGRGBRGRGB",
+    "seqB": "GGRRBGRGGBGRR"
+   }
+  },
+  {
+   "seq": "RGBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -6,
+    "rd": 11,
+    "seqA": "GGRRBRGGBRR",
+    "seqB": "RGBRBRGBRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RGBRBRGBRBR",
+    "seqB": "GGRRBRGGBRR"
+   }
+  },
+  {
+   "seq": "RGBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGBRBGG",
+    "seqB": "RGBGRRGBGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 13,
+    "rd": 11,
+    "seqA": "RGBGRRGBGRR",
+    "seqB": "GGRRGGBRBGG"
+   }
+  },
+  {
+   "seq": "RGBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRRGGRRBGGGR",
+    "seqB": "RGBGGRGBGGRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 10,
+    "rd": 13,
+    "seqA": "RGBGGRGBGGRGB",
+    "seqB": "GGRRGGRRBGGGR"
+   }
+  },
+  {
+   "seq": "RGBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -9,
+    "rd": 15,
+    "seqA": "GGRRGGRBGRGGBGR",
+    "seqB": "RGBGBRGBGBRGBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 10,
+    "rd": 15,
+    "seqA": "RGBGBRGBGBRGBGB",
+    "seqB": "GGRRGGRBGRGGBGR"
+   }
+  },
+  {
+   "seq": "RGBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRGRBGRGG",
+    "seqB": "RGBBRRGBBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 13,
+    "rd": 11,
+    "seqA": "RGBBRRGBBRR",
+    "seqB": "GGRRGRBGRGG"
+   }
+  },
+  {
+   "seq": "RGBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGGBGRGG",
+    "seqB": "RGBBGRGBBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 19,
+    "rd": 11,
+    "seqA": "RGBBGRGBBGR",
+    "seqB": "GGRRGGBGRGG"
+   }
+  },
+  {
+   "seq": "RGBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRGGRGGBRG",
+    "seqB": "RGBBBRGBBBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 12,
+    "seqA": "RGBBBRGBBBRG",
+    "seqB": "GGRRGGRGGBRG"
+   }
+  },
+  {
+   "seq": "RBRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRGBRGGBR",
+    "seqB": "RBRRRRBRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 8,
+    "rd": 10,
+    "seqA": "RBRRRRBRRR",
+    "seqB": "GGRGBRGGBR"
+   }
+  },
+  {
+   "seq": "RBRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRGBRGGBRG",
+    "seqB": "RBRRGRBRRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RBRRGRBRRGR",
+    "seqB": "GGRGBRGGBRG"
+   }
+  },
+  {
+   "seq": "RBRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRGBRGGBR",
+    "seqB": "RBRRBRBRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 6,
+    "rd": 10,
+    "seqA": "RBRRBRBRRB",
+    "seqB": "GGRGBRGGBR"
+   }
+  },
+  {
+   "seq": "RBRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -1,
+    "rd": 14,
+    "seqA": "GGRGRBRBBGGBGG",
+    "seqB": "RBRGRRBRGRRBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 2,
+    "rd": 14,
+    "seqA": "RBRGRRBRGRRBRG",
+    "seqB": "GGRGRBRBBGGBGG"
+   }
+  },
+  {
+   "seq": "RBRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -6,
+    "rd": 12,
+    "seqA": "GGRGRBGGBGRR",
+    "seqB": "RBRGGRBRGGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 4,
+    "rd": 12,
+    "seqA": "RBRGGRBRGGRB",
+    "seqB": "GGRGRBGGBGRR"
+   }
+  },
+  {
+   "seq": "RBRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 0,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRGRBRBGRR",
+    "seqB": "RBRGBRBRGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "RBRGBRBRGBR",
+    "seqB": "GGRGRBRBGRR"
+   }
+  },
+  {
+   "seq": "RBRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRGBRGGBGGGR",
+    "seqB": "RBRBRRBRBRRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 4,
+    "rd": 13,
+    "seqA": "RBRBRRBRBRRBR",
+    "seqB": "GGRGBRGGBGGGR"
+   }
+  },
+  {
+   "seq": "RBRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -5,
+    "rd": 14,
+    "seqA": "GGRGBRGGBGGBGG",
+    "seqB": "RBRBGRBRBGRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 10,
+    "rd": 14,
+    "seqA": "RBRBGRBRBGRBRB",
+    "seqB": "GGRGBRGGBGGBGG"
+   }
+  },
+  {
+   "seq": "RBRBB",
+   "w": 0,
+   "d": 0,
+   "l": 2,
+   "g1": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRGBRGGBR",
+    "seqB": "RBRBBRBRBB"
+   },
+   "g2": {
+    "r": 1,
+    "hpA": 0,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "RBRBBRBRBB",
+    "seqB": "GGRGBRGGBR"
+   }
+  },
+  {
+   "seq": "RBGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRBGRGGBR",
+    "seqB": "RBGRRRBGRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "RBGRRRBGRRR",
+    "seqB": "GGRRBGRGGBR"
+   }
+  },
+  {
+   "seq": "RBGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRBGRGGBGR",
+    "seqB": "RBGRGRBGRGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 11,
+    "rd": 12,
+    "seqA": "RBGRGRBGRGRB",
+    "seqB": "GGRRBGRGGBGR"
+   }
+  },
+  {
+   "seq": "RBGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRBGRGGBGR",
+    "seqB": "RBGRBRBGRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 13,
+    "rd": 12,
+    "seqA": "RBGRBRBGRBRB",
+    "seqB": "GGRRBGRGGBGR"
+   }
+  },
+  {
+   "seq": "RBGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRRGGRBRGGR",
+    "seqB": "RBGGRRBGGRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 12,
+    "seqA": "RBGGRRBGGRRB",
+    "seqB": "GGRRGGRBRGGR"
+   }
+  },
+  {
+   "seq": "RBGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -2,
+    "rd": 15,
+    "seqA": "GGRRGBRGGRGRGGR",
+    "seqB": "RBGGGRBGGGRBGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 9,
+    "rd": 15,
+    "seqA": "RBGGGRBGGGRBGGG",
+    "seqB": "GGRRGBRGGRGRGGR"
+   }
+  },
+  {
+   "seq": "RBGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -4,
+    "rd": 15,
+    "seqA": "GGRRGGRGGRGGBGG",
+    "seqB": "RBGGBRBGGBRBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 12,
+    "rd": 15,
+    "seqA": "RBGGBRBGGBRBGGB",
+    "seqB": "GGRRGGRGGRGGBGG"
+   }
+  },
+  {
+   "seq": "RBGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRRGGBRGG",
+    "seqB": "RBGBRRBGBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 8,
+    "rd": 11,
+    "seqA": "RBGBRRBGBRR",
+    "seqB": "GGRRRGGBRGG"
+   }
+  },
+  {
+   "seq": "RBGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -6,
+    "rd": 14,
+    "seqA": "GGRRRGRGGBGRGG",
+    "seqB": "RBGBGRBGBGRBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 10,
+    "rd": 14,
+    "seqA": "RBGBGRBGBGRBGB",
+    "seqB": "GGRRRGRGGBGRGG"
+   }
+  },
+  {
+   "seq": "RBGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRRGGBRGG",
+    "seqB": "RBGBBRBGBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 3,
+    "rd": 11,
+    "seqA": "RBGBBRBGBBR",
+    "seqB": "GGRRRGGBRGG"
+   }
+  },
+  {
+   "seq": "RBBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRRGBRGG",
+    "seqB": "RBBRRRBBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 13,
+    "rd": 10,
+    "seqA": "RBBRRRBBRR",
+    "seqB": "GGRRRGBRGG"
+   }
+  },
+  {
+   "seq": "RBBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -7,
+    "rd": 11,
+    "seqA": "GGRRRRGGBRR",
+    "seqB": "RBBRGRBBRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 6,
+    "rd": 11,
+    "seqA": "RBBRGRBBRGR",
+    "seqB": "GGRRRRGGBRR"
+   }
+  },
+  {
+   "seq": "RBBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -1,
+    "hpB": -5,
+    "rd": 10,
+    "seqA": "GGRRRGGBRR",
+    "seqB": "RBBRBRBBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "RBBRBRBBRB",
+    "seqB": "GGRRRGGBRR"
+   }
+  },
+  {
+   "seq": "RBBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRGGRRGGGR",
+    "seqB": "RBBGRRBBGRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 9,
+    "rd": 12,
+    "seqA": "RBBGRRBBGRRB",
+    "seqB": "GGRRGGRRGGGR"
+   }
+  },
+  {
+   "seq": "RBBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGGRRBGG",
+    "seqB": "RBBGGRBBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 17,
+    "rd": 11,
+    "seqA": "RBBGGRBBGGR",
+    "seqB": "GGRRGGRRBGG"
+   }
+  },
+  {
+   "seq": "RBBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRGGRGBRG",
+    "seqB": "RBBGBRBBGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 1,
+    "rd": 11,
+    "seqA": "RBBGBRBBGBR",
+    "seqB": "GGRRGGRGBRG"
+   }
+  },
+  {
+   "seq": "RBBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRRGGBRG",
+    "seqB": "RBBBRRBBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 10,
+    "seqA": "RBBBRRBBBR",
+    "seqB": "GGRRRGGBRG"
+   }
+  },
+  {
+   "seq": "RBBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -3,
+    "rd": 10,
+    "seqA": "GGRRRGGBRR",
+    "seqB": "RBBBGRBBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 11,
+    "rd": 10,
+    "seqA": "RBBBGRBBBG",
+    "seqB": "GGRRRGGBRR"
+   }
+  },
+  {
+   "seq": "RBBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRRBGGBR",
+    "seqB": "RBBBBRBBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 18,
+    "rd": 10,
+    "seqA": "RBBBBRBBBB",
+    "seqB": "GGRRRBGGBR"
+   }
+  },
+  {
+   "seq": "GRRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRBRGGRBR",
+    "seqB": "GRRRRGRRRRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 16,
+    "rd": 11,
+    "seqA": "GRRRRGRRRRG",
+    "seqB": "GGRRBRGGRBR"
+   }
+  },
+  {
+   "seq": "GRRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRBRGGRBGG",
+    "seqB": "GRRRGGRRRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 11,
+    "rd": 12,
+    "seqA": "GRRRGGRRRGGR",
+    "seqB": "GGRRBRGGRBGG"
+   }
+  },
+  {
+   "seq": "GRRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRBGGRBGR",
+    "seqB": "GRRRBGRRRBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 6,
+    "rd": 11,
+    "seqA": "GRRRBGRRRBG",
+    "seqB": "GGRRBGGRBGR"
+   }
+  },
+  {
+   "seq": "GRRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": -1,
+    "rd": 16,
+    "seqA": "GGRRGBGGBGRGGBGG",
+    "seqB": "GRRGRGRRGRGRRGRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 15,
+    "rd": 16,
+    "seqA": "GRRGRGRRGRGRRGRG",
+    "seqB": "GGRRGBGGBGRGGBGG"
+   }
+  },
+  {
+   "seq": "GRRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -1,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRRGBGGBGGRR",
+    "seqB": "GRRGGGRRGGGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": -1,
+    "rd": 13,
+    "seqA": "GRRGGGRRGGGRR",
+    "seqB": "GGRRGBGGBGGRR"
+   }
+  },
+  {
+   "seq": "GRRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRGBGGBRBG",
+    "seqB": "GRRGBGRRGBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 9,
+    "rd": 12,
+    "seqA": "GRRGBGRRGBGR",
+    "seqB": "GGRRGBGGBRBG"
+   }
+  },
+  {
+   "seq": "GRRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGBGRRGG",
+    "seqB": "GRRBRGRRBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 8,
+    "rd": 11,
+    "seqA": "GRRBRGRRBRG",
+    "seqB": "GGRRGBGRRGG"
+   }
+  },
+  {
+   "seq": "GRRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -4,
+    "rd": 14,
+    "seqA": "GGRRGRGGRGGRGG",
+    "seqB": "GRRBGGRRBGGRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 4,
+    "rd": 14,
+    "seqA": "GRRBGGRRBGGRRB",
+    "seqB": "GGRRGRGGRGGRGG"
+   }
+  },
+  {
+   "seq": "GRRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGBGGRR",
+    "seqB": "GRRBBGRRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 15,
+    "rd": 10,
+    "seqA": "GRRBBGRRBB",
+    "seqB": "GGRRGBGGRR"
+   }
+  },
+  {
+   "seq": "GRGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -1,
+    "rd": 14,
+    "seqA": "GGRRGBGRGGBGRB",
+    "seqB": "GRGRRGRGRRGRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 10,
+    "rd": 14,
+    "seqA": "GRGRRGRGRRGRGR",
+    "seqB": "GGRRGBGRGGBGRB"
+   }
+  },
+  {
+   "seq": "GRGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRGBRGGBGR",
+    "seqB": "GRGRGGRGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 8,
+    "rd": 12,
+    "seqA": "GRGRGGRGRGGR",
+    "seqB": "GGRRGBRGGBGR"
+   }
+  },
+  {
+   "seq": "GRGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRGGBRGRGG",
+    "seqB": "GRGRBGRGRBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 12,
+    "rd": 12,
+    "seqA": "GRGRBGRGRBGR",
+    "seqB": "GGRRGGBRGRGG"
+   }
+  },
+  {
+   "seq": "GRGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -4,
+    "rd": 15,
+    "seqA": "GGRRGRRGGRBGRGG",
+    "seqB": "GRGGRGRGGRGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 11,
+    "rd": 15,
+    "seqA": "GRGGRGRGGRGRGGR",
+    "seqB": "GGRRGRRGGRBGRGG"
+   }
+  },
+  {
+   "seq": "GRGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRRGRGRGGRR",
+    "seqB": "GRGGGGRGGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 13,
+    "rd": 12,
+    "seqA": "GRGGGGRGGGGR",
+    "seqB": "GGRRGRGRGGRR"
+   }
+  },
+  {
+   "seq": "GRGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -9,
+    "rd": 15,
+    "seqA": "GGRRGGBBGRBGBGR",
+    "seqB": "GRGGBGRGGBGRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 7,
+    "rd": 15,
+    "seqA": "GRGGBGRGGBGRGGB",
+    "seqB": "GGRRGGBBGRBGBGR"
+   }
+  },
+  {
+   "seq": "GRGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -5,
+    "rd": 15,
+    "seqA": "GGRRRGGBGGBGRGG",
+    "seqB": "GRGBRGRGBRGRGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 13,
+    "rd": 15,
+    "seqA": "GRGBRGRGBRGRGBR",
+    "seqB": "GGRRRGGBGGBGRGG"
+   }
+  },
+  {
+   "seq": "GRGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRRRGGRRBGG",
+    "seqB": "GRGBGGRGBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 13,
+    "rd": 12,
+    "seqA": "GRGBGGRGBGGR",
+    "seqB": "GGRRRGGRRBGG"
+   }
+  },
+  {
+   "seq": "GRGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -8,
+    "rd": 12,
+    "seqA": "GGRRRRBRGBRR",
+    "seqB": "GRGBBGRGBBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": 8,
+    "rd": 12,
+    "seqA": "GRGBBGRGBBGR",
+    "seqB": "GGRRRRBRGBRR"
+   }
+  },
+  {
+   "seq": "GRBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRRRBGRGGBGG",
+    "seqB": "GRBRRGRBRRGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 9,
+    "rd": 13,
+    "seqA": "GRBRRGRBRRGRB",
+    "seqB": "GGRRRBGRGGBGG"
+   }
+  },
+  {
+   "seq": "GRBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRRBGGRR",
+    "seqB": "GRBRGGRBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 8,
+    "rd": 10,
+    "seqA": "GRBRGGRBRG",
+    "seqB": "GGRRRBGGRR"
+   }
+  },
+  {
+   "seq": "GRBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -5,
+    "rd": 12,
+    "seqA": "GGRRRGGGBRGG",
+    "seqB": "GRBRBGRBRBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 13,
+    "rd": 12,
+    "seqA": "GRBRBGRBRBGR",
+    "seqB": "GGRRRGGGBRGG"
+   }
+  },
+  {
+   "seq": "GRBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRGGRRGGGR",
+    "seqB": "GRBGRGRBGRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 9,
+    "rd": 12,
+    "seqA": "GRBGRGRBGRGR",
+    "seqB": "GGRRGGRRGGGR"
+   }
+  },
+  {
+   "seq": "GRBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -4,
+    "rd": 12,
+    "seqA": "GGRRGRGRRGBR",
+    "seqB": "GRBGGGRBGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 8,
+    "rd": 12,
+    "seqA": "GRBGGGRBGGGR",
+    "seqB": "GGRRGRGRRGBR"
+   }
+  },
+  {
+   "seq": "GRBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRRGGBRGGBGG",
+    "seqB": "GRBGBGRBGBGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 13,
+    "seqA": "GRBGBGRBGBGRB",
+    "seqB": "GGRRGGBRGGBGG"
+   }
+  },
+  {
+   "seq": "GRBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRRGGBRG",
+    "seqB": "GRBBRGRBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 16,
+    "rd": 10,
+    "seqA": "GRBBRGRBBR",
+    "seqB": "GGRRRGGBRG"
+   }
+  },
+  {
+   "seq": "GRBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRRBGGRR",
+    "seqB": "GRBBGGRBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 16,
+    "rd": 10,
+    "seqA": "GRBBGGRBBG",
+    "seqB": "GGRRRBGGRR"
+   }
+  },
+  {
+   "seq": "GRBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -6,
+    "hpB": -10,
+    "rd": 13,
+    "seqA": "GGRRRRGGGBGRR",
+    "seqB": "GRBBBGRBBBGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -10,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GRBBBGRBBBGRB",
+    "seqB": "GGRRRRGGGBGRR"
+   }
+  },
+  {
+   "seq": "GGRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRBRGBRR",
+    "seqB": "GGRRRGGRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 6,
+    "rd": 10,
+    "seqA": "GGRRRGGRRR",
+    "seqB": "GGRRBRGBRR"
+   }
+  },
+  {
+   "seq": "GGRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -1,
+    "rd": 13,
+    "seqA": "GGRRBGRGGBGGR",
+    "seqB": "GGRRGGGRRGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 8,
+    "rd": 13,
+    "seqA": "GGRRGGGRRGGGR",
+    "seqB": "GGRRBGRGGBGGR"
+   }
+  },
+  {
+   "seq": "GGRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRRBGGBRRBGG",
+    "seqB": "GGRRBGGRRBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 2,
+    "rd": 13,
+    "seqA": "GGRRBGGRRBGGR",
+    "seqB": "GGRRBGGBRRBGG"
+   }
+  },
+  {
+   "seq": "GGRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRRGBGRBGRGG",
+    "seqB": "GGRGRGGRGRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 14,
+    "rd": 13,
+    "seqA": "GGRGRGGRGRGGR",
+    "seqB": "GGRRGBGRBGRGG"
+   }
+  },
+  {
+   "seq": "GGRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -1,
+    "rd": 13,
+    "seqA": "GGRRGGRRGGRGG",
+    "seqB": "GGRGGGGRGGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 16,
+    "rd": 13,
+    "seqA": "GGRGGGGRGGGGR",
+    "seqB": "GGRRGGRRGGRGG"
+   }
+  },
+  {
+   "seq": "GGRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 15,
+    "seqA": "GGRRGGRBRGRGGGR",
+    "seqB": "GGRGBGGRGBGGRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 15,
+    "seqA": "GGRGBGGRGBGGRGB",
+    "seqB": "GGRRGGRBRGRGGGR"
+   }
+  },
+  {
+   "seq": "GGRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 0,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRRGBGRRGGBR",
+    "seqB": "GGRBRGGRBRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRBRGGRBRGGR",
+    "seqB": "GGRRGBGRRGGBR"
+   }
+  },
+  {
+   "seq": "GGRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRGRBGRGGR",
+    "seqB": "GGRBGGGRBGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 12,
+    "rd": 12,
+    "seqA": "GGRBGGGRBGGG",
+    "seqB": "GGRRGRBGRGGR"
+   }
+  },
+  {
+   "seq": "GGRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -5,
+    "rd": 13,
+    "seqA": "GGRRGRBGGRRGG",
+    "seqB": "GGRBBGGRBBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 12,
+    "rd": 13,
+    "seqA": "GGRBBGGRBBGGR",
+    "seqB": "GGRRGRBGGRRGG"
+   }
+  },
+  {
+   "seq": "GGGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRRGBGRRGRGG",
+    "seqB": "GGGRRGGGRRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 9,
+    "rd": 13,
+    "seqA": "GGGRRGGGRRGGG",
+    "seqB": "GGRRGBGRRGRGG"
+   }
+  },
+  {
+   "seq": "GGGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -1,
+    "rd": 14,
+    "seqA": "GGRRGGRGGRGRGG",
+    "seqB": "GGGRGGGGRGGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 17,
+    "rd": 14,
+    "seqA": "GGGRGGGGRGGGGR",
+    "seqB": "GGRRGGRGGRGRGG"
+   }
+  },
+  {
+   "seq": "GGGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -5,
+    "rd": 15,
+    "seqA": "GGRRGGRRGRGGRGG",
+    "seqB": "GGGRBGGGRBGGGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 11,
+    "rd": 15,
+    "seqA": "GGGRBGGGRBGGGRB",
+    "seqB": "GGRRGGRRGRGGRGG"
+   }
+  },
+  {
+   "seq": "GGGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRRRGGRGGBGR",
+    "seqB": "GGGGRGGGGRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 16,
+    "rd": 13,
+    "seqA": "GGGGRGGGGRGGG",
+    "seqB": "GGRRRGGRGGBGR"
+   }
+  },
+  {
+   "seq": "GGGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -1,
+    "rd": 24,
+    "seqA": "GGRRRRRRRRRRRRGGBBBGBGBB",
+    "seqB": "GGGGGGGGGGGGGGGGGGGGGGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 20,
+    "rd": 24,
+    "seqA": "GGGGGGGGGGGGGGGGGGGGGGGG",
+    "seqB": "GGRRRRRRRRRRRRGGBBBGBGBB"
+   }
+  },
+  {
+   "seq": "GGGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -5,
+    "rd": 18,
+    "seqA": "GGRRRGGBRRGGBBBGGB",
+    "seqB": "GGGGBGGGGBGGGGBGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 20,
+    "rd": 18,
+    "seqA": "GGGGBGGGGBGGGGBGGG",
+    "seqB": "GGRRRGGBRRGGBBBGGB"
+   }
+  },
+  {
+   "seq": "GGGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRRRGGRRGGBR",
+    "seqB": "GGGBRGGGBRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 8,
+    "rd": 13,
+    "seqA": "GGGBRGGGBRGGG",
+    "seqB": "GGRRRGGRRGGBR"
+   }
+  },
+  {
+   "seq": "GGGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -2,
+    "rd": 17,
+    "seqA": "GGRRRGGRRGGBBBGGB",
+    "seqB": "GGGBGGGGBGGGGBGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 19,
+    "rd": 17,
+    "seqA": "GGGBGGGGBGGGGBGGG",
+    "seqB": "GGRRRGGRRGGBBBGGB"
+   }
+  },
+  {
+   "seq": "GGGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRRRGGRR",
+    "seqB": "GGGBBGGGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 19,
+    "rd": 10,
+    "seqA": "GGGBBGGGBB",
+    "seqB": "GGRRRRGGRR"
+   }
+  },
+  {
+   "seq": "GGBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -7,
+    "rd": 13,
+    "seqA": "GGRRGGBRGGBGR",
+    "seqB": "GGBRRGGBRRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 9,
+    "rd": 13,
+    "seqA": "GGBRRGGBRRGGB",
+    "seqB": "GGRRGGBRGGBGR"
+   }
+  },
+  {
+   "seq": "GGBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -5,
+    "rd": 13,
+    "seqA": "GGRRGGRRGRGRR",
+    "seqB": "GGBRGGGBRGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 11,
+    "rd": 13,
+    "seqA": "GGBRGGGBRGGGB",
+    "seqB": "GGRRGGRRGRGRR"
+   }
+  },
+  {
+   "seq": "GGBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -5,
+    "rd": 15,
+    "seqA": "GGRRGRBGGRGGRGG",
+    "seqB": "GGBRBGGBRBGGBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 10,
+    "rd": 15,
+    "seqA": "GGBRBGGBRBGGBRB",
+    "seqB": "GGRRGRBGGRGGRGG"
+   }
+  },
+  {
+   "seq": "GGBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRRGRGRGGBGR",
+    "seqB": "GGBGRGGBGRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 16,
+    "rd": 13,
+    "seqA": "GGBGRGGBGRGGB",
+    "seqB": "GGRRGRGRGGBGR"
+   }
+  },
+  {
+   "seq": "GGBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -7,
+    "rd": 13,
+    "seqA": "GGRRGRRBGGBRR",
+    "seqB": "GGBGGGGBGGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 19,
+    "rd": 13,
+    "seqA": "GGBGGGGBGGGGB",
+    "seqB": "GGRRGRRBGGBRR"
+   }
+  },
+  {
+   "seq": "GGBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -1,
+    "rd": 13,
+    "seqA": "GGRRGGRBGGBGR",
+    "seqB": "GGBGBGGBGBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 14,
+    "rd": 13,
+    "seqA": "GGBGBGGBGBGGB",
+    "seqB": "GGRRGGRBGGBGR"
+   }
+  },
+  {
+   "seq": "GGBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -7,
+    "rd": 13,
+    "seqA": "GGRRGRGBRGGBR",
+    "seqB": "GGBBRGGBBRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 11,
+    "rd": 13,
+    "seqA": "GGBBRGGBBRGGB",
+    "seqB": "GGRRGRGBRGGBR"
+   }
+  },
+  {
+   "seq": "GGBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRGRGBRRGR",
+    "seqB": "GGBBGGGBBGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 15,
+    "rd": 12,
+    "seqA": "GGBBGGGBBGGG",
+    "seqB": "GGRRGRGBRRGR"
+   }
+  },
+  {
+   "seq": "GGBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRRGBRGGRRGG",
+    "seqB": "GGBBBGGBBBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 12,
+    "rd": 13,
+    "seqA": "GGBBBGGBBBGGB",
+    "seqB": "GGRRGBRGGRRGG"
+   }
+  },
+  {
+   "seq": "GBRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -4,
+    "rd": 12,
+    "seqA": "GGRRBGGRGBRG",
+    "seqB": "GBRRRGBRRRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 7,
+    "rd": 12,
+    "seqA": "GBRRRGBRRRGB",
+    "seqB": "GGRRBGGRGBRG"
+   }
+  },
+  {
+   "seq": "GBRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRRBGRGGBGR",
+    "seqB": "GBRRGGBRRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 11,
+    "rd": 12,
+    "seqA": "GBRRGGBRRGGB",
+    "seqB": "GGRRBGRGGBGR"
+   }
+  },
+  {
+   "seq": "GBRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRBGGRRGG",
+    "seqB": "GBRRBGBRRBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 4,
+    "rd": 11,
+    "seqA": "GBRRBGBRRBG",
+    "seqB": "GGRRBGGRRGG"
+   }
+  },
+  {
+   "seq": "GBRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRRGBGGRGBRG",
+    "seqB": "GBRGRGBRGRGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 8,
+    "rd": 13,
+    "seqA": "GBRGRGBRGRGBR",
+    "seqB": "GGRRGBGGRGBRG"
+   }
+  },
+  {
+   "seq": "GBRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -8,
+    "rd": 12,
+    "seqA": "GGRRGRBGRGRR",
+    "seqB": "GBRGGGBRGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": 11,
+    "rd": 12,
+    "seqA": "GBRGGGBRGGGB",
+    "seqB": "GGRRGRBGRGRR"
+   }
+  },
+  {
+   "seq": "GBRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -1,
+    "rd": 13,
+    "seqA": "GGRRGGRGGRGGR",
+    "seqB": "GBRGBGBRGBGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 6,
+    "rd": 13,
+    "seqA": "GBRGBGBRGBGBR",
+    "seqB": "GGRRGGRGGRGGR"
+   }
+  },
+  {
+   "seq": "GBRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -5,
+    "rd": 10,
+    "seqA": "GGRRRGGBRR",
+    "seqB": "GBRBRGBRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 10,
+    "rd": 10,
+    "seqA": "GBRBRGBRBR",
+    "seqB": "GGRRRGGBRR"
+   }
+  },
+  {
+   "seq": "GBRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -10,
+    "rd": 14,
+    "seqA": "GGRRRGGRRGGBGR",
+    "seqB": "GBRBGGBRBGGBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -10,
+    "hpB": 10,
+    "rd": 14,
+    "seqA": "GBRBGGBRBGGBRB",
+    "seqB": "GGRRRGGRRGGBGR"
+   }
+  },
+  {
+   "seq": "GBRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -1,
+    "hpB": -5,
+    "rd": 10,
+    "seqA": "GGRRRBGGRR",
+    "seqB": "GBRBBGBRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GBRBBGBRBB",
+    "seqB": "GGRRRBGGRR"
+   }
+  },
+  {
+   "seq": "GBGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRRBGRBGR",
+    "seqB": "GBGRRGBGRRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 6,
+    "rd": 11,
+    "seqA": "GBGRRGBGRRG",
+    "seqB": "GGRRRBGRBGR"
+   }
+  },
+  {
+   "seq": "GBGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": -6,
+    "rd": 14,
+    "seqA": "GGRRRGRGGBGRGG",
+    "seqB": "GBGRGGBGRGGBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 15,
+    "rd": 14,
+    "seqA": "GBGRGGBGRGGBGR",
+    "seqB": "GGRRRGRGGBGRGG"
+   }
+  },
+  {
+   "seq": "GBGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRRGBGGBGR",
+    "seqB": "GBGRBGBGRBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 14,
+    "rd": 12,
+    "seqA": "GBGRBGBGRBGB",
+    "seqB": "GGRRRGBGGBGR"
+   }
+  },
+  {
+   "seq": "GBGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -10,
+    "rd": 20,
+    "seqA": "GGRRGRGRGGGGRGGBGRGG",
+    "seqB": "GBGGRGBGGRGBGGRGBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -10,
+    "hpB": 8,
+    "rd": 20,
+    "seqA": "GBGGRGBGGRGBGGRGBGGR",
+    "seqB": "GGRRGRGRGGGGRGGBGRGG"
+   }
+  },
+  {
+   "seq": "GBGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -4,
+    "rd": 20,
+    "seqA": "GGRRGRRGGRRRGGBBBGGB",
+    "seqB": "GBGGGGBGGGGBGGGGBGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 18,
+    "rd": 20,
+    "seqA": "GBGGGGBGGGGBGGGGBGGG",
+    "seqB": "GGRRGRRGGRRRGGBBBGGB"
+   }
+  },
+  {
+   "seq": "GBGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -2,
+    "rd": 15,
+    "seqA": "GGRRGGRRGRGGGGR",
+    "seqB": "GBGGBGBGGBGBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 8,
+    "rd": 15,
+    "seqA": "GBGGBGBGGBGBGGB",
+    "seqB": "GGRRGGRRGRGGGGR"
+   }
+  },
+  {
+   "seq": "GBGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRRGGBGRGG",
+    "seqB": "GBGBRGBGBRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 13,
+    "rd": 12,
+    "seqA": "GBGBRGBGBRGB",
+    "seqB": "GGRRRGGBGRGG"
+   }
+  },
+  {
+   "seq": "GBGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": -8,
+    "rd": 17,
+    "seqA": "GGRRRGGGRGGBGGBGG",
+    "seqB": "GBGBGGBGBGGBGBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -8,
+    "hpB": 18,
+    "rd": 17,
+    "seqA": "GBGBGGBGBGGBGBGGB",
+    "seqB": "GGRRRGGGRGGBGGBGG"
+   }
+  },
+  {
+   "seq": "GBGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRRGGBGRR",
+    "seqB": "GBGBBGBGBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 6,
+    "rd": 11,
+    "seqA": "GBGBBGBGBBG",
+    "seqB": "GGRRRGGBGRR"
+   }
+  },
+  {
+   "seq": "GBBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRGRBGRGGBGR",
+    "seqB": "GBBRRGBBRRGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 17,
+    "rd": 13,
+    "seqA": "GBBRRGBBRRGBB",
+    "seqB": "GGRGRBGRGGBGR"
+   }
+  },
+  {
+   "seq": "GBBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -5,
+    "rd": 12,
+    "seqA": "GGRGRGBRGGBR",
+    "seqB": "GBBRGGBBRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 13,
+    "rd": 12,
+    "seqA": "GBBRGGBBRGGB",
+    "seqB": "GGRGRGBRGGBR"
+   }
+  },
+  {
+   "seq": "GBBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRGRGGRGGRGG",
+    "seqB": "GBBRBGBBRBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 13,
+    "seqA": "GBBRBGBBRBGBB",
+    "seqB": "GGRGRGGRGGRGG"
+   }
+  },
+  {
+   "seq": "GBBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRGRBGRGGGBR",
+    "seqB": "GBBGRGBBGRGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 14,
+    "rd": 13,
+    "seqA": "GBBGRGBBGRGBB",
+    "seqB": "GGRGRBGRGGGBR"
+   }
+  },
+  {
+   "seq": "GBBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -5,
+    "rd": 12,
+    "seqA": "GGRGRGBRBGRR",
+    "seqB": "GBBGGGBBGGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 17,
+    "rd": 12,
+    "seqA": "GBBGGGBBGGGB",
+    "seqB": "GGRGRGBRBGRR"
+   }
+  },
+  {
+   "seq": "GBBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -2,
+    "rd": 12,
+    "seqA": "GGRGRRGGBRGG",
+    "seqB": "GBBGBGBBGBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 7,
+    "rd": 12,
+    "seqA": "GBBGBGBBGBGB",
+    "seqB": "GGRGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "GBBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRGGRGGRRGG",
+    "seqB": "GBBBRGBBBRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 12,
+    "rd": 12,
+    "seqA": "GBBBRGBBBRGB",
+    "seqB": "GGRGGRGGRRGG"
+   }
+  },
+  {
+   "seq": "GBBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -7,
+    "rd": 14,
+    "seqA": "GGRGGRGGRRGGBR",
+    "seqB": "GBBBGGBBBGGBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 6,
+    "rd": 14,
+    "seqA": "GBBBGGBBBGGBBB",
+    "seqB": "GGRGGRGGRRGGBR"
+   }
+  },
+  {
+   "seq": "GBBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRGGBGGBBRGG",
+    "seqB": "GBBBBGBBBBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 20,
+    "rd": 13,
+    "seqA": "GBBBBGBBBBGBB",
+    "seqB": "GGRGGBGGBBRGG"
+   }
+  },
+  {
+   "seq": "BRRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -4,
+    "rd": 10,
+    "seqA": "GGRRBRGGRR",
+    "seqB": "BRRRRBRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 16,
+    "rd": 10,
+    "seqA": "BRRRRBRRRR",
+    "seqB": "GGRRBRGGRR"
+   }
+  },
+  {
+   "seq": "BRRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -1,
+    "rd": 9,
+    "seqA": "GGRRBGGRR",
+    "seqB": "BRRRGBRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 10,
+    "rd": 9,
+    "seqA": "BRRRGBRRR",
+    "seqB": "GGRRBGGRR"
+   }
+  },
+  {
+   "seq": "BRRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRBGRBGG",
+    "seqB": "BRRRBBRRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 8,
+    "rd": 10,
+    "seqA": "BRRRBBRRRB",
+    "seqB": "GGRRBGRBGG"
+   }
+  },
+  {
+   "seq": "BRRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRBRGBRGG",
+    "seqB": "BRRGRBRRGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "BRRGRBRRGRB",
+    "seqB": "GGRRBRGBRGG"
+   }
+  },
+  {
+   "seq": "BRRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRBRGGBGR",
+    "seqB": "BRRGGBRRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 12,
+    "rd": 11,
+    "seqA": "BRRGGBRRGGB",
+    "seqB": "GGRRBRGGBGR"
+   }
+  },
+  {
+   "seq": "BRRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRBGBRGGR",
+    "seqB": "BRRGBBRRGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "BRRGBBRRGBB",
+    "seqB": "GGRRBGBRGGR"
+   }
+  },
+  {
+   "seq": "BRRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRRGRGGBGRGG",
+    "seqB": "BRRBRBRRBRBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 15,
+    "rd": 13,
+    "seqA": "BRRBRBRRBRBRR",
+    "seqB": "GGRRGRGGBGRGG"
+   }
+  },
+  {
+   "seq": "BRRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRRGRGGBGGR",
+    "seqB": "BRRBGBRRBGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 7,
+    "rd": 12,
+    "seqA": "BRRBGBRRBGBR",
+    "seqB": "GGRRGRGGBGGR"
+   }
+  },
+  {
+   "seq": "BRRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGBRGGR",
+    "seqB": "BRRBBBRRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 1,
+    "rd": 10,
+    "seqA": "BRRBBBRRBB",
+    "seqB": "GGRRGBRGGR"
+   }
+  },
+  {
+   "seq": "BRGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRGBRBRGGRGG",
+    "seqB": "BRGRRBRGRRBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 13,
+    "seqA": "BRGRRBRGRRBRG",
+    "seqB": "GGRGBRBRGGRGG"
+   }
+  },
+  {
+   "seq": "BRGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -3,
+    "rd": 14,
+    "seqA": "GGRGBGGRGBRBGG",
+    "seqB": "BRGRGBRGRGBRGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 6,
+    "rd": 14,
+    "seqA": "BRGRGBRGRGBRGR",
+    "seqB": "GGRGBGGRGBRBGG"
+   }
+  },
+  {
+   "seq": "BRGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRGBRGRGGRGG",
+    "seqB": "BRGRBBRGRBBRG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 16,
+    "rd": 13,
+    "seqA": "BRGRBBRGRBBRG",
+    "seqB": "GGRGBRGRGGRGG"
+   }
+  },
+  {
+   "seq": "BRGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRGBRGRBGGR",
+    "seqB": "BRGGRBRGGRBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 6,
+    "rd": 12,
+    "seqA": "BRGGRBRGGRBR",
+    "seqB": "GGRGBRGRBGGR"
+   }
+  },
+  {
+   "seq": "BRGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -9,
+    "rd": 15,
+    "seqA": "GGRGBRRGGRRGGBR",
+    "seqB": "BRGGGBRGGGBRGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": 4,
+    "rd": 15,
+    "seqA": "BRGGGBRGGGBRGGG",
+    "seqB": "GGRGBRRGGRRGGBR"
+   }
+  },
+  {
+   "seq": "BRGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRGBRGRGBR",
+    "seqB": "BRGGBBRGGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 16,
+    "rd": 11,
+    "seqA": "BRGGBBRGGBB",
+    "seqB": "GGRGBRGRGBR"
+   }
+  },
+  {
+   "seq": "BRGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRGBRRGGBR",
+    "seqB": "BRGBRBRGBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 9,
+    "rd": 11,
+    "seqA": "BRGBRBRGBRB",
+    "seqB": "GGRGBRRGGBR"
+   }
+  },
+  {
+   "seq": "BRGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRGBRGGRBGG",
+    "seqB": "BRGBGBRGBGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 16,
+    "rd": 12,
+    "seqA": "BRGBGBRGBGBR",
+    "seqB": "GGRGBRGGRBGG"
+   }
+  },
+  {
+   "seq": "BRGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -5,
+    "rd": 12,
+    "seqA": "GGRGBRBRGGRR",
+    "seqB": "BRGBBBRGBBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 4,
+    "rd": 12,
+    "seqA": "BRGBBBRGBBBR",
+    "seqB": "GGRGBRBRGGRR"
+   }
+  },
+  {
+   "seq": "BRBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -3,
+    "rd": 13,
+    "seqA": "GGRGGBGRGGBGG",
+    "seqB": "BRBRRBRBRRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 19,
+    "rd": 13,
+    "seqA": "BRBRRBRBRRBRB",
+    "seqB": "GGRGGBGRGGBGG"
+   }
+  },
+  {
+   "seq": "BRBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRGGRBGRGG",
+    "seqB": "BRBRGBRBRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 12,
+    "rd": 11,
+    "seqA": "BRBRGBRBRGB",
+    "seqB": "GGRGGRBGRGG"
+   }
+  },
+  {
+   "seq": "BRBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRGGRGGRGGR",
+    "seqB": "BRBRBBRBRBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 4,
+    "rd": 12,
+    "seqA": "BRBRBBRBRBBR",
+    "seqB": "GGRGGRGGRGGR"
+   }
+  },
+  {
+   "seq": "BRBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRGGRRBGGGBR",
+    "seqB": "BRBGRBRBGRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 10,
+    "rd": 13,
+    "seqA": "BRBGRBRBGRBRB",
+    "seqB": "GGRGGRRBGGGBR"
+   }
+  },
+  {
+   "seq": "BRBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -4,
+    "rd": 18,
+    "seqA": "GGRGGRGRGGBGRGGBGG",
+    "seqB": "BRBGGBRBGGBRBGGBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 19,
+    "rd": 18,
+    "seqA": "BRBGGBRBGGBRBGGBRB",
+    "seqB": "GGRGGRGRGGBGRGGBGG"
+   }
+  },
+  {
+   "seq": "BRBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRGGRGGBRG",
+    "seqB": "BRBGBBRBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 1,
+    "rd": 11,
+    "seqA": "BRBGBBRBGBB",
+    "seqB": "GGRGGRGGBRG"
+   }
+  },
+  {
+   "seq": "BRBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRGBRGGRGG",
+    "seqB": "BRBBRBRBBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "BRBBRBRBBRB",
+    "seqB": "GGRGBRGGRGG"
+   }
+  },
+  {
+   "seq": "BRBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRGBRGGBRG",
+    "seqB": "BRBBGBRBBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 3,
+    "rd": 11,
+    "seqA": "BRBBGBRBBGB",
+    "seqB": "GGRGBRGGBRG"
+   }
+  },
+  {
+   "seq": "BRBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 18,
+    "hpB": 0,
+    "rd": 12,
+    "seqA": "GGRGBBBGBRBG",
+    "seqB": "BRBBBBRBBBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 18,
+    "rd": 12,
+    "seqA": "BRBBBBRBBBBR",
+    "seqB": "GGRGBBBGBRBG"
+   }
+  },
+  {
+   "seq": "BGRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -6,
+    "rd": 11,
+    "seqA": "GGRRGBRGGRR",
+    "seqB": "BGRRRBGRRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 11,
+    "rd": 11,
+    "seqA": "BGRRRBGRRRB",
+    "seqB": "GGRRGBRGGRR"
+   }
+  },
+  {
+   "seq": "BGRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 8,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGGBGGBRBG",
+    "seqB": "BGRRGBGRRGBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 8,
+    "rd": 13,
+    "seqA": "BGRRGBGRRGBGR",
+    "seqB": "GGRRGGBGGBRBG"
+   }
+  },
+  {
+   "seq": "BGRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -1,
+    "rd": 12,
+    "seqA": "GGRRGBRGGGBR",
+    "seqB": "BGRRBBGRRBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 13,
+    "rd": 12,
+    "seqA": "BGRRBBGRRBBG",
+    "seqB": "GGRRGBRGGGBR"
+   }
+  },
+  {
+   "seq": "BGRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGBGGBGRGG",
+    "seqB": "BGRGRBGRGRBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 14,
+    "rd": 13,
+    "seqA": "BGRGRBGRGRBGR",
+    "seqB": "GGRRGBGGBGRGG"
+   }
+  },
+  {
+   "seq": "BGRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGRGGBGRGG",
+    "seqB": "BGRGGBGRGGBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 16,
+    "rd": 13,
+    "seqA": "BGRGGBGRGGBGR",
+    "seqB": "GGRRGRGGBGRGG"
+   }
+  },
+  {
+   "seq": "BGRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRRGRBGRGBGG",
+    "seqB": "BGRGBBGRGBBGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 17,
+    "rd": 13,
+    "seqA": "BGRGBBGRGBBGR",
+    "seqB": "GGRRGRBGRGBGG"
+   }
+  },
+  {
+   "seq": "BGRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGRBRGB",
+    "seqB": "BGRBRBGRBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 9,
+    "rd": 11,
+    "seqA": "BGRBRBGRBRB",
+    "seqB": "GGRRGGRBRGB"
+   }
+  },
+  {
+   "seq": "BGRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRGRBGRGG",
+    "seqB": "BGRBGBGRBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 14,
+    "rd": 11,
+    "seqA": "BGRBGBGRBGB",
+    "seqB": "GGRRGRBGRGG"
+   }
+  },
+  {
+   "seq": "BGRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 4,
+    "hpB": -6,
+    "rd": 11,
+    "seqA": "GGRRGBRGGRR",
+    "seqB": "BGRBBBGRBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 4,
+    "rd": 11,
+    "seqA": "BGRBBBGRBBB",
+    "seqB": "GGRRGBRGGRR"
+   }
+  },
+  {
+   "seq": "BGGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGBRGGRR",
+    "seqB": "BGGRRBGGRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "BGGRRBGGRRB",
+    "seqB": "GGRRGBRGGRR"
+   }
+  },
+  {
+   "seq": "BGGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 13,
+    "hpB": -4,
+    "rd": 14,
+    "seqA": "GGRRGGRGBRGRGG",
+    "seqB": "BGGRGBGGRGBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 13,
+    "rd": 14,
+    "seqA": "BGGRGBGGRGBGGR",
+    "seqB": "GGRRGGRGBRGRGG"
+   }
+  },
+  {
+   "seq": "BGGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -6,
+    "rd": 14,
+    "seqA": "GGRRGRBGGGRRGG",
+    "seqB": "BGGRBBGGRBBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 12,
+    "rd": 14,
+    "seqA": "BGGRBBGGRBBGGR",
+    "seqB": "GGRRGRBGGGRRGG"
+   }
+  },
+  {
+   "seq": "BGGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 15,
+    "seqA": "GGRRGRGGBGRGGRB",
+    "seqB": "BGGGRBGGGRBGGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 15,
+    "seqA": "BGGGRBGGGRBGGGR",
+    "seqB": "GGRRGRGGBGRGGRB"
+   }
+  },
+  {
+   "seq": "BGGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -5,
+    "rd": 14,
+    "seqA": "GGRRGRRGGBRBGG",
+    "seqB": "BGGGGBGGGGBGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 14,
+    "rd": 14,
+    "seqA": "BGGGGBGGGGBGGG",
+    "seqB": "GGRRGRRGGBRBGG"
+   }
+  },
+  {
+   "seq": "BGGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -4,
+    "rd": 12,
+    "seqA": "GGRRGRRGGBRR",
+    "seqB": "BGGGBBGGGBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 17,
+    "rd": 12,
+    "seqA": "BGGGBBGGGBBG",
+    "seqB": "GGRRGRRGGBRR"
+   }
+  },
+  {
+   "seq": "BGGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": 0,
+    "rd": 14,
+    "seqA": "GGRRRGRBGGRGGR",
+    "seqB": "BGGBRBGGBRBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 10,
+    "rd": 14,
+    "seqA": "BGGBRBGGBRBGGB",
+    "seqB": "GGRRRGRBGGRGGR"
+   }
+  },
+  {
+   "seq": "BGGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -6,
+    "rd": 16,
+    "seqA": "GGRRRRGGBGGBGRGG",
+    "seqB": "BGGBGBGGBGBGGBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 16,
+    "rd": 16,
+    "seqA": "BGGBGBGGBGBGGBGB",
+    "seqB": "GGRRRRGGBGGBGRGG"
+   }
+  },
+  {
+   "seq": "BGGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -6,
+    "rd": 12,
+    "seqA": "GGRRRRRGGBRR",
+    "seqB": "BGGBBBGGBBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 6,
+    "rd": 12,
+    "seqA": "BGGBBBGGBBBG",
+    "seqB": "GGRRRRRGGBRR"
+   }
+  },
+  {
+   "seq": "BGBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -5,
+    "rd": 14,
+    "seqA": "GGRRGRGGRGGBGG",
+    "seqB": "BGBRRBGBRRBGBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 6,
+    "rd": 14,
+    "seqA": "BGBRRBGBRRBGBR",
+    "seqB": "GGRRGRGGRGGBGG"
+   }
+  },
+  {
+   "seq": "BGBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -5,
+    "rd": 13,
+    "seqA": "GGRRGGRGGGBRR",
+    "seqB": "BGBRGBGBRGBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 12,
+    "rd": 13,
+    "seqA": "BGBRGBGBRGBGB",
+    "seqB": "GGRRGGRGGGBRR"
+   }
+  },
+  {
+   "seq": "BGBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -1,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "BGBRBBGBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 7,
+    "rd": 10,
+    "seqA": "BGBRBBGBRB",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "BGBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -2,
+    "rd": 13,
+    "seqA": "GGRRGRGBGGGBR",
+    "seqB": "BGBGRBGBGRBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 11,
+    "rd": 13,
+    "seqA": "BGBGRBGBGRBGB",
+    "seqB": "GGRRGRGBGGGBR"
+   }
+  },
+  {
+   "seq": "BGBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -2,
+    "rd": 16,
+    "seqA": "GGRRGGRGRGGBGBGG",
+    "seqB": "BGBGGBGBGGBGBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 17,
+    "rd": 16,
+    "seqA": "BGBGGBGBGGBGBGGB",
+    "seqB": "GGRRGGRGRGGBGBGG"
+   }
+  },
+  {
+   "seq": "BGBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 2,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRGGRRGGR",
+    "seqB": "BGBGBBGBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 2,
+    "rd": 11,
+    "seqA": "BGBGBBGBGBB",
+    "seqB": "GGRRGGRRGGR"
+   }
+  },
+  {
+   "seq": "BGBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -1,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGRBGGR",
+    "seqB": "BGBBRBGBBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "BGBBRBGBBRB",
+    "seqB": "GGRRGGRBGGR"
+   }
+  },
+  {
+   "seq": "BGBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRGGRRGBR",
+    "seqB": "BGBBGBGBBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 1,
+    "rd": 11,
+    "seqA": "BGBBGBGBBGB",
+    "seqB": "GGRRGGRRGBR"
+   }
+  },
+  {
+   "seq": "BGBBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -1,
+    "rd": 14,
+    "seqA": "GGRRGGRRGBGBGB",
+    "seqB": "BGBBBBGBBBBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 20,
+    "rd": 14,
+    "seqA": "BGBBBBGBBBBGBB",
+    "seqB": "GGRRGGRRGBGBGB"
+   }
+  },
+  {
+   "seq": "BBRRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGBRGGR",
+    "seqB": "BBRRRBBRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 15,
+    "rd": 10,
+    "seqA": "BBRRRBBRRR",
+    "seqB": "GGRRGBRGGR"
+   }
+  },
+  {
+   "seq": "BBRRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -7,
+    "rd": 12,
+    "seqA": "GGRRGBRGGGBR",
+    "seqB": "BBRRGBBRRGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 11,
+    "rd": 12,
+    "seqA": "BBRRGBBRRGBB",
+    "seqB": "GGRRGBRGGGBR"
+   }
+  },
+  {
+   "seq": "BBRRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "BBRRBBBRRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 6,
+    "rd": 10,
+    "seqA": "BBRRBBBRRB",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "BBRGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRGBRGGRGB",
+    "seqB": "BBRGRBBRGRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 14,
+    "rd": 12,
+    "seqA": "BBRGRBBRGRBB",
+    "seqB": "GGRRGBRGGRGB"
+   }
+  },
+  {
+   "seq": "BBRGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 12,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRRGBGGBGGRR",
+    "seqB": "BBRGGBBRGGBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 12,
+    "rd": 13,
+    "seqA": "BBRGGBBRGGBBR",
+    "seqB": "GGRRGBGGBGGRR"
+   }
+  },
+  {
+   "seq": "BBRGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -1,
+    "hpB": -9,
+    "rd": 13,
+    "seqA": "GGRRGGRRGGBGR",
+    "seqB": "BBRGBBBRGBBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -9,
+    "hpB": -1,
+    "rd": 13,
+    "seqA": "BBRGBBBRGBBBR",
+    "seqB": "GGRRGGRRGGBGR"
+   }
+  },
+  {
+   "seq": "BBRBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRGGRGGRGG",
+    "seqB": "BBRBRBBRBRBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 5,
+    "rd": 12,
+    "seqA": "BBRBRBBRBRBB",
+    "seqB": "GGRRGGRGGRGG"
+   }
+  },
+  {
+   "seq": "BBRBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRGGRGGRR",
+    "seqB": "BBRBGBBRBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 1,
+    "rd": 11,
+    "seqA": "BBRBGBBRBGB",
+    "seqB": "GGRRGGRGGRR"
+   }
+  },
+  {
+   "seq": "BBRBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": -3,
+    "rd": 12,
+    "seqA": "GGRRGGBGGGRR",
+    "seqB": "BBRBBBBRBBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 19,
+    "rd": 12,
+    "seqA": "BBRBBBBRBBBB",
+    "seqB": "GGRRGGBGGGRR"
+   }
+  },
+  {
+   "seq": "BBGRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 15,
+    "hpB": -5,
+    "rd": 13,
+    "seqA": "GGRRGGBRGGGBR",
+    "seqB": "BBGRRBBGRRBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -5,
+    "hpB": 15,
+    "rd": 13,
+    "seqA": "BBGRRBBGRRBBG",
+    "seqB": "GGRRGGBRGGGBR"
+   }
+  },
+  {
+   "seq": "BBGRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -4,
+    "rd": 12,
+    "seqA": "GGRRGBRGGBGR",
+    "seqB": "BBGRGBBGRGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 17,
+    "rd": 12,
+    "seqA": "BBGRGBBGRGBB",
+    "seqB": "GGRRGBRGGBGR"
+   }
+  },
+  {
+   "seq": "BBGRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -7,
+    "rd": 12,
+    "seqA": "GGRRGGBRGGBR",
+    "seqB": "BBGRBBBGRBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 3,
+    "rd": 12,
+    "seqA": "BBGRBBBGRBBB",
+    "seqB": "GGRRGGBRGGBR"
+   }
+  },
+  {
+   "seq": "BBGGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -6,
+    "rd": 13,
+    "seqA": "GGRRGGRRGGGRR",
+    "seqB": "BBGGRBBGGRBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 14,
+    "rd": 13,
+    "seqA": "BBGGRBBGGRBBG",
+    "seqB": "GGRRGGRRGGGRR"
+   }
+  },
+  {
+   "seq": "BBGGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 17,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGBRRGRGBR",
+    "seqB": "BBGGGBBGGGBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 17,
+    "rd": 13,
+    "seqA": "BBGGGBBGGGBBG",
+    "seqB": "GGRRGBRRGRGBR"
+   }
+  },
+  {
+   "seq": "BBGGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -7,
+    "rd": 12,
+    "seqA": "GGRRGGRRGGRR",
+    "seqB": "BBGGBBBGGBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -7,
+    "hpB": 5,
+    "rd": 12,
+    "seqA": "BBGGBBBGGBBB",
+    "seqB": "GGRRGGRRGGRR"
+   }
+  },
+  {
+   "seq": "BBGBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRGGBRRGG",
+    "seqB": "BBGBRBBGBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 5,
+    "rd": 11,
+    "seqA": "BBGBRBBGBRB",
+    "seqB": "GGRRGGBRRGG"
+   }
+  },
+  {
+   "seq": "BBGBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 6,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRRGGRRGBGGR",
+    "seqB": "BBGBGBBGBGBBG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 6,
+    "rd": 13,
+    "seqA": "BBGBGBBGBGBBG",
+    "seqB": "GGRRGGRRGBGGR"
+   }
+  },
+  {
+   "seq": "BBGBB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -6,
+    "rd": 17,
+    "seqA": "GGRRGGBRGGBBBGBGB",
+    "seqB": "BBGBBBBGBBBBGBBBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -6,
+    "hpB": 20,
+    "rd": 17,
+    "seqA": "BBGBBBBGBBBBGBBBB",
+    "seqB": "GGRRGGBRGGBBBGBGB"
+   }
+  },
+  {
+   "seq": "BBBRR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "BBBRRBBBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 10,
+    "seqA": "BBBRRBBBRR",
+    "seqB": "GGRRGGBRGG"
+   }
+  },
+  {
+   "seq": "BBBRG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 9,
+    "hpB": -4,
+    "rd": 11,
+    "seqA": "GGRRGGGRRGG",
+    "seqB": "BBBRGBBBRGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 9,
+    "rd": 11,
+    "seqA": "BBBRGBBBRGB",
+    "seqB": "GGRRGGGRRGG"
+   }
+  },
+  {
+   "seq": "BBBRB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRGGRRGG",
+    "seqB": "BBBRBBBBRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 19,
+    "rd": 10,
+    "seqA": "BBBRBBBBRB",
+    "seqB": "GGRRGGRRGG"
+   }
+  },
+  {
+   "seq": "BBBGR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 11,
+    "hpB": -2,
+    "rd": 11,
+    "seqA": "GGRRRGGBRGG",
+    "seqB": "BBBGRBBBGRB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 11,
+    "rd": 11,
+    "seqA": "BBBGRBBBGRB",
+    "seqB": "GGRRRGGBRGG"
+   }
+  },
+  {
+   "seq": "BBBGG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRRGGRRGG",
+    "seqB": "BBBGGBBBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 14,
+    "rd": 11,
+    "seqA": "BBBGGBBBGGB",
+    "seqB": "GGRRRGGRRGG"
+   }
+  },
+  {
+   "seq": "BBBGB",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRRGGBRGB",
+    "seqB": "BBBGBBBBGBB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 20,
+    "rd": 11,
+    "seqA": "BBBGBBBBGBB",
+    "seqB": "GGRRRGGBRGB"
+   }
+  },
+  {
+   "seq": "BBBBR",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 19,
+    "hpB": 0,
+    "rd": 10,
+    "seqA": "GGRRRGGBRG",
+    "seqB": "BBBBRBBBBR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 19,
+    "rd": 10,
+    "seqA": "BBBBRBBBBR",
+    "seqB": "GGRRRGGBRG"
+   }
+  },
+  {
+   "seq": "BBBBG",
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 20,
+    "hpB": 0,
+    "rd": 11,
+    "seqA": "GGRRRRGGBRG",
+    "seqB": "BBBBGBBBBGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 20,
+    "rd": 11,
+    "seqA": "BBBBGBBBBGB",
+    "seqB": "GGRRRRGGBRG"
+   }
+  },
+  {
+   "seq": "BBBBB",
+   "w": 0,
+   "d": 2,
+   "l": 0,
+   "g1": {
+    "r": 0,
+    "hpA": 20,
+    "hpB": 1,
+    "rd": 100,
+    "seqA": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   },
+   "g2": {
+    "r": 0,
+    "hpA": 1,
+    "hpB": 20,
+    "rd": 100,
+    "seqA": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "seqB": "GGRRRRGRRGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+   }
+  }
+ ],
+ "b_priority": {
+  "bg_priority": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 14,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "GGRRRGGRRGG",
+    "seqB": "BBBGGBBBGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 14,
+    "rd": 11,
+    "seqA": "BBBGGBBBGGB",
+    "seqB": "GGRRRGGRRGG"
+   }
+  },
+  "br_priority": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -2,
+    "rd": 10,
+    "seqA": "GGRRGGBRGG",
+    "seqB": "BBBRRBBBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -2,
+    "hpB": 10,
+    "rd": 10,
+    "seqA": "BBBRRBBBRR",
+    "seqB": "GGRRGGBRGG"
+   }
+  }
+ },
+ "h2h": {
+  "rl_dqn_champion_v8c": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": -1,
+    "rd": 14,
+    "seqA": "GGRRBRGBGGBRGG",
+    "seqB": "GGRRRGBGGRBGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 5,
+    "rd": 14,
+    "seqA": "GGRRRGBGGRBGGR",
+    "seqB": "GGRRBRGBGGBRGG"
+   }
+  },
+  "rl_dqn_champion_v8b": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 5,
+    "hpB": 0,
+    "rd": 13,
+    "seqA": "GGRRBRGBGGBRR",
+    "seqB": "GGRRRGBGRRGGB"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": 0,
+    "hpB": 5,
+    "rd": 13,
+    "seqA": "GGRRRGBGRRGGB",
+    "seqB": "GGRRBRGBGGBRR"
+   }
+  },
+  "rl_dqn_champion_v8": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -3,
+    "rd": 16,
+    "seqA": "GGRRBRGBGGRGGBGG",
+    "seqB": "GGRRRGRGGRGBRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 7,
+    "rd": 16,
+    "seqA": "GGRRRGRGGRGBRGGR",
+    "seqB": "GGRRBRGBGGRGGBGG"
+   }
+  },
+  "rl_dqn_champion_v7": {
+   "w": 0,
+   "d": 0,
+   "l": 2,
+   "g1": {
+    "r": 2,
+    "hpA": -1,
+    "hpB": 1,
+    "rd": 16,
+    "seqA": "GGRRBRBBGGRGGRBG",
+    "seqB": "GGRRRRRGGRGGRRGG"
+   },
+   "g2": {
+    "r": 1,
+    "hpA": 1,
+    "hpB": -1,
+    "rd": 16,
+    "seqA": "GGRRRRRGGRGGRRGG",
+    "seqB": "GGRRBRBBGGRGGRBG"
+   }
+  },
+  "rl_dqn_champion_v6": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGBRGBGRGG",
+    "seqB": "RGRRRGRGRRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 3,
+    "rd": 13,
+    "seqA": "RGRRRGRGRRGGR",
+    "seqB": "GGRRGBRGBGRGG"
+   }
+  },
+  "rl_dqn_champion_v5": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 3,
+    "hpB": -4,
+    "rd": 13,
+    "seqA": "GGRRGBRGBGRGG",
+    "seqB": "RGRRRGRGRRGGR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 3,
+    "rd": 13,
+    "seqA": "RGRRRGRGRRGGR",
+    "seqB": "GGRRGBRGBGRGG"
+   }
+  },
+  "tri:d3": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 7,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGGRBRGG",
+    "seqB": "RRGGRBRRBRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 7,
+    "rd": 11,
+    "seqA": "RRGGRBRRBRR",
+    "seqB": "GGRRGGRBRGG"
+   }
+  },
+  "tri:d4": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 10,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGBRGGRB",
+    "seqB": "RGGRRGBRRRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": 10,
+    "rd": 11,
+    "seqA": "RGGRRGBRRRR",
+    "seqB": "GGRRGBRGGRB"
+   }
+  },
+  "dual:BG:d3": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": 16,
+    "hpB": -4,
+    "rd": 14,
+    "seqA": "GGRRGGRRGGBGBR",
+    "seqB": "GBGGBBBGGBGGGG"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -4,
+    "hpB": 16,
+    "rd": 14,
+    "seqA": "GBGGBBBGGBGGGG",
+    "seqB": "GGRRGGRRGGBGBR"
+   }
+  },
+  "dual:GR:d4": {
+   "w": 2,
+   "d": 0,
+   "l": 0,
+   "g1": {
+    "r": 1,
+    "hpA": -1,
+    "hpB": -3,
+    "rd": 11,
+    "seqA": "GGRRGBRBGRR",
+    "seqB": "RGGRRGRGGRR"
+   },
+   "g2": {
+    "r": 2,
+    "hpA": -3,
+    "hpB": -1,
+    "rd": 11,
+    "seqA": "RGGRRGRGGRR",
+    "seqB": "GGRRGBRBGRR"
+   }
+  }
+ },
+ "zero_win": [
+  "B",
+  "BB",
+  "RBB",
+  "BBB",
+  "RRBB",
+  "GGRB",
+  "BBBB",
+  "RRGRG",
+  "RBRBB",
+  "BBBBB"
+ ],
+ "with_loss": [
+  "GGRB",
+  "RRGRG",
+  "RBRBB"
+ ]
+}

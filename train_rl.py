@@ -85,11 +85,13 @@ def train(args):
 
     if args.init:
         model = DQN.load(args.init, env=env)        # 保留网络权重，经验池重新积累
-        print(f"从 {args.init}.zip 微调；新增训练 {args.steps} 步")
+        model.learning_rate = args.lr
+        model.lr_schedule = lambda _: args.lr
+        print(f"从 {args.init}.zip 微调；新增训练 {args.steps} 步，lr={args.lr}")
     else:
         model = DQN(
             "MlpPolicy", env,
-            learning_rate=3e-4,
+            learning_rate=args.lr,
             buffer_size=300_000,
             batch_size=256,
             gamma=0.99,
@@ -128,6 +130,7 @@ def main():
     ap.add_argument("--games", type=int, default=100, help="评估局数/对手")
     ap.add_argument("--rules", choices=("default", "v34", "add_min", "add_med"),
                     default="default", help="规则变体（default=三异色叠加）")
+    ap.add_argument("--lr", type=float, default=3e-4, help="学习率；微调建议 1e-4")
     args = ap.parse_args()
     if args.init and args.load:
         ap.error("--init（继续训练）与 --load（只评估）不能同时使用")

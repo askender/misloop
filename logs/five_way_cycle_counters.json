@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-16",
+ "orientation": "人类 A 使用固定循环；AI 坐 B。表中是能击败该 AI 的循环（AI 的克星）。",
+ "counters": {
+  "新手（4层）": {
+   "count": 10,
+   "cycles": [
+    "GGRR",
+    "GGRB",
+    "GBBG",
+    "GGBGR",
+    "GBRRG",
+    "GBGRR",
+    "GBGBB",
+    "GBBRB",
+    "BRBGB",
+    "BGBGB"
+   ],
+   "note": "全部双座位 AI 负（L2）"
+  },
+  "简单（4条规则）": {
+   "count": 27,
+   "top5": [
+    {
+     "cycle": "GGRRB",
+     "margin": -9
+    },
+    {
+     "cycle": "BGGB",
+     "margin": -8
+    },
+    {
+     "cycle": "RGG",
+     "margin": -7
+    },
+    {
+     "cycle": "BBGG",
+     "margin": -7
+    },
+    {
+     "cycle": "GGBBB",
+     "margin": -6
+    }
+   ]
+  },
+  "中等（自适应）": {
+   "count": 0,
+   "note": "当前网页有 GGBB/GGBRR 精确开局书；旧版这两个是零胜，现已修复。"
+  },
+  "困难（v9avg）": {
+   "count": 2,
+   "cycles": [
+    "RRGRG",
+    "BRBGG"
+   ],
+   "note": "纯模型；known3 可补齐。"
+  },
+  "愚者（三蓝）": {
+   "count": 5,
+   "cycles": [
+    "RRGGB",
+    "GGBR",
+    "RRGG",
+    "BBGG",
+    "BBGGB"
+   ]
+  }
+ }
+}

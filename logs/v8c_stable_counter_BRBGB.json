@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "rules": "add_med 与 v34 分别验证",
+  "target": "中等 · 识途（v8c）",
+  "stable_counter": "BRBGB",
+  "why_stable": "网页 v8c 为贪心 argmax（无随机），BRBGB 是确定性 5 循环；同一局面每次复现同一结果。不是 400 回合安全上限造成的平局。",
+  "page_v8c_as_B": {
+    "add_med": {
+      "winner": "A",
+      "hpA": 0,
+      "hpB": -3,
+      "rounds": 11,
+      "seqA": "BRBGBBRBGBB",
+      "seqB": "GGRGGRRBGGR",
+      "rows": [
+        {"rd": 1, "A": "B", "B": "G", "hpA": 20, "hpB": 20},
+        {"rd": 2, "A": "R", "B": "G", "hpA": 18, "hpB": 20, "B_tag": "双绿"},
+        {"rd": 3, "A": "B", "B": "R", "hpA": 17, "hpB": 20},
+        {"rd": 4, "A": "G", "B": "G", "hpA": 17, "hpB": 20, "A_tag": "三色+1"},
+        {"rd": 5, "A": "B", "B": "G", "hpA": 15, "hpB": 18, "A_tag": "三蓝", "B_tag": "双绿"},
+        {"rd": 6, "A": "B", "B": "R", "hpA": 14, "hpB": 13, "A_tag": "三蓝"},
+        {"rd": 7, "A": "R", "B": "R", "hpA": 11, "hpB": 11, "B_tag": "双红"},
+        {"rd": 8, "A": "B", "B": "B", "hpA": 11, "hpB": 5, "A_tag": "三蓝"},
+        {"rd": 9, "A": "G", "B": "G", "hpA": 9, "hpB": 5, "A_tag": "三色+2", "B_tag": "三色+4"},
+        {"rd": 10, "A": "B", "B": "G", "hpA": 3, "hpB": 5, "A_tag": "三蓝", "B_tag": "双绿"},
+        {"rd": 11, "A": "B", "B": "R", "hpA": 0, "hpB": -3, "A_tag": "三蓝"}
+      ]
+    },
+    "v34": {
+      "winner": "A",
+      "hpA": 2,
+      "hpB": -3,
+      "rounds": 11,
+      "seqA": "BRBGBBRBGBB",
+      "seqB": "GGRGGRRBGGR"
+    }
+  },
+  "python_v8c_both_seats": {
+    "add_med": {
+      "v8c_wins": 0,
+      "games": [
+        {"v8seat": "A", "result": "v8c 负", "hpA": -3, "hpB": 0, "rounds": 11, "seqA": "GGRGGRRBGGR", "seqB": "BRBGBBRBGBB"},
+        {"v8seat": "B", "result": "v8c 负", "hpA": 0, "hpB": -3, "rounds": 11, "seqA": "BRBGBBRBGBB", "seqB": "GGRGGRRBGGR"}
+      ]
+    },
+    "v34": {
+      "v8c_wins": 0,
+      "games": [
+        {"v8seat": "A", "result": "v8c 负", "hpA": -3, "hpB": 2, "rounds": 11, "seqA": "GGRGGRRBGGR", "seqB": "BRBGBBRBGBB"},
+        {"v8seat": "B", "result": "v8c 负", "hpA": 2, "hpB": -3, "rounds": 11, "seqA": "BRBGBBRBGBB", "seqB": "GGRGGRRBGGR"}
+      ]
+    }
+  },
+  "enumeration": {
+    "strings_1_to_5": 363,
+    "distinct_primitive_sequences": 345,
+    "duplicate_examples": ["BG = BGBG", "B = BB = BBB = BBBB = BBBBB"],
+    "stable_defeat_roots_both_seats": ["BG", "BRBGB", "GBGBB", "GGBR"],
+    "zero_win_but_not_defeat": "B（纯蓝；100 回合上限平局，两座位 20/14，不是击败）"
+  },
+  "other_zero_win_cycles_twoseat": ["B (draw, not defeat)", "BG (=BGBG)", "BRBGB", "GBGBB", "GGBR"],
+  "notes": [
+    "网页 v8c 对 BG/BGBG 已有第 6 手护栏；BRBGB 不在护栏内，因此 BRBGB 在网页仍稳定获胜。GGBR 仅 add_med 下网页稳定；GBGBB 网页内嵌 v8c 与 Python 检查点不一致，网页 B 座位反而获胜。",
+    "若把 v8c 换成 ε=0.05 采样版，BRBGB 的审计胜率是 4/20（20%），不是每局必输；这里说的是网页/贪心确定性版本。",
+    "逐回合的 A 方 BRBGB 会多次触发三蓝（第 5/6/8/10/11 回合），v8c 的 G 重防守被创意力成长追上。",
+    "座位对称性：修正 B 座位包装后，BRBGB 两座位完全镜像（v8c A −3/循环 B 0；循环 A 0/v8c B −3）。旧文件 v8c_twoseat_cycles_2026-12-15.json 的 B 座位因 (opp,self)/(self,opp) 包装混用而无效；正确版为 v8c_twoseat_cycles_correct_2026-12-15.json。"
+  ]
+}

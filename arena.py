@@ -38,6 +38,8 @@
   rl_champion_v8    add_med 新默认：全弱点靶点 + v5/v6/v6_med/v7 自对弈 + 深度搜索代理
   rl_champion_v8b   v8 收尾微调：BGBRB/GBGRR/GRB/GGRRB 过采样 + v8 自对弈
   rl_champion_v8c   v8/v8b 合并收尾：两代弱点 + v6 加权
+  rl_champion_v9avg v9+v9c 权重平均；纯模型 361/363 双座位全胜（仅 RRGRG/BRBGG）
+  rl_champion_v9e   v9avg 微调；356 胜/6 平/仅 GGRB 双负（平局可接受标准）
   exact_v8c         v8c + 固定循环识别 + known3 精确胜负执行器（混合代理）
 
 用法：
@@ -283,6 +285,8 @@ def build_agents(cfg, names=None):
         "rl_champion_v8_eps": lambda: RLAgent("rl_dqn_champion_v8", eps=0.05),
         "rl_champion_v8b": lambda: RLAgent("rl_dqn_champion_v8b", eps=0.0),
         "rl_champion_v8c": lambda: RLAgent("rl_dqn_champion_v8c", eps=0.0),
+        "rl_champion_v9avg": lambda: RLAgent("rl_dqn_champion_v9avg", eps=0.0),
+        "rl_champion_v9e": lambda: RLAgent("rl_dqn_champion_v9e", eps=0.0),
         "exact_v8c": lambda: ExactAgent(cfg),
     }
     if names is not None:

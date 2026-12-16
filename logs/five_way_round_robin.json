@@ -1,0 +1,89 @@
+{
+ "names": [
+  "strong",
+  "rules",
+  "adaptive",
+  "v9",
+  "fool"
+ ],
+ "N_per_seat": 10,
+ "pairs": {
+  "strong-rules": {
+   "x_score": 0.0,
+   "y_score": 1.0,
+   "xW": 0,
+   "D": 0,
+   "xL": 20
+  },
+  "strong-adaptive": {
+   "x_score": 1.0,
+   "y_score": 0.0,
+   "xW": 20,
+   "D": 0,
+   "xL": 0
+  },
+  "strong-v9": {
+   "x_score": 0.0,
+   "y_score": 1.0,
+   "xW": 0,
+   "D": 0,
+   "xL": 20
+  },
+  "strong-fool": {
+   "x_score": 1.0,
+   "y_score": 0.0,
+   "xW": 20,
+   "D": 0,
+   "xL": 0
+  },
+  "rules-adaptive": {
+   "x_score": 0.0,
+   "y_score": 1.0,
+   "xW": 0,
+   "D": 0,
+   "xL": 20
+  },
+  "rules-v9": {
+   "x_score": 0.0,
+   "y_score": 1.0,
+   "xW": 0,
+   "D": 0,
+   "xL": 20
+  },
+  "rules-fool": {
+   "x_score": 0.0,
+   "y_score": 1.0,
+   "xW": 0,
+   "D": 0,
+   "xL": 20
+  },
+  "adaptive-v9": {
+   "x_score": 1.0,
+   "y_score": 0.0,
+   "xW": 20,
+   "D": 0,
+   "xL": 0
+  },
+  "adaptive-fool": {
+   "x_score": 1.0,
+   "y_score": 0.0,
+   "xW": 20,
+   "D": 0,
+   "xL": 0
+  },
+  "v9-fool": {
+   "x_score": 1.0,
+   "y_score": 0.0,
+   "xW": 20,
+   "D": 0,
+   "xL": 0
+  }
+ },
+ "overall": {
+  "strong": 0.5,
+  "rules": 0.25,
+  "adaptive": 0.75,
+  "v9": 0.75,
+  "fool": 0.25
+ }
+}

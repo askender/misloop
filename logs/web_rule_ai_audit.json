@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-16",
+ "page_option": "rules",
+ "rules": [
+  "第 1–2 回合：G",
+  "第 3–4 回合：对手队列 R>=3 -> B，否则 R",
+  "第 5 回合起，对手队列全 G：<=79 回合 R，>=80 回合 B",
+  "第 5 回合起，对手非全 G：自己队列第 4 格为 G -> R，否则 G"
+ ],
+ "modes_363": {
+  "raw": {
+   "full": 321,
+   "wins": 642,
+   "draws": 16,
+   "losses": 58,
+   "constraint_violations": 910
+  },
+  "strict": {
+   "full": 326,
+   "wins": 652,
+   "draws": 16,
+   "losses": 58,
+   "constraint_violations": 0
+  },
+  "combo": {
+   "full": 328,
+   "wins": 656,
+   "draws": 16,
+   "losses": 54,
+   "constraint_violations": 0
+  }
+ },
+ "constraints": [
+  "avoid queue B count >3",
+  "avoid three consecutive same color"
+ ],
+ "combo_value": {
+  "三蓝": 1.5,
+  "双红": 1.0,
+  "双绿": 0.5,
+  "三色": 1.0,
+  "replace_margin": 1.5
+ },
+ "vs_web_ai_20_games": {
+  "strong_4ply": {
+   "w": 20,
+   "d": 0,
+   "l": 0,
+   "avg_hp": 3.0
+  },
+  "adaptive": {
+   "w": 0,
+   "d": 0,
+   "l": 20,
+   "avg_hp": -3.55
+  }
+ },
+ "page_single_game_check": {
+  "vs_strong": {
+   "winner": "A",
+   "hpA": -1,
+   "hpB": -4,
+   "rounds": 12
+  },
+  "vs_adaptive": {
+   "winner": "B",
+   "hpA": 0,
+   "hpB": 3,
+   "rounds": 11
+  }
+ },
+ "note": "Python expectimax 移植与网页 AI 同算法；tie-break 随机略有差异。",
+ "behavior_patterns": {
+  "vs_strong_4ply": {
+   "rule_actions": {
+    "G": 120,
+    "R": 120,
+    "B": 0
+   },
+   "ai_actions": {
+    "R": 100,
+    "G": 80,
+    "B": 60
+   },
+   "rule_tags": {
+    "双绿": 60,
+    "双红": 60
+   },
+   "ai_tags": {
+    "三色": 100,
+    "双绿": 20,
+    "双红": 20
+   }
+  },
+  "vs_adaptive": {
+   "rule_actions": {
+    "G": 120,
+    "R": 104,
+    "B": 0
+   },
+   "ai_actions": {
+    "R": 131,
+    "G": 60,
+    "B": 33
+   },
+   "rule_tags": {
+    "双绿": 60,
+    "双红": 44
+   },
+   "ai_tags": {
+    "双红": 56,
+    "三色": 64,
+    "双绿": 4,
+    "双蓝": 1,
+    "三蓝": 1
+   },
+   "depth5_rounds_avg": 10.2
+  },
+  "deep5_always": {
+   "w": 0,
+   "d": 0,
+   "l": 20,
+   "avg_hp": -3.4,
+   "depth5_rounds_avg": 11.1
+  },
+  "noG_ablation": {
+   "noG_early": {
+    "strong": [
+     0,
+     0,
+     20
+    ],
+    "adaptive": [
+     0,
+     0,
+     20
+    ],
+    "depth5_avg": 6.0
+   },
+   "noG_late": {
+    "strong": [
+     20,
+     0,
+     0
+    ],
+    "adaptive": [
+     0,
+     0,
+     20
+    ],
+    "depth5_avg": 10.1
+   },
+   "noG_all": {
+    "strong": [
+     0,
+     0,
+     20
+    ],
+    "adaptive": [
+     0,
+     0,
+     20
+    ],
+    "depth5_avg": 6.0
+   }
+  }
+ },
+ "seedB_experiment": {
+  "description": "先铺两张 B，之后能触发三蓝就出 B，否则走 combo；严格合法过滤。",
+  "cycles": {
+   "full": 358,
+   "wins": 716,
+   "draws": 0,
+   "losses": 10
+  },
+  "actions": {
+   "B": 3884,
+   "R": 2178,
+   "G": 728
+  },
+  "tags": {
+   "三蓝": 2432,
+   "双蓝": 1510,
+   "三色": 716,
+   "双红": 726
+  },
+  "vs_strong_4ply": {
+   "w": 0,
+   "d": 0,
+   "l": 20,
+   "avg_hp": -6.0
+  },
+  "vs_adaptive": {
+   "w": 0,
+   "d": 0,
+   "l": 20,
+   "avg_hp": -6.0
+  },
+  "conclusion": "B-seed/三蓝把循环从 328 提升到 358，但彻底失去对新手/自适应的对抗性；它是循环特化，不是通用规则。"
+ },
+ "notes": "",
+ "fool_variant": {
+  "page_option": "fool",
+  "label": "愚者 · 三蓝",
+  "logic": [
+   "前两手先铺 B",
+   "之后若满5格/恰好3B/无BBB -> B",
+   "否则回到简单4规则 combo"
+  ],
+  "cycles": {
+   "full": 358,
+   "wins": 716,
+   "draws": 0,
+   "losses": 10,
+   "constraint_violations": 0
+  },
+  "vs_strong_4ply": {
+   "w": 0,
+   "d": 0,
+   "l": 20,
+   "avg_hp": -6.0
+  },
+  "vs_adaptive": {
+   "w": 0,
+   "d": 0,
+   "l": 20,
+   "avg_hp": -6.0
+  },
+  "note": "循环特化；不参与四档难度排序，作为愚者特殊流派放在最后。"
+ }
+}
