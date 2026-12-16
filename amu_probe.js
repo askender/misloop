@@ -86,6 +86,18 @@ const EMPTY_LOG = [];
 // ---------- αμ：每节点 3×3 矩阵 Nash ----------
 function amuValue(st, depth, stale) {
   if (st.over || depth <= 0) return leaf(st, stale);
+  if (isBr()) {
+    const opp = oppAction(st);
+    let best = -Infinity;
+    for (let ai = 0; ai < 3; ai++) {
+      const c = clone(st);
+      E.simulateRound(c, opp, COLORS[ai]);
+      const stuck = (c.A.hp === st.A.hp && c.B.hp === st.B.hp);
+      const v = amuValue(c, depth - 1, stuck ? stale + 1 : 0);
+      if (v > best) best = v;
+    }
+    return best;
+  }
   const M = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
   for (let ai = 0; ai < 3; ai++) {
     for (let pl = 0; pl < 3; pl++) {
@@ -99,6 +111,10 @@ function amuValue(st, depth, stale) {
 }
 
 let ANCHOR = null;   // null = 纯 αμ；数值 = 至少要超过 v9 动作这么多才改
+let OPP_MODE = 'nash';   // 'nash' = 矩阵均衡；'br' = 已知对手动作的最优反制
+let OPP_CYCLE = null;
+function oppAction(st) { return OPP_CYCLE[(st.round - 1) % OPP_CYCLE.length]; }
+function isBr() { return OPP_MODE === 'br' && OPP_CYCLE; }
 function v9Action(st) {
   const q = forward(st);
   let b = 0;
@@ -110,6 +126,18 @@ function amuPolicy(depth, mode) {
     // AI 坐 B：直接用真实局面
     stale: 0,
     actB(st) {
+      if (isBr()) {
+        const opp = oppAction(st);
+        let best = -Infinity, bestA = COLORS[0];
+        for (let ai = 0; ai < 3; ai++) {
+          const c = clone(st);
+          E.simulateRound(c, opp, COLORS[ai]);
+          const stuck = (c.A.hp === st.A.hp && c.B.hp === st.B.hp);
+          const v = amuValue(c, depth - 1, stuck ? this.stale + 1 : 0);
+          if (v > best + 1e-12) { best = v; bestA = COLORS[ai]; }
+        }
+        return bestA;
+      }
       const M = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
       for (let ai = 0; ai < 3; ai++) {
         for (let pl = 0; pl < 3; pl++) {
@@ -149,6 +177,7 @@ function amuPolicy(depth, mode) {
 }
 
 function play(cyc, depth, mode, aiSeat, trace) {
+  OPP_CYCLE = cyc;
   const st = E.makeState(true);
   const pol = amuPolicy(depth, mode);
   let g = 0, decisions = 0, stale = 0;
@@ -209,6 +238,7 @@ function main() {
   LATE = Number(getArg('--late', 30));
   STALE = Number(getArg('--stale', 10));
   DECAY = Number(getArg('--decay', 400));
+  OPP_MODE = getArg('--opp', 'nash');
   const anchorArg = getArg('--anchor', null);
   ANCHOR = anchorArg === null ? null : Number(anchorArg);
   let cycles = allCycles();

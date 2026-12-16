@@ -1,0 +1,52 @@
+{
+  "reps": 1,
+  "date": "2026-12-16",
+  "method": "amu: v9avg Q as leaf value + 3x3 Nash matrix per node (solveNash3)",
+  "depth": 3,
+  "mode": "argmax",
+  "cycles": 363,
+  "fullWins": 357,
+  "seatWins": 714,
+  "draws": 0,
+  "losses": 12,
+  "nonFull": [
+    {
+      "cycle": "BBRG",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "BRRB",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "RBGB",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "BBGBR",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "BBRBG",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "RBGBB",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    }
+  ],
+  "seconds": 5.1,
+  "msPerDecision": 0.3
+}
