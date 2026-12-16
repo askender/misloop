@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-16",
+  "depth": 4,
+  "mode": "argmax",
+  "stale": 10,
+  "decay": 400,
+  "cycles": 363,
+  "fullWins": 351,
+  "seatWins": 704,
+  "draws": 4,
+  "nonFull": [
+    {
+      "cycle": "RRGB",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "BGBR",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "RRGBG",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "GBGBB",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "GRGGR",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "BRBGB",
+      "winSum": 1,
+      "games": 2,
+      "draws": 2
+    },
+    {
+      "cycle": "GRRRG",
+      "winSum": 1,
+      "games": 2,
+      "draws": 2
+    },
+    {
+      "cycle": "GRRGB",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "RGGR",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "GGRR",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "BGGB",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    },
+    {
+      "cycle": "RRGBR",
+      "winSum": 0,
+      "games": 2,
+      "draws": 0
+    }
+  ]
+}

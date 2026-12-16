@@ -58,15 +58,20 @@ function forward(st) {
 // v9 只在它训练过的时域内可信（对局多为 12–14 回合）。
 // 超过 LATE 回合后改用 HP 差并随时间衰减，避免“Q 值幻觉”把 400 回合僵局当成优势。
 let LATE = 30;
-function leaf(st) {
+let STALE = 10;   // 连续 N 回合双方都 0 伤害 → 视为和棋（记 0）
+let DECAY = 400;  // 非终局价值按 (1 - 回合/400) 衰减；400 回合即赛制上限
+
+function leaf(st, stale) {
   if (st.over) return st.winner === 'draw' ? 0 : (st.winner === 'B' ? 1 : -1);
+  if (stale >= STALE) return 0;                       // 僵局 = 平局
+  let v;
   if (st.round > LATE) {
-    const margin = Math.max(-1, Math.min(1, (st.B.hp - st.A.hp) / 10));
-    const decay = Math.max(0, 1 - (st.round - LATE) / 80);
-    return margin * decay;
+    v = Math.max(-1, Math.min(1, (st.B.hp - st.A.hp) / 10));
+  } else {
+    const q = forward(st);
+    v = Math.max(q[0], q[1], q[2]);
   }
-  const q = forward(st);
-  return Math.max(q[0], q[1], q[2]);
+  return DECAY > 0 ? v * Math.max(0, 1 - st.round / DECAY) : v;
 }
 
 function clone(st) {
@@ -79,14 +84,15 @@ function clone(st) {
 const EMPTY_LOG = [];
 
 // ---------- αμ：每节点 3×3 矩阵 Nash ----------
-function amuValue(st, depth) {
-  if (st.over || depth <= 0) return leaf(st);
+function amuValue(st, depth, stale) {
+  if (st.over || depth <= 0) return leaf(st, stale);
   const M = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
   for (let ai = 0; ai < 3; ai++) {
     for (let pl = 0; pl < 3; pl++) {
       const c = clone(st);
       E.simulateRound(c, COLORS[pl], COLORS[ai]);  // A = 对手, B = AI
-      M[ai][pl] = amuValue(c, depth - 1);
+      const stuck = (c.A.hp === st.A.hp && c.B.hp === st.B.hp);
+      M[ai][pl] = amuValue(c, depth - 1, stuck ? stale + 1 : 0);
     }
   }
   return E.solveNash3(M).v;
@@ -102,13 +108,15 @@ function v9Action(st) {
 function amuPolicy(depth, mode) {
   return {
     // AI 坐 B：直接用真实局面
+    stale: 0,
     actB(st) {
       const M = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
       for (let ai = 0; ai < 3; ai++) {
         for (let pl = 0; pl < 3; pl++) {
           const c = clone(st);
           E.simulateRound(c, COLORS[pl], COLORS[ai]);
-          M[ai][pl] = amuValue(c, depth - 1);
+          const stuck = (c.A.hp === st.A.hp && c.B.hp === st.B.hp);
+          M[ai][pl] = amuValue(c, depth - 1, stuck ? this.stale + 1 : 0);
         }
       }
       const sol = E.solveNash3(M);
@@ -143,7 +151,7 @@ function amuPolicy(depth, mode) {
 function play(cyc, depth, mode, aiSeat, trace) {
   const st = E.makeState(true);
   const pol = amuPolicy(depth, mode);
-  let g = 0, decisions = 0;
+  let g = 0, decisions = 0, stale = 0;
   while (!st.over && g++ < 500) {
     const opp = cyc[(st.round - 1) % cyc.length];
     let a, b;
@@ -155,7 +163,8 @@ function play(cyc, depth, mode, aiSeat, trace) {
       for (let ai = 0; ai < 3; ai++) for (let pl = 0; pl < 3; pl++) {
         const c = clone(ms);
         E.simulateRound(c, COLORS[pl], COLORS[ai]);
-        mat[ai][pl] = amuValue(c, depth - 1);
+        const stuck = (c.A.hp === st.A.hp && c.B.hp === st.B.hp);
+        mat[ai][pl] = amuValue(c, depth - 1, stuck ? pol.stale + 1 : 0);
       }
       const sol = E.solveNash3(mat);
       if (st.round <= 12 || st.round % 50 === 0) {
@@ -163,7 +172,10 @@ function play(cyc, depth, mode, aiSeat, trace) {
       }
     }
     decisions++;
+    pol.stale = stale;
+    const hpA0 = st.A.hp, hpB0 = st.B.hp;
     const log = E.applyRound(st, a, b);
+    stale = (st.A.hp === hpA0 && st.B.hp === hpB0) ? stale + 1 : 0;
     st.log.unshift({
       round: log.round, actions: log.actions, hpBefore: { A: 0, B: 0 }, hpAfter: { A: 0, B: 0 },
       dmg: { A: 0, B: 0 }, pops: [], over: log.over, winner: log.winner,
@@ -195,6 +207,8 @@ function main() {
   const traceCycle = getArg('--trace', null);
   const reps = Number(getArg('--repeat', 1));
   LATE = Number(getArg('--late', 30));
+  STALE = Number(getArg('--stale', 10));
+  DECAY = Number(getArg('--decay', 400));
   const anchorArg = getArg('--anchor', null);
   ANCHOR = anchorArg === null ? null : Number(anchorArg);
   let cycles = allCycles();
