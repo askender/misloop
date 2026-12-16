@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "mode": "detect",
+  "depth": 5,
+  "cycles": 363,
+  "fullWins": 362,
+  "seatWins": 724,
+  "draws": 0,
+  "confirmedGames": 374,
+  "avgConfirmRound": 10.87,
+  "postConfirmMisses": 0,
+  "falseLocks": 0,
+  "nonFull": [
+    {
+      "cycle": "RRGRG",
+      "seatB": 0,
+      "seatA": 0,
+      "confirmedAt": [
+        null,
+        null
+      ],
+      "misses": 0
+    }
+  ],
+  "seconds": 3
+}

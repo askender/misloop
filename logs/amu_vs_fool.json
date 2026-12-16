@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "mode": "vs",
+  "vs": "fool",
+  "depth": 5,
+  "gamesPerSeat": 10,
+  "seatB": {
+    "wins": 10,
+    "draws": 0,
+    "games": 10,
+    "rounds": 90,
+    "winRate": 1
+  },
+  "seatA": {
+    "wins": 10,
+    "draws": 0,
+    "games": 10,
+    "rounds": 90,
+    "winRate": 1
+  },
+  "winRate": 1,
+  "seconds": 0.8
+}

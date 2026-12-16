@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-16",
+  "mode": "detect",
+  "depth": 5,
+  "cycles": 363,
+  "fullWins": 359,
+  "seatWins": 719,
+  "draws": 2,
+  "confirmedGames": 398,
+  "avgConfirmRound": 10,
+  "postConfirmMisses": 12,
+  "falseLocks": 12,
+  "nonFull": [
+    {
+      "cycle": "GRRG",
+      "seatB": 0,
+      "seatA": 0,
+      "confirmedAt": [
+        10,
+        10
+      ],
+      "misses": 0
+    },
+    {
+      "cycle": "RRBG",
+      "seatB": 0.5,
+      "seatA": 0.5,
+      "confirmedAt": [
+        10,
+        10
+      ],
+      "misses": 0
+    },
+    {
+      "cycle": "RRBGG",
+      "seatB": 0,
+      "seatA": 0,
+      "confirmedAt": [
+        null,
+        null
+      ],
+      "misses": 0
+    },
+    {
+      "cycle": "GBBRB",
+      "seatB": 0,
+      "seatA": 0,
+      "confirmedAt": [
+        null,
+        null
+      ],
+      "misses": 0
+    }
+  ],
+  "seconds": 108.8
+}
