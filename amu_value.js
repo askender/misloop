@@ -143,7 +143,7 @@ function value(st, d, stale) {
   }
   return E.solveNash3(M).v;
 }
-function choose(st, d, stale, sample) {
+function chooseValue(st, d, stale, sample) {
   const M = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
   for (let ai = 0; ai < 3; ai++) for (let pl = 0; pl < 3; pl++) {
     const c = clone(st);
@@ -152,15 +152,19 @@ function choose(st, d, stale, sample) {
     M[ai][pl] = value(c, d - 1, stuck ? stale + 1 : 0);
   }
   const sol = E.solveNash3(M);
+  let mv;
   if (!sample) {
     let b = 0;
     for (let i = 1; i < 3; i++) if (sol.p[i] > sol.p[b]) b = i;
-    return COLORS[b];
+    mv = COLORS[b];
+  } else {
+    let r = Math.random(), acc = 0, pick = COLORS[2];
+    for (let i = 0; i < 3; i++) { acc += Math.max(0, sol.p[i]); if (r <= acc) { pick = COLORS[i]; break; } }
+    mv = pick;
   }
-  let r = Math.random(), acc = 0;
-  for (let i = 0; i < 3; i++) { acc += Math.max(0, sol.p[i]); if (r <= acc) return COLORS[i]; }
-  return COLORS[2];
+  return { mv, v: Math.max(-1, Math.min(1, sol.v)) };
 }
+function choose(st, d, stale, sample) { return chooseValue(st, d, stale, sample).mv; }
 
 // ---------- 自对弈数据 ----------
 function genGames(n, seed, outPath) {
@@ -197,6 +201,45 @@ function genGames(n, seed, outPath) {
   }
   fs.writeFileSync(outPath, lines.join('\n') + '\n');
   console.log(`写入 ${outPath}: ${lines.length} 个样本（${n} 局）`);
+}
+
+// ---------- 搜索值蒸馏数据 ----------
+function genDistill(n, seed, depth, outPath) {
+  let x = seed >>> 0;
+  const rnd = () => { x = (x * 1664525 + 1013904223) >>> 0; return x / 4294967296; };
+  const lines = [];
+  let kept = 0;
+  for (let g = 0; g < n; g++) {
+    const st = E.makeState(true);
+    const snaps = [];
+    let stale = 0, guard = 0, last = null, aborted = false;
+    while (!st.over && guard++ < 60) {
+      const rB = chooseValue(st, depth, stale, true);
+      if (last) last.v = rB.v;                       // 上一个“回合后状态”的价值 = 现在的搜索值
+      const ms = { A: st.B, B: st.A, round: st.round, over: st.over, winner: st.winner, log: EMPTY_LOG, book: null, cfg: st.cfg };
+      const rA = chooseValue(ms, depth, stale, true);
+      const hpA = st.A.hp, hpB = st.B.hp;
+      E.applyRound(st, rA.mv, rB.mv);
+      last = {
+        a: { hp: st.A.hp, atk: st.A.atk, dfn: st.A.dfn, cre: st.A.cre, queue: st.A.queue.slice() },
+        b: { hp: st.B.hp, atk: st.B.atk, dfn: st.B.dfn, cre: st.B.cre, queue: st.B.queue.slice() },
+        rd: st.round - 1, stale, v: 0,
+      };
+      snaps.push(last);
+      stale = (st.A.hp === hpA && st.B.hp === hpB) ? stale + 1 : 0;
+    }
+    if (!st.over) aborted = true;
+    const zB = st.winner === 'draw' ? 0 : (st.winner === 'B' ? 1 : -1);
+    if (last) last.v = zB;                            // 终局状态用真实结果
+    if (aborted) continue;
+    kept++;
+    for (const s of snaps) {
+      lines.push(JSON.stringify({ x: Array.from(encode51(s.b, s.a, s.rd, s.stale)).map(v => +v.toFixed(4)), z: s.v }));
+      lines.push(JSON.stringify({ x: Array.from(encode51(s.a, s.b, s.rd, s.stale)).map(v => +v.toFixed(4)), z: -s.v }));
+    }
+  }
+  fs.writeFileSync(outPath, lines.join('\n') + '\n');
+  console.log(`写入 ${outPath}: ${lines.length} 个样本（${kept} 局，teacher d${depth}）`);
 }
 
 // ---------- 363 审计 ----------
@@ -260,7 +303,8 @@ if (mode === 'gen') {
   const games = Number(getArg('--games', 100));
   const seed = Number(getArg('--seed', 1));
   const out = getArg('--out', path.join(__dirname, 'logs', 'amu_value_data.jsonl'));
-  genGames(games, seed, out);
+  if (getArg('--target', 'outcome') === 'search') genDistill(games, seed, Number(getArg('--teacher-depth', 3)), out);
+  else genGames(games, seed, out);
 } else if (mode === 'audit') {
   audit(Number(getArg('--depth', 3)), getArg('--out', path.join(__dirname, 'logs', 'amu_value_audit.json')));
 } else {
