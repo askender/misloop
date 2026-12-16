@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-16",
+  "method": "amu: v9avg Q as leaf value + 3x3 Nash matrix per node (solveNash3)",
+  "depth": 1,
+  "mode": "argmax",
+  "cycles": 363,
+  "fullWins": 331,
+  "seatWins": 667,
+  "draws": 10,
+  "losses": 59,
+  "nonFull": [
+    {
+      "cycle": "BG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "GGR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RRG",
+      "seatB": 0.5,
+      "seatA": 0.5,
+      "winSum": 1
+    },
+    {
+      "cycle": "GGRR",
+      "seatB": 0.5,
+      "seatA": 0.5,
+      "winSum": 1
+    },
+    {
+      "cycle": "RGGR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "BGBR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RRGG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "BGBG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RGRB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "GGRB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RRGB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RGGB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RRBB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "GGRRR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "BRBRR",
+      "seatB": 0.5,
+      "seatA": 0.5,
+      "winSum": 1
+    },
+    {
+      "cycle": "RGRGR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "GGRGR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RRGGR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "GBGGR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RGGBR",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RGRRG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RGGRG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "BRBRG",
+      "seatB": 0.5,
+      "seatA": 0.5,
+      "winSum": 1
+    },
+    {
+      "cycle": "GBBRG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RRRBG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RRGBG",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "BRBBG",
+      "seatB": 0.5,
+      "seatA": 0.5,
+      "winSum": 1
+    },
+    {
+      "cycle": "BGBRB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "BGBGB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "GBBGB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "RBRBB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    },
+    {
+      "cycle": "GBGBB",
+      "seatB": 0,
+      "seatA": 0,
+      "winSum": 0
+    }
+  ],
+  "seconds": 2.7,
+  "msPerDecision": 0.2
+}

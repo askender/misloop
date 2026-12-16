@@ -157,8 +157,8 @@ function slimLog(log) {
 }
 
 // seat: 'B' = 网页 AI 坐 B（对手坐 A）；'A' = 网页 AI 坐 A（对手坐 B）
-function playGame(E, aiLevel, opponentCycle, aiSeat) {
-  const st = E.makeState(true);
+function playGame(E, aiLevel, opponentCycle, aiSeat, addMed = true) {
+  const st = E.makeState(addMed);
   const cyc = cyclePolicy(opponentCycle);
   const ai = webPolicy(E, aiLevel);
   let guard = 0;
@@ -178,8 +178,8 @@ function playGame(E, aiLevel, opponentCycle, aiSeat) {
   return w === aiSeat ? 1 : 0;
 }
 
-function playCycleGame(E, cA, cB) {
-  const st = E.makeState(true);
+function playCycleGame(E, cA, cB, addMed = true) {
+  const st = E.makeState(addMed);
   const pa = cyclePolicy(cA), pb = cyclePolicy(cB);
   let guard = 0;
   while (!st.over && guard++ < 500) {
@@ -190,8 +190,8 @@ function playCycleGame(E, cA, cB) {
 }
 
 // 两个网页 AI 互相对局：lvA 坐 A（镜像喂给 aiChoose），lvB 坐 B。
-function playAIGame(E, lvA, lvB) {
-  const st = E.makeState(true);
+function playAIGame(E, lvA, lvB, addMed = true) {
+  const st = E.makeState(addMed);
   const pa = webPolicy(E, lvA), pb = webPolicy(E, lvB);
   let guard = 0;
   while (!st.over && guard++ < 500) {
@@ -239,7 +239,7 @@ function eloFromScores(ids, score, games, opts = {}) {
 }
 
 if (!isMainThread) {
-  const { mode, cycles, aiLevels, samples, cyclesMaxLen } = workerData;
+  const { mode, cycles, aiLevels, samples, cyclesMaxLen, addMed = true } = workerData;
   const E = buildEngine();
   if (mode === 'selftest') {
     const checks = [];
@@ -274,8 +274,8 @@ if (!isMainThread) {
       const cyc = cycles[cycIndex];
       let wB = 0, wA = 0, d = 0, n = samples;
       for (let k = 0; k < n; k++) {
-        const sb = playGame(E, lv.level, cyc, 'B');
-        const sa = playGame(E, lv.level, cyc, 'A');
+        const sb = playGame(E, lv.level, cyc, 'B', addMed);
+        const sa = playGame(E, lv.level, cyc, 'A', addMed);
         wB += sb === 1 ? 1 : 0;
         wA += sa === 1 ? 1 : 0;
         d += (sb === 0.5 ? 1 : 0) + (sa === 0.5 ? 1 : 0);
@@ -291,9 +291,9 @@ if (!isMainThread) {
       const { i, j } = job;
       let wins = 0, draws = 0, games = 0;
       for (let k = 0; k < samples; k++) {
-        let w = playAIGame(E, aiLevels[i].level, aiLevels[j].level); // i 坐 A
+        let w = playAIGame(E, aiLevels[i].level, aiLevels[j].level, addMed); // i 坐 A
         wins += w === 'A' ? 1 : 0; draws += w === 'draw' ? 1 : 0; games++;
-        w = playAIGame(E, aiLevels[j].level, aiLevels[i].level);      // i 坐 B
+        w = playAIGame(E, aiLevels[j].level, aiLevels[i].level, addMed);      // i 坐 B
         wins += w === 'B' ? 1 : 0; draws += w === 'draw' ? 1 : 0; games++;
       }
       out.push({ i, j, wins, draws, games });
@@ -305,7 +305,7 @@ if (!isMainThread) {
     const out = [];
     for (const job of workerData.jobs) {
       const { i, j } = job;
-      const s = playCycleGame(E, cycles[i], cycles[j]); // i 坐 A
+      const s = playCycleGame(E, cycles[i], cycles[j], addMed); // i 坐 A
       out.push({ i, j, s });
     }
     parentPort.postMessage({ mode: 'cycleJobs', rows: out });
@@ -337,6 +337,121 @@ function runPool(workerMode, jobs, chunks, extra) {
   });
 }
 
+
+// 取当前 Elo 榜前 N，在同一小组内跑两套规则（add_med 开/关）的两两循环赛。
+// 只有规则不同、对手集合完全相同，所以可以直接比较名次与得分率的变化。
+async function runTopCompare(args, getArg) {
+  const basePath = getArg('--base', path.join(__dirname, 'logs', 'webai_round_robin_elo_2026-12-16.json'));
+  const base = JSON.parse(fs.readFileSync(basePath, 'utf8'));
+  const N = Number(getArg('--top', 42));
+  const workers = Number(getArg('--workers', Math.min(8, os.cpus().length)));
+  const samples = Number(getArg('--samples', 3));
+  const outPath = getArg('--out', path.join(__dirname, 'logs', 'webai_top42_compare_2026-12-16.json'));
+
+  const top = base.ranking.slice(0, N).map(r => r.id);
+  const cycles = top.filter(x => x.startsWith('cyc:')).map(x => x.slice(4));
+  const aiLevels = top.filter(x => x.startsWith('web:')).map(x => WEB_AI.find(a => 'web:' + a.level === x));
+  const ids = [...cycles.map(c => 'cyc:' + c), ...aiLevels.map(a => 'web:' + a.level)];
+  const n = ids.length;
+  const nCyc = cycles.length;
+  console.log(`对比池 ${n} 人：循环 ${nCyc} + AI ${aiLevels.length}（取自 ${basePath} 前 ${N}）`);
+
+  const cycleJobs = [];
+  for (let i = 0; i < nCyc; i++) for (let j = i + 1; j < nCyc; j++) cycleJobs.push({ i, j });
+  const aiJobs = [];
+  for (let a = 0; a < aiLevels.length; a++) for (let c = 0; c < nCyc; c++) aiJobs.push({ aiIndex: a, cycIndex: c });
+  const aiPairJobs = [];
+  for (let a = 0; a < aiLevels.length; a++) for (let b = a + 1; b < aiLevels.length; b++) aiPairJobs.push({ i: a, j: b });
+
+  const runs = {};
+  for (const addMed of [true, false]) {
+    const score = new Float64Array(n * n);
+    const games = new Float64Array(n * n);
+    const t0 = Date.now();
+    const r1 = await runPool('cycleJobs', cycleJobs, workers, { cycles, aiLevels, samples, addMed });
+    for (const r of r1) {
+      score[r.i * n + r.j] += r.s;
+      score[r.j * n + r.i] += 1 - r.s;
+      games[r.i * n + r.j] += 1;
+      games[r.j * n + r.i] += 1;
+    }
+    const r2 = await runPool('aiJobs', aiJobs, workers, { cycles, aiLevels, samples, addMed });
+    for (const r of r2) {
+      const i = nCyc + r.aiIndex;
+      const j = r.cycIndex;
+      const sAI = (r.wB + r.wA + 0.5 * r.draws) / r.games;
+      score[i * n + j] += sAI * r.games;
+      score[j * n + i] += (1 - sAI) * r.games;
+      games[i * n + j] += r.games;
+      games[j * n + i] += r.games;
+    }
+    const r3 = await runPool('aiVsAi', aiPairJobs, Math.min(workers, aiPairJobs.length), { cycles, aiLevels, samples, addMed });
+    for (const r of r3) {
+      const a = nCyc + r.i;
+      const b = nCyc + r.j;
+      const sA = (r.wins + 0.5 * r.draws) / r.games;
+      score[a * n + b] += sA * r.games;
+      score[b * n + a] += (1 - sA) * r.games;
+      games[a * n + b] += r.games;
+      games[b * n + a] += r.games;
+    }
+    const rated = eloFromScores(ids, score, games).sort((a, b) => b.elo - a.elo);
+    const rows = rated.map((r, k) => {
+      let sc = 0, g = 0;
+      for (let j = 0; j < n; j++) { sc += score[r.i * n + j]; g += games[r.i * n + j]; }
+      return { id: r.id, rank: k + 1, elo: Math.round(r.elo), rate: g ? +(sc / g).toFixed(4) : null };
+    });
+    runs[addMed ? 'addMed' : 'noAddMed'] = rows;
+    console.log(`  addMed=${addMed} 完成 ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+  }
+
+  const byId = v => new Map(runs[v].map(r => [r.id, r]));
+  const A = byId('addMed'), B = byId('noAddMed');
+  const labelOf = id => id.startsWith('web:')
+    ? WEB_AI.find(a => 'web:' + a.level === id).label
+    : id.slice(4);
+  const compare = ids.map(id => {
+    const a = A.get(id), b = B.get(id);
+    return {
+      id,
+      label: labelOf(id),
+      kind: id.startsWith('web:') ? 'ai' : 'cyc',
+      addMed: { rank: a.rank, elo: a.elo, rate: a.rate },
+      noAddMed: { rank: b.rank, elo: b.elo, rate: b.rate },
+      rankDelta: a.rank - b.rank,
+      rateDelta: +(b.rate - a.rate).toFixed(4),
+    };
+  }).sort((x, y) => x.noAddMed.rank - y.noAddMed.rank);
+
+  fs.writeFileSync(outPath, JSON.stringify({
+    date: new Date().toISOString().slice(0, 10),
+    pool: { n, source: basePath, topN: N, cycles: nCyc, ai: aiLevels.map(a => a.level), samplesPerSeat: samples },
+    note: 'v9Choose 的输入不含 cfg.addMed，取消三异色后它仍是 add_med 训练出的同一策略；其余五个 AI 会读取 state.cfg.addMed。',
+    runs,
+    compare,
+  }, null, 2));
+
+  const pct = x => (x.rate * 100).toFixed(1) + '%';
+  console.log('\n=== 六个 AI ===');
+  console.log('名次(叠加→取消)  Δ   得分率(叠加→取消)  档位');
+  for (const r of compare.filter(x => x.kind === 'ai')) {
+    console.log(
+      `${String(r.addMed.rank).padStart(2)} → ${String(r.noAddMed.rank).padStart(2)}   ` +
+      `${String(r.rankDelta >= 0 ? '+' + r.rankDelta : r.rankDelta).padStart(3)}   ` +
+      `${pct(r.addMed)} → ${pct(r.noAddMed)}   ${r.label}`
+    );
+  }
+  console.log('\n=== 名次上升最多 ===');
+  for (const r of [...compare].sort((x, y) => y.rankDelta - x.rankDelta).slice(0, 8)) {
+    console.log(`+${r.rankDelta}  ${String(r.addMed.rank).padStart(2)} → ${String(r.noAddMed.rank).padStart(2)}  ${r.label}  ${pct(r.addMed)}→${pct(r.noAddMed)}`);
+  }
+  console.log('\n=== 名次下降最多 ===');
+  for (const r of [...compare].sort((x, y) => x.rankDelta - y.rankDelta).slice(0, 8)) {
+    console.log(`${r.rankDelta}  ${String(r.addMed.rank).padStart(2)} → ${String(r.noAddMed.rank).padStart(2)}  ${r.label}  ${pct(r.addMed)}→${pct(r.noAddMed)}`);
+  }
+  console.log('\n写入 ' + outPath);
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const getArg = (k, dflt) => {
@@ -349,6 +464,10 @@ async function main() {
   const outPath = getArg('--out', path.join(__dirname, 'logs', 'webai_round_robin_elo.json'));
   const maxLen = Number(getArg('--max-len', 5));
 
+  if (args.includes('--top42-compare')) {
+    await runTopCompare(args, getArg);
+    return;
+  }
   if (args.includes('--validate')) {
     const E = buildEngine();
     const cycles = allCycles(maxLen).map(minimalPeriod).filter((v, i, a) => a.indexOf(v) === i);

@@ -1,0 +1,5 @@
+αμ 探针：depth=3, mode=argmax, 循环=363, 双座位
+
+全胜 351/363；座位 708/726（平 12）；耗时 116.0s，7.2 ms/决策
+非全胜：G(1/2) GG(1/2) GGG(1/2) GRRG(0/2) GGGG(1/2) RRBG(1/2) GBBG(0/2) GBGRR(0/2) GGGGG(1/2) RRBGG(0/2) GBBRB(0/2) GBBGB(0/2)
+写入 logs/amu_d3_argmax.json

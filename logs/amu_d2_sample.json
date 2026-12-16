@@ -1,0 +1,526 @@
+{
+  "reps": 3,
+  "date": "2026-12-16",
+  "method": "amu: v9avg Q as leaf value + 3x3 Nash matrix per node (solveNash3)",
+  "depth": 2,
+  "mode": "sample",
+  "cycles": 363,
+  "fullWins": 278,
+  "seatWins": 1997,
+  "draws": 14,
+  "losses": 181,
+  "nonFull": [
+    {
+      "cycle": "G",
+      "winSum": 5.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "RGR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGR",
+      "winSum": 0,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GBR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRG",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RBG",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRRR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 2
+    },
+    {
+      "cycle": "RGRR",
+      "winSum": 3,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGRR",
+      "winSum": 2,
+      "games": 6,
+      "draws": 2
+    },
+    {
+      "cycle": "GBRR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGGR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BGGR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGBR",
+      "winSum": 3,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BGBR",
+      "winSum": 0,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRRG",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRRG",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BGRG",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BBRG",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRGG",
+      "winSum": 2.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "BRGG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BBGG",
+      "winSum": 1,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRBG",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRBG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRBG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GBBG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRRB",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGRB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRGB",
+      "winSum": 3.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "BRGB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGGB",
+      "winSum": 3,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BGGB",
+      "winSum": 4.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "RRGRR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGGRR",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BGGRR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 2
+    },
+    {
+      "cycle": "GRBRR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGBRR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGBRR",
+      "winSum": 3,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGRGR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BGRGR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RBRGR",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRGGR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRBGR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGBGR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRRBR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGRBR",
+      "winSum": 3.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "RRGBR",
+      "winSum": 3,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGGBR",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BBGBR",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGRRG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGRRG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GBRRG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRGRG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRGRG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGGRG",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BGGRG",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RBGRG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GBGRG",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRBRG",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRRGG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RBRGG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRBGG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RGRBG",
+      "winSum": 5.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "GRGBG",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRBBG",
+      "winSum": 1,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGRRB",
+      "winSum": 3,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRGRB",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRGRB",
+      "winSum": 5.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "RGGRB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BBGRB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRBRB",
+      "winSum": 0,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGBRB",
+      "winSum": 5.5,
+      "games": 6,
+      "draws": 1
+    },
+    {
+      "cycle": "RBBRB",
+      "winSum": 0,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRRGB",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GRRGB",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BBRGB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRGGB",
+      "winSum": 2,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "BRBGB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RBBGB",
+      "winSum": 0,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GBRBB",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "RRGBB",
+      "winSum": 5,
+      "games": 6,
+      "draws": 0
+    },
+    {
+      "cycle": "GGBBB",
+      "winSum": 4,
+      "games": 6,
+      "draws": 0
+    }
+  ],
+  "seconds": 45.9,
+  "msPerDecision": 1.5
+}
