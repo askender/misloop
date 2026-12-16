@@ -192,6 +192,21 @@
   .modal.rules a{color:#9ec0ff}
   .close-x{position:sticky;top:0;float:right;border:none;background:transparent;color:#93a0b4;font-size:22px;cursor:pointer}
 
+  /* ---------- elo modal ---------- */
+  .modal.elo{max-width:560px}
+  .modal.elo h2{font-size:22px}
+  .modal.elo p{font-size:12px;line-height:1.7}
+  .elo-scroll{max-height:56vh;overflow:auto;margin-top:10px;border:1px solid rgba(255,255,255,.07);border-radius:12px}
+  .modal.elo table{width:100%;border-collapse:collapse;font-size:12px;margin:0}
+  .modal.elo th,.modal.elo td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.06);text-align:left}
+  .modal.elo th{color:var(--muted);font-size:11px;font-weight:600;background:#1b2430;position:sticky;top:0}
+  .modal.elo td.num,.modal.elo th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .modal.elo td.num{color:#cfd8e5}
+  .modal.elo tr.ai-row td{background:rgba(158,192,255,.07)}
+  .elo-name{font-weight:600}
+  .elo-tag{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;background:#2b3a4e;color:#a9c3e6;font-size:10px}
+  .elo-note{color:var(--muted);font-size:11px;line-height:1.7;margin-top:8px}
+
   /* ---------- responsive ---------- */
   @media (max-width:860px){
     .board{grid-template-columns:1fr}
@@ -228,15 +243,17 @@
       </label>
       <label class="field">AI
         <select id="aiLevel">
-          <option value="strong">新手 · 4层预判</option>
-          <option value="rules">简单 · 4条规则</option>
-          <option value="adaptive" selected>中等 · 自适应（4/5层）</option>
-          <option value="v9">困难 · 识途（v9avg）</option>
+          <option value="strong">新手 · 基础预判</option>
+          <option value="rules">简单 · 规则打法</option>
+          <option value="adaptive" selected>中等 · 自适应</option>
+          <option value="v9">困难 · 识途</option>
           <option value="fool">愚者 · 三蓝</option>
+          <option value="nash">纳什 · 均衡</option>
         </select>
       </label>
       <label class="check"><input type="checkbox" id="addMed" checked> 三异色叠加</label>
       <button class="btn ghost" id="rulesBtn">规则</button>
+      <button class="btn ghost" id="eloBtn" title="循环赛 Elo 前 42">Elo 榜</button>
       <button class="btn primary" id="restartBtn">重新开始</button>
     </div>
   </div>
@@ -332,6 +349,21 @@
       <button class="btn primary" id="endRestart">再来一局</button>
       <button class="btn ghost" id="endRules">查看规则</button>
     </div>
+  </div>
+</div>
+
+<div class="overlay" id="eloOverlay">
+  <div class="modal rules elo">
+    <button class="close-x" id="eloClose" aria-label="关闭 Elo 榜">×</button>
+    <h2>Elo 榜 · 前 42</h2>
+    <p>345 个 ≤5 回合固定循环与网页 6 档 AI 的双座位循环赛（13 万局）。Elo 是相对刻度，衡量对整张赛程的得分，不等于绝对棋力。</p>
+    <div class="elo-scroll">
+      <table>
+        <thead><tr><th class="num">#</th><th>参赛者</th><th class="num">Elo</th><th class="num">得分率</th></tr></thead>
+        <tbody id="eloBody"></tbody>
+      </table>
+    </div>
+    <p class="elo-note">彩色字母就是固定出牌循环（如 R G R G）；标 AI 的行是网页六档策略。循环之间平局率 1.9%，平均 13.7 回合。</p>
   </div>
 </div>
 
@@ -676,6 +708,152 @@ function ruleChoose(state, mode='combo', side='B'){
   return best;
 }
 
+// ===== 实验：深度受限 3×3 矩阵 Nash =====
+function solve3(A, b){
+  const M = A.map((row, i) => row.slice().concat([b[i]]));
+  for(let col=0; col<3; col++){
+    let piv = col;
+    for(let r=col+1; r<3; r++) if(Math.abs(M[r][col]) > Math.abs(M[piv][col])) piv = r;
+    if(Math.abs(M[piv][col]) < 1e-12) return null;
+    [M[col], M[piv]] = [M[piv], M[col]];
+    for(let r=0; r<3; r++){
+      if(r === col) continue;
+      const f = M[r][col] / M[col][col];
+      for(let k=col; k<4; k++) M[r][k] -= f * M[col][k];
+    }
+  }
+  return [M[0][3]/M[0][0], M[1][3]/M[1][1], M[2][3]/M[2][2]];
+}
+function solveNash3(M){
+  const eps = 1e-9;
+  const rmin = M.map(row => Math.min(...row));
+  const cmax = [0,1,2].map(j => Math.max(M[0][j], M[1][j], M[2][j]));
+  let vi = 0, vj = 0;
+  for(let i=1; i<3; i++) if(rmin[i] > rmin[vi]) vi = i;
+  for(let j=1; j<3; j++) if(cmax[j] < cmax[vj]) vj = j;
+  if(Math.abs(rmin[vi] - cmax[vj]) < 1e-12){
+    const p=[0,0,0], q=[0,0,0]; p[vi]=1; q[vj]=1;
+    return {v:M[vi][vj], p, q};
+  }
+  for(let ri=0; ri<3; ri++) for(let rj=ri+1; rj<3; rj++){
+    for(let ci=0; ci<3; ci++) for(let cj=ci+1; cj<3; cj++){
+      const a=M[ri][ci], b=M[ri][cj], c=M[rj][ci], d=M[rj][cj];
+      const den=(a-b)-(c-d);
+      if(Math.abs(den) < eps) continue;
+      const p1=(d-c)/den;
+      const den2=(a-c)-(b-d);
+      if(Math.abs(den2) < eps) continue;
+      const q1=(d-b)/den2;
+      if(!(eps < p1 && p1 < 1-eps && eps < q1 && q1 < 1-eps)) continue;
+      const p=[0,0,0], q=[0,0,0];
+      p[ri]=p1; p[rj]=1-p1; q[ci]=q1; q[cj]=1-q1;
+      const v = p[0]*M[0][ci] + p[1]*M[1][ci] + p[2]*M[2][ci];
+      let ok=true;
+      for(let j=0; j<3; j++){
+        const val = p[0]*M[0][j] + p[1]*M[1][j] + p[2]*M[2][j];
+        if(val < v-1e-7) ok=false;
+      }
+      for(let i=0; i<3; i++){
+        const val = M[i][0]*q[0] + M[i][1]*q[1] + M[i][2]*q[2];
+        if(val > v+1e-7) ok=false;
+      }
+      if(ok) return {v,p,q};
+    }
+  }
+  // 3×3 全支撑
+  const A1 = [
+    [M[0][1]-M[0][0], M[1][1]-M[1][0], M[2][1]-M[2][0]],
+    [M[0][2]-M[0][0], M[1][2]-M[1][0], M[2][2]-M[2][0]],
+    [1,1,1],
+  ];
+  const p = solve3(A1, [0,0,1]);
+  const A2 = [
+    [M[1][0]-M[0][0], M[1][1]-M[0][1], M[1][2]-M[0][2]],
+    [M[2][0]-M[0][0], M[2][1]-M[0][1], M[2][2]-M[0][2]],
+    [1,1,1],
+  ];
+  const q = solve3(A2, [0,0,1]);
+  if(p && q && p.every(x=>x>eps) && q.every(x=>x>eps)){
+    const sp=p.reduce((a,b)=>a+b,0), sq=q.reduce((a,b)=>a+b,0);
+    const pp=p.map(x=>x/sp), qq=q.map(x=>x/sq);
+    const v = pp[0]*M[0][0] + pp[1]*M[1][0] + pp[2]*M[2][0];
+    let ok=true;
+    for(let j=0;j<3;j++){
+      const val=pp[0]*M[0][j]+pp[1]*M[1][j]+pp[2]*M[2][j];
+      if(val < v-1e-7) ok=false;
+    }
+    for(let i=0;i<3;i++){
+      const val=M[i][0]*qq[0]+M[i][1]*qq[1]+M[i][2]*qq[2];
+      if(val > v+1e-7) ok=false;
+    }
+    if(ok) return {v,p:pp,q:qq};
+  }
+  // 退化支撑兜底：均匀混合
+  return {v:(M[0][0]+M[0][1]+M[0][2]+M[1][0]+M[1][1]+M[1][2]+M[2][0]+M[2][1]+M[2][2])/9,
+          p:[1/3,1/3,1/3], q:[1/3,1/3,1/3]};
+}
+function nashValue(state, d){
+  if(state.over || d <= 0) return evaluate(state, 'B');
+  const M = [];
+  for(const ai of COLORS){
+    const row = [];
+    for(const pl of COLORS){
+      const sim = cloneState(state);
+      simulateRound(sim, pl, ai);
+      row.push(nashValue(sim, d-1));
+    }
+    M.push(row);
+  }
+  return solveNash3(M).v;
+}
+function nashChoose(state, d=2){
+  const M = [];
+  for(const ai of COLORS){
+    const row = [];
+    for(const pl of COLORS){
+      const sim = cloneState(state);
+      simulateRound(sim, pl, ai);
+      row.push(nashValue(sim, d-1));
+    }
+    M.push(row);
+  }
+  const sol = solveNash3(M);
+  let r = Math.random(), acc = 0;
+  for(let i=0; i<3; i++){
+    acc += Math.max(0, sol.p[i]);
+    if(r <= acc) return COLORS[i];
+  }
+  return COLORS[2];
+}
+function nashMatrix(state, d){
+  const M = [];
+  for(const ai of COLORS){
+    const row = [];
+    for(const pl of COLORS){
+      const sim = cloneState(state);
+      simulateRound(sim, pl, ai);
+      row.push(nashValue(sim, d-1));
+    }
+    M.push(row);
+  }
+  return M;
+}
+function nashEnsembleChoose(state){
+  const M = [[0,0,0],[0,0,0],[0,0,0]];
+  const depths = [3,4,5];
+  for(const d of depths){
+    const Md = nashMatrix(state, d);
+    for(let i=0;i<3;i++) for(let j=0;j<3;j++) M[i][j] += Md[i][j] / depths.length;
+  }
+  const sol = solveNash3(M);
+  let r = Math.random(), acc = 0;
+  for(let i=0; i<3; i++){
+    acc += Math.max(0, sol.p[i]);
+    if(r <= acc) return COLORS[i];
+  }
+  return COLORS[2];
+}
+
 function aiChoose(state, level='normal'){
   if(level === 'easy') return COLORS[Math.floor(Math.random() * 3)];
   if(level === 'strong') return expectiChoose(state, 4);
@@ -687,6 +865,7 @@ function aiChoose(state, level='normal'){
   if(level === 'v9') return v9Choose(state);
   if(level === 'rules') return ruleChoose(state, 'combo', 'B');
   if(level === 'fool') return ruleChoose(state, 'fool', 'B');
+  if(level === 'nash') return nashEnsembleChoose(state);
   if(level === 'deep') return expectiChoose(state, 5);
   // 稳健：一阶期望（对玩家三种出牌取平均）
   let best = [], bestScore = -Infinity;
@@ -774,15 +953,77 @@ function v9Choose(state){
   return COLORS[best];
 }
 
+// ===== Elo 榜：345 个固定循环 + 网页 6 档 AI 的循环赛（2026-12-16） =====
+// 数据源：logs/webai_round_robin_elo_2026-12-16.json（取前 42；重跑循环赛后需同步）
+const ELO_ROWS = [
+  {rank:1, elo:2543, name:'中等 · 自适应', kind:'ai', rate:99.6},
+  {rank:2, elo:2513, name:'困难 · 识途', kind:'ai', rate:99.0},
+  {rank:3, elo:2441, name:'愚者 · 三蓝', kind:'ai', rate:97.5},
+  {rank:4, elo:2383, name:'新手 · 基础预判', kind:'ai', rate:96.1},
+  {rank:5, elo:2305, name:'纳什 · 均衡', kind:'ai', rate:94.0},
+  {rank:6, elo:2268, name:'BBGG', kind:'cyc', rate:89.9},
+  {rank:7, elo:2246, name:'RRGG', kind:'cyc', rate:88.8},
+  {rank:8, elo:2209, name:'BBRR', kind:'cyc', rate:87.0},
+  {rank:9, elo:2193, name:'BGBRB', kind:'cyc', rate:86.2},
+  {rank:10, elo:2191, name:'RRGGB', kind:'cyc', rate:86.1},
+  {rank:11, elo:2191, name:'简单 · 规则打法', kind:'ai', rate:90.1},
+  {rank:12, elo:2186, name:'BRBGB', kind:'cyc', rate:85.8},
+  {rank:13, elo:2178, name:'BBGR', kind:'cyc', rate:85.4},
+  {rank:14, elo:2178, name:'GGRR', kind:'cyc', rate:85.4},
+  {rank:15, elo:2175, name:'BBRG', kind:'cyc', rate:85.3},
+  {rank:16, elo:2175, name:'BGGB', kind:'cyc', rate:85.3},
+  {rank:17, elo:2173, name:'GGBB', kind:'cyc', rate:85.1},
+  {rank:18, elo:2147, name:'BRRB', kind:'cyc', rate:83.8},
+  {rank:19, elo:2137, name:'BGRB', kind:'cyc', rate:83.3},
+  {rank:20, elo:2132, name:'GBBG', kind:'cyc', rate:83.0},
+  {rank:21, elo:2118, name:'GBBRB', kind:'cyc', rate:82.2},
+  {rank:22, elo:2113, name:'BRBBG', kind:'cyc', rate:82.0},
+  {rank:23, elo:2105, name:'RBGBB', kind:'cyc', rate:81.6},
+  {rank:24, elo:2103, name:'RBBGB', kind:'cyc', rate:81.5},
+  {rank:25, elo:2101, name:'GGRRB', kind:'cyc', rate:81.3},
+  {rank:26, elo:2098, name:'BRGB', kind:'cyc', rate:81.2},
+  {rank:27, elo:2089, name:'RRBG', kind:'cyc', rate:80.7},
+  {rank:28, elo:2086, name:'GBRBB', kind:'cyc', rate:80.5},
+  {rank:29, elo:2084, name:'RRGB', kind:'cyc', rate:80.4},
+  {rank:30, elo:2084, name:'BGBGB', kind:'cyc', rate:80.4},
+  {rank:31, elo:2084, name:'RRBGG', kind:'cyc', rate:80.4},
+  {rank:32, elo:2079, name:'RGGR', kind:'cyc', rate:80.1},
+  {rank:33, elo:2072, name:'GRRG', kind:'cyc', rate:79.7},
+  {rank:34, elo:2067, name:'RBBR', kind:'cyc', rate:79.5},
+  {rank:35, elo:2065, name:'RRBB', kind:'cyc', rate:79.3},
+  {rank:36, elo:2051, name:'BBGGB', kind:'cyc', rate:78.5},
+  {rank:37, elo:2049, name:'BBRRB', kind:'cyc', rate:78.4},
+  {rank:38, elo:2047, name:'BBRBG', kind:'cyc', rate:78.3},
+  {rank:39, elo:2042, name:'BRRBB', kind:'cyc', rate:78.0},
+  {rank:40, elo:2040, name:'RRG', kind:'cyc', rate:77.9},
+  {rank:41, elo:2035, name:'BRBRB', kind:'cyc', rate:77.6},
+  {rank:42, elo:2026, name:'GBBR', kind:'cyc', rate:77.1}
+];
+
+function renderElo(){
+  const tb = $('eloBody');
+  tb.innerHTML = ELO_ROWS.map(r => {
+    const who = r.kind === 'ai'
+      ? `<span class="elo-name">${r.name}</span><span class="elo-tag">AI</span>`
+      : r.name.split('').map(c => chipHTML(c)).join('');
+    return `<tr class="${r.kind === 'ai' ? 'ai-row' : ''}">` +
+      `<td class="num">${r.rank}</td><td>${who}</td>` +
+      `<td class="num">${r.elo}</td><td class="num">${r.rate.toFixed(1)}%</td></tr>`;
+  }).join('');
+}
+function openElo(){ renderElo(); $('eloOverlay').classList.add('show'); }
+function closeElo(){ $('eloOverlay').classList.remove('show'); }
+
 const AI_DESC = {
-  strong: '新手 · 4层预判：363 循环零胜 13（绿重，GGRR 等）。',
-  rules: '简单 · 4条规则：前2回合G；3–4回合对手红多转B，否则R；5回合起对手全G转R；否则看自己队列第4格是否为G。严格避开 >3蓝/三连；363：原始321 / 严格326 / 连击328；对新手20-0，对自适应0-20。',
-  fool: '愚者 · 三蓝：前两手先铺B，之后能凑成三蓝（满5 / 恰好3B / 无BBB）就出B，否则走简单4规则。363 循环 358/363；三蓝触发 2432 次、三色 716 次；但对新手0-20、对中等自适应0-20，属于循环特化。',
-  adaptive: '中等 · 自适应（4/5层）：修 GGRR 等 13 个绿重零胜；GGBB/GGBRR 已补精确开局库。',
-  v9: '困难 · 识途（v9avg）：49维 / 23,299参数；363字符串 361/363 双座位全胜，仅 RRGRG、BRBGG 两个5循环；对 BG/BR、v8c、v7 等 2-0。',
-  deep: '深搜5层（测试）：修 GGRR 等绿重零胜。',
-  normal: '一阶（测试）：363 循环零胜 19（红绿双色对），RRGG 可直接打穿。',
-  easy: '随机（测试）：任何稳定套路都能克。'
+  strong: '新手 · 基础预判：适合第一次上手，出牌直接，节奏较慢。',
+  rules: '简单 · 规则打法：一套清晰的固定思路；前期以守为主，看到对手红多或自己节奏合适时再转攻。',
+  adaptive: '中等 · 自适应：会根据你的出牌节奏调整预判，比新手更会变招。',
+  v9: '困难 · 识途：经过大量对局训练，擅长把握节奏、连击和收尾，适合想挑战高难度的玩家。',
+  fool: '愚者 · 三蓝：偏爱蓝色和三蓝连击的怪招，爆发高，但思路比较单一。',
+  nash: '纳什 · 均衡：假设对手也会最优应对，综合不同深度的均衡判断，并按均衡概率混合出牌，更稳。',
+  deep: '深搜（测试档）',
+  normal: '一阶（测试档）',
+  easy: '随机（测试档）'
 };
 
 function chipHTML(color, cls='mini'){
@@ -1040,6 +1281,9 @@ $('endRules').addEventListener('click', openRules);
 $('rulesClose').addEventListener('click', closeRules);
 $('rulesOverlay').addEventListener('click', e => { if(e.target === $('rulesOverlay')) closeRules(); });
 $('endOverlay').addEventListener('click', e => { if(e.target === $('endOverlay')) $('endOverlay').classList.remove('show'); });
+$('eloBtn').addEventListener('click', openElo);
+$('eloClose').addEventListener('click', closeElo);
+$('eloOverlay').addEventListener('click', e => { if(e.target === $('eloOverlay')) closeElo(); });
 $('mode').addEventListener('change', initGame);
 $('aiLevel').addEventListener('change', () => { aiLevel = $('aiLevel').value; renderControls(); });
 $('addMed').addEventListener('change', () => {
@@ -1049,6 +1293,7 @@ $('addMed').addEventListener('change', () => {
 
 document.addEventListener('keydown', e => {
   if(e.target && ['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)) return;
+  if($('eloOverlay').classList.contains('show')){ if(e.key === 'Escape') closeElo(); return; }
   if($('rulesOverlay').classList.contains('show')) return;
   const k = e.key.toUpperCase();
   if(['R','G','B'].includes(k)) choose(k);

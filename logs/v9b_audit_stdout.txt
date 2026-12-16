@@ -1,0 +1,39 @@
+363 done
+zero-win 16 with-loss 14
+LOSS RRBB 0 0 2 0 2 2 0
+LOSS RRRBG 0 0 2 -4 -1 -1 -4
+LOSS RRBGG 0 0 2 -7 -3 -3 -7
+LOSS RBRGR 0 0 2 -4 0 0 -4
+LOSS RBGRR 0 0 2 -1 3 3 -1
+LOSS RBGBB 0 0 2 -4 2 2 -4
+LOSS GRRRG 0 0 2 -11 -6 -6 -11
+LOSS GBBRB 0 0 2 0 4 4 0
+LOSS BRRBB 0 0 2 -1 0 0 -1
+LOSS BRBRB 0 0 2 -5 -4 -4 -5
+LOSS BGGBG 0 0 2 -3 1 1 -3
+LOSS BGGBB 0 0 2 0 3 3 0
+LOSS BGBGB 0 0 2 -1 5 5 -1
+LOSS BGBBR 0 0 2 -3 -1 -1 -3
+ZERO RRBB 0 0 2
+ZERO BBGG 0 2 0
+ZERO RRRBG 0 0 2
+ZERO RRBGG 0 0 2
+ZERO RBRGR 0 0 2
+ZERO RBGRR 0 0 2
+ZERO RBGBB 0 0 2
+ZERO GRRRG 0 0 2
+ZERO GBBRB 0 0 2
+ZERO BRRBB 0 0 2
+bg_priority 2 0 0 14 -3 -3 14
+br_priority 2 0 0 7 -4 -4 7
+rl_dqn_champion_v8c 2 0 0 6 -4 -4 6
+rl_dqn_champion_v8b 0 0 2 -4 1 1 -4
+rl_dqn_champion_v8 2 0 0 7 -4 -4 7
+rl_dqn_champion_v7 2 0 0 0 -1 -1 0
+rl_dqn_champion_v6 0 2 0 -2 -2 -2 -2
+rl_dqn_champion_v5 0 2 0 -2 -2 -2 -2
+tri:d3 0 0 2 -2 0 0 -2
+tri:d4 2 0 0 3 -1 -1 3
+dual:BG:d3 2 0 0 14 -12 -12 14
+dual:GR:d4 2 0 0 5 -2 -2 5
+written logs/v9b_audit_2026-12-16.json

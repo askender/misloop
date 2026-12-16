@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "page_option": "nash",
+  "label": "纳什 · 均衡",
+  "implementation": "网页 JS 深度2：3x3 零和矩阵求解（纯鞍点/2x2支撑/3x3全支撑/均匀兜底）+ 均衡混合采样",
+  "python_results_10_games": {
+    "depth2": {"vs_strong_A": [7,0,3], "vs_strong_B": [4,0,6], "vs_adaptive_A": [0,0,10], "vs_adaptive_B": [10,0,0]},
+    "depth3": {"vs_strong_A": [9,0,1], "vs_strong_B": [1,0,9], "vs_adaptive_A": [0,0,10], "vs_adaptive_B": [10,0,0]},
+    "depth4": {"vs_strong_A": [0,10,0], "vs_strong_B": [0,10,0], "vs_adaptive_A": [10,0,0], "vs_adaptive_B": [0,0,10]}
+  },
+  "page": {"first_move": "G", "root_ms": 1},
+  "finding": "纳什不是自适应的稳定克星：深度2对4层约11-9，深度3/4约10-10；对自适应深度2-4总体也是10-10或全平。纳什会均衡化，容易平，不善于惩罚启发式对手。",
+  "note": "Python 同算法；网页 nash 深度2，随机混合；满局长对局仍比规则/模型慢。"
+}

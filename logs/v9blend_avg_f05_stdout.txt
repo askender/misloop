@@ -1,0 +1,22 @@
+363 done
+zero-win 4 with-loss 3
+LOSS RBGB 0 0 2 0 3 3 0
+LOSS RBBGB 0 0 2 -4 1 1 -4
+LOSS GBGBB 0 0 2 -2 0 0 -2
+ZERO GBG 0 2 0
+ZERO RBGB 0 0 2
+ZERO RBBGB 0 0 2
+ZERO GBGBB 0 0 2
+bg_priority 2 0 0 12 0 0 12
+br_priority 2 0 0 8 -1 -1 8
+rl_dqn_champion_v8c 2 0 0 2 -4 -4 2
+rl_dqn_champion_v8b 0 0 2 -1 5 5 -1
+rl_dqn_champion_v8 2 0 0 7 -3 -3 7
+rl_dqn_champion_v7 2 0 0 1 -3 -3 1
+rl_dqn_champion_v6 2 0 0 10 0 0 10
+rl_dqn_champion_v5 2 0 0 7 -2 -2 7
+tri:d3 2 0 0 7 -3 -3 7
+tri:d4 2 0 0 -1 -2 -2 -1
+dual:BG:d3 2 0 0 11 -5 -5 11
+dual:GR:d4 2 0 0 5 -2 -2 5
+written logs/v9blend_avg_f05_audit_2026-12-16.json

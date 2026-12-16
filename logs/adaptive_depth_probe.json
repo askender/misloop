@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "same_algorithm": "expectimax：AI 取 max，对手按 R/G/B 均匀随机；leaf = 10*HP差 + 0.8*属性差 + 0.3*B数差；终局 ±1000",
+  "matches_10_games_each": {
+    "depth4_vs_depth3": [10,0,0],
+    "depth4_vs_depth5": [10,0,0],
+    "depth4_vs_depth6": [10,0,0],
+    "depth5_vs_depth6": [10,0,0],
+    "depth5_vs_depth4": [0,0,10],
+    "depth6_vs_depth4": [0,0,10],
+    "adaptive_vs_depth4": [0,0,10],
+    "depth4_vs_adaptive": [10,0,0],
+    "adaptive_vs_depth5": [0,10,0],
+    "depth5_vs_adaptive": [0,10,0],
+    "adaptive_vs_depth6": [10,0,0],
+    "depth6_vs_adaptive": [0,0,10]
+  },
+  "finding": "深度 4 是当前评价/均匀对手模型下的甜点；深度 5/6 不更强，4 层 10-0 5层、5层10-0 6层。自适应切5层反而从可打4层变成输4层。",
+  "why": [
+    "对手模型错误：expectimax 把对手当均匀随机，而实际对手是确定/有策略的；更深搜索会更彻底地优化一个错误模型。",
+    "叶子评价粗：只含 HP/属性/B 数，深度改变时，时域奇偶和评价误差会改变偏好。",
+    "深度不是单调强度：在启发式评价下，更深的搜索可能更差；本例深度4是经验最优。"
+  ],
+  "improvements": [
+    "把对手模型从均匀改成在线频率/Bayesian 后验（uniform / 4层 / 规则混合）。",
+    "每个同时决策点解 3x3 矩阵 Nash，而不是对均匀对手做 expectimax。",
+    "改进叶子评价：加入终端距离、攻防威胁、队列成型度；并做迭代加深/奇偶校验。",
+    "最直接：中等自适应不要切5层，使用深度4；但这样会与新手同搜索，需要额外的对手模型/规则才有区分度。"
+  ],
+  "note": "depth 数值是层数；10局/座位；Python 同算法，网页 tie-break 随机可能略变。"
+}

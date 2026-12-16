@@ -1,0 +1,35 @@
+363 done
+zero-win 18 with-loss 10
+LOSS GBR 0 0 2 0 3 3 0
+LOSS RRGB 0 0 2 -1 1 1 -1
+LOSS RBGB 0 0 2 -2 0 0 -2
+LOSS RRGGG 0 0 2 -3 2 2 -3
+LOSS RRBRG 0 0 2 -3 3 3 -3
+LOSS RRBGG 0 0 2 -1 3 3 -1
+LOSS RBRBR 0 0 2 -8 3 3 -8
+LOSS RBRBB 0 0 2 -2 0 0 -2
+LOSS RBGBB 0 0 2 0 2 2 0
+LOSS GBGBB 0 0 2 -1 1 1 -1
+ZERO R 0 2 0
+ZERO RR 0 2 0
+ZERO GR 0 2 0
+ZERO RRR 0 2 0
+ZERO GBR 0 0 2
+ZERO RRRR 0 2 0
+ZERO RRGB 0 0 2
+ZERO RRBB 0 2 0
+ZERO RBGB 0 0 2
+ZERO GRGR 0 2 0
+bg_priority 2 0 0 6 -6 -6 6
+br_priority 2 0 0 9 -4 -4 9
+rl_dqn_champion_v8c 2 0 0 2 -4 -4 2
+rl_dqn_champion_v8b 0 0 2 -1 5 5 -1
+rl_dqn_champion_v8 2 0 0 7 -3 -3 7
+rl_dqn_champion_v7 2 0 0 1 -3 -3 1
+rl_dqn_champion_v6 2 0 0 3 -4 -4 3
+rl_dqn_champion_v5 2 0 0 3 -4 -4 3
+tri:d3 0 0 2 -8 -7 -7 -8
+tri:d4 2 0 0 -1 -2 -2 -1
+dual:BG:d3 2 0 0 6 -10 -10 6
+dual:GR:d4 2 0 0 5 -2 -2 5
+written logs/v9f_audit_2026-12-16.json
