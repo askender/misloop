@@ -60,6 +60,18 @@ function v9Action(st) {
   return COLORS[b];
 }
 
+// ---------- 51 维观测 ----------
+const X51 = new Float32Array(51);
+function encode51(agent, opp, rd, stale) {
+  X51.fill(0);
+  X51[0] = agent.hp / 20; X51[1] = agent.atk / 10; X51[2] = agent.dfn / 10; X51[3] = agent.cre / 10;
+  for (let i = 0; i < agent.queue.length && i < 5; i++) X51[4 + i * 4 + IDX[agent.queue[i]]] = 1;
+  X51[24] = opp.hp / 20; X51[25] = opp.atk / 10; X51[26] = opp.dfn / 10; X51[27] = opp.cre / 10;
+  for (let i = 0; i < opp.queue.length && i < 5; i++) X51[28 + i * 4 + IDX[opp.queue[i]]] = 1;
+  X51[48] = rd / 60; X51[49] = 1; X51[50] = Math.min(1, stale / 20);
+  return X51;
+}
+
 // ---------- 搜索 ----------
 const CFG = { LATE: 30, STALE: 10, DECAY: 400 };
 function clone(st) {
@@ -205,6 +217,29 @@ function modelOpp(level) {
   return (st) => E.aiChoose(mirror(st), level);
 }
 
+// ---------- 记录 br 对某 AI 的走法 ----------
+function genPolicyVs(level, games, depth, outPath) {
+  const lines = [];
+  for (let k = 0; k < games; k++) {
+    const st = E.makeState(true);
+    let g = 0, stale = 0;
+    const oppFn = modelOpp(level);
+    while (!st.over && g++ < 60) {
+      const oppState = { A: st.B, B: st.A, round: st.round, over: st.over, winner: st.winner, log: EMPTY_LOG, book: null, cfg: st.cfg };
+      const oppMove = E.aiChoose(oppState, level);
+      const mv = choose(st, depth, stale, oppFn);   // br 动作（我们坐 B）
+      const x = Array.from(encode51(st.B, st.A, st.round - 1, stale)).map(v => +v.toFixed(4));
+      const onehot = [0, 0, 0]; onehot[COLORS.indexOf(mv)] = 1;
+      lines.push(JSON.stringify({ x, p: onehot }));
+      const hpA = st.A.hp, hpB = st.B.hp;
+      E.applyRound(st, oppMove, mv);
+      stale = (st.A.hp === hpA && st.B.hp === hpB) ? stale + 1 : 0;
+    }
+  }
+  fs.writeFileSync(outPath, lines.join('\n') + '\n');
+  console.log(`写入 ${outPath}: ${lines.length} 条（${games} 局 vs ${level}, br d${depth}）`);
+}
+
 // ---------- 对局 ----------
 function runCycle(cyc, depth, aiSeat, agentFactory) {
   const st = E.makeState(true);
@@ -310,6 +345,12 @@ function main() {
     return;
   }
 
+  if (mode === 'gen-policy') {
+    const level = getArg('--vs', 'adaptive');
+    const games = Number(getArg('--games', 50));
+    genPolicyVs(level, games, depth, getArg('--out', path.join(__dirname, 'logs', `amu_pol_${level}.jsonl`)));
+    return;
+  }
   if (mode === 'vs') {
     const level = getArg('--vs', 'v9');
     const games = Number(getArg('--games', 10));

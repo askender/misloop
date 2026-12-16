@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "mode": "vs",
+  "vs": "strong",
+  "brain": "policy",
+  "gamesPerSeat": 10,
+  "seatB": {
+    "wins": 0,
+    "draws": 10,
+    "games": 10,
+    "rounds": 100,
+    "winRate": 0.5
+  },
+  "seatA": {
+    "wins": 0,
+    "draws": 10,
+    "games": 10,
+    "rounds": 100,
+    "winRate": 0.5
+  },
+  "winRate": 0.5
+}

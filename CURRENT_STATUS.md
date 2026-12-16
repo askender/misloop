@@ -33,6 +33,12 @@
   - 若继续：改搜索值蒸馏/更强教师轨迹/加 policy 头（打自适应/纳什），或收在 br + 检测；
   - 产物：`amu_value.js`（gen/audit）、`train_amu_value.py`、`amu_value_v1.json`、`docs/amu-价值头实验.md`、`logs/amu_d{2,3}_netleaf_v2.json`。
   - **搜索值蒸馏（2026-12-17）**：标签改为 αμ(d3) 根 Nash 值（教师叶子 v9），5,000 局/123,940 条；val MSE 0.323、corr 0.638；审计 d3 **290/363**（比终局标签 308 更低）——小网络替代搜索值不成立，价值头路线到此为止；权重 `amu_value_distill.json`，记录 `logs/amu_d3_distill.json`。
+- **αμ policy 头实验（2026-12-17，未提交）**：
+  - 三个头（51→192→192→3）：αμ 均衡 π（122k 样本，KL 0.219/一致率 80.6%）、br 打自适应（2.9k，KL 0.084/95.9%）、合并（151k，KL 0.195）；
+  - 对六档得分率（双座位各 10 局）：教师 αμ(d3) = 自适应 0 / 纳什 25 / v9 100 / 规则 100 / 愚者 100 / 新手 50；
+    αμ policy = 0 / **100** / 100 / 0 / 0 / 50；**br→自适应 policy = 100 / 0 / 0 / 0 / 0 / 100**；合并 = 0 / 100 / 0 / 0 / 0 / 50；
+  - 结论：蒸馏能超过教师（αμ policy 对纳什 25→100），也会丢掉教师能赢的对手（规则/愚者 100→0）；br→自适应 policy 对自适应 **20-0**，单步 0.05ms（比 br 搜索的 ~1.2s 快 2 万倍）；没有任何单头能覆盖全部对手；
+  - 产物：`amu_value.js`（policy 数据/vs 评估）、`amu_step1.js --mode gen-policy`、`train_amu_policy.py`、`amu_policy_v1.json`、`amu_policy_br_adaptive.json`、`amu_policy_combined.json`、`docs/amu-policy头实验.md`。
 - **网页移动端适配（2026-12-16，未提交）**：
   - 手机竖屏（≤620px）把出牌区改为**底部常驻条**（R/G/B 三列、54px 高、含 safe-area），滚动棋盘时不用来回找按钮；`.wrap` 预留 134px，日志不被遮；
   - 顶部栏在手机压缩（隐藏副标题、缩小标题与间距），320px 下设置区 3 行、无横向溢出；
