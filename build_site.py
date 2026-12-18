@@ -24,7 +24,7 @@ for tag, stub in (("az-weights", "az.bin"), ("v9-weights", "v9.bin")):
     h = hashlib.sha256(blob).hexdigest()[:8]
     name = f"{tag.split('-')[0]}-{h}.bin"
     page = page.replace(m.group(0), f"<!-- {tag} 拆成外部文件：{name}（{len(blob):,} 字节） -->")
-    page = page.replace(f"fetch('{stub}')", f"fetch('{name}')")
+    page = page.replace("'%s'" % stub, "'%s'" % name)
     open(os.path.join(OUT, name), "wb").write(blob)
     files.append((name, len(blob)))
 

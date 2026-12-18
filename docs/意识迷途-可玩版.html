@@ -935,13 +935,13 @@ function azFromInline(){
   return decodeAZ(bytes.buffer);
 }
 function ensureAZ(){
-  if(AZW) return Promise.resolve(AZW);
+  if(AZW){ setW('az','ready',1); return Promise.resolve(AZW); }
   const inline = azFromInline();
-  if(inline){ AZW = inline; return Promise.resolve(AZW); }
+  if(inline){ AZW = inline; setW('az','ready',1); return Promise.resolve(AZW); }
   if(!AZ_LOADING){
-    AZ_LOADING = fetch('az.bin').then(r => { if(!r.ok) throw new Error('az.bin ' + r.status); return r.arrayBuffer(); })
-      .then(buf => { AZW = decodeAZ(buf); return AZW; })
-      .catch(e => { AZ_LOADING = null; throw e; });
+    AZ_LOADING = fetchBin('az.bin', 'az')
+      .then(buf => { AZW = decodeAZ(buf); setW('az','ready',1); return AZW; })
+      .catch(e => { AZ_LOADING = null; setW('az','error'); throw e; });
   }
   return AZ_LOADING;
 }
@@ -1171,6 +1171,9 @@ const SFX = (() => {
   };
 })();
 document.addEventListener('pointerdown', () => SFX.unlock(), { once: true });
+// 打开页面后就把两套权重拉下来：v9 先用，AZ 稍后（不阻塞首屏）
+setTimeout(() => { ensureV9().catch(()=>{}); }, 600);
+setTimeout(() => { ensureAZ().catch(()=>{}); }, 1200);
 document.addEventListener('keydown', () => SFX.unlock(), { once: true });
 const colorBtns = Array.from(document.querySelectorAll('.color-btn'));
 
@@ -1191,6 +1194,34 @@ function names(){
 // ===== v9avg（识途）浏览器推理：49→128→128→3 MLP，23,299 参数 =====
 let V9_WEIGHTS = null;
 let V9_LOADING = null;
+// 权重下载状态：idle | loading | ready | error（给界面显示用）
+const WSTATE = { v9: 'idle', az: 'idle' };
+const WPROG = { v9: 0, az: 0 };
+function setW(kind, st, prog){
+  WSTATE[kind] = st;
+  if(typeof prog === 'number') WPROG[kind] = prog;
+  if(typeof renderAiNote === 'function') renderAiNote();
+}
+function fetchBin(url, kind){
+  setW(kind, 'loading', 0);
+  return fetch(url).then(r => {
+    if(!r.ok) throw new Error(url + ' ' + r.status);
+    const total = Number(r.headers.get('content-length')) || 0;
+    if(!r.body || !r.body.getReader) return r.arrayBuffer();
+    const reader = r.body.getReader(); const chunks = []; let got = 0;
+    const pump = () => reader.read().then(({done, value}) => {
+      if(done){
+        const buf = new Uint8Array(got); let off = 0;
+        for(const c of chunks){ buf.set(c, off); off += c.length; }
+        return buf.buffer;
+      }
+      chunks.push(value); got += value.length;
+      setW(kind, 'loading', total ? Math.min(1, got/total) : 0);
+      return pump();
+    });
+    return pump();
+  });
+}
 function decodeV9(buf){
   const f = new Float32Array(buf);
   const sizes = [128*49, 128, 128*128, 128, 3*128, 3];
@@ -1211,17 +1242,17 @@ function v9FromInline(){
 function getV9(){
   if(V9_WEIGHTS) return V9_WEIGHTS;
   const inline = v9FromInline();
-  if(inline){ V9_WEIGHTS = inline; return V9_WEIGHTS; }
+  if(inline){ V9_WEIGHTS = inline; setW('v9','ready',1); return V9_WEIGHTS; }
   throw new Error('v9 weights missing');
 }
 function ensureV9(){
-  if(V9_WEIGHTS) return Promise.resolve(V9_WEIGHTS);
+  if(V9_WEIGHTS){ setW('v9','ready',1); return Promise.resolve(V9_WEIGHTS); }
   const inline = v9FromInline();
-  if(inline){ V9_WEIGHTS = inline; return Promise.resolve(V9_WEIGHTS); }
+  if(inline){ V9_WEIGHTS = inline; setW('v9','ready',1); return Promise.resolve(V9_WEIGHTS); }
   if(!V9_LOADING){
-    V9_LOADING = fetch('v9.bin').then(r => { if(!r.ok) throw new Error('v9.bin ' + r.status); return r.arrayBuffer(); })
-      .then(buf => { V9_WEIGHTS = decodeV9(buf); return V9_WEIGHTS; })
-      .catch(e => { V9_LOADING = null; throw e; });
+    V9_LOADING = fetchBin('v9.bin', 'v9')
+      .then(buf => { V9_WEIGHTS = decodeV9(buf); setW('v9','ready',1); return V9_WEIGHTS; })
+      .catch(e => { V9_LOADING = null; setW('v9','error'); throw e; });
   }
   return V9_LOADING;
 }
@@ -1427,6 +1458,20 @@ function updatePlayer(key, side){
   else hpEl.style.color = '';
 }
 
+function renderAiNote(){
+  const el = $('aiNote');
+  if(!el) return;
+  if(mode === 'hotseat'){ el.textContent = '双人同屏模式：无 AI。'; return; }
+  const kind = aiLevel === 'az' ? 'az' : (aiLevel === 'v9' ? 'v9' : null);
+  let t = AI_DESC[aiLevel] || '';
+  if(kind){
+    const st = WSTATE[kind];
+    if(st === 'loading') t += ' · 模型载入中 ' + Math.round(WPROG[kind] * 100) + '%';
+    else if(st === 'ready') t += ' · 模型已就绪';
+    else if(st === 'error') t += ' · 模型载入失败，可先用其它档';
+  }
+  el.textContent = t;
+}
 function renderControls(){
   const canChoose = !state.over && phase !== 'resolving';
   colorBtns.forEach(b => b.disabled = !canChoose);
@@ -1443,9 +1488,7 @@ function renderControls(){
   const add = state.cfg.addMed ? '三异色：开' : '三异色：关';
   $('hint').textContent = `红/蓝出牌不设防；队列公开，当前牌暗藏。${add}`;
   $('roundNum').textContent = state.over ? Math.max(1, state.round - 1) : state.round;
-  const aiNote = $('aiNote');
-  if(mode === 'hotseat') aiNote.textContent = '双人同屏模式：无 AI。';
-  else aiNote.textContent = AI_DESC[aiLevel] || '';
+  renderAiNote();
 }
 
 function renderResult(log){
@@ -1533,7 +1576,8 @@ function choose(color){
     phase = 'resolving';
     SFX.lock();
     render();
-    $('result').textContent = '你已锁定，AI 正在选择…';
+    const wk = aiLevel === 'az' ? 'az' : (aiLevel === 'v9' ? 'v9' : null);
+    $('result').textContent = (wk && WSTATE[wk] !== 'ready') ? 'AI 模型载入中…' : '你已锁定，AI 正在选择…';
     setTimeout(() => {
       const need = aiLevel === 'az' ? ensureAZ() : (aiLevel === 'v9' ? ensureV9() : Promise.resolve());
       need.then(() => aiChoose(state, aiLevel))
