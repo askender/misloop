@@ -1172,8 +1172,8 @@ const SFX = (() => {
 })();
 document.addEventListener('pointerdown', () => SFX.unlock(), { once: true });
 // 打开页面后就把两套权重拉下来：v9 先用，AZ 稍后（不阻塞首屏）
-setTimeout(() => { ensureV9().catch(()=>{}); }, 600);
-setTimeout(() => { ensureAZ().catch(()=>{}); }, 1200);
+setTimeout(() => { ensureV9().catch(()=>{}); }, 0);
+setTimeout(() => { ensureAZ().catch(()=>{}); }, 300);
 document.addEventListener('keydown', () => SFX.unlock(), { once: true });
 const colorBtns = Array.from(document.querySelectorAll('.color-btn'));
 
