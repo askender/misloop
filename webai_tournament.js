@@ -61,7 +61,7 @@ function buildEngine() {
 // ---------- 参赛者 ----------
 
 const WEB_AI = [
-  { id: 'web:strong',   label: '新手 · 基础预判（4 层）',   level: 'strong' },
+  { id: 'web:strong',   label: '新手 · 基础搜索（4 层）',   level: 'strong' },
   { id: 'web:rules',    label: '简单 · 规则打法（4 规则 combo）', level: 'rules' },
   { id: 'web:adaptive', label: '中等 · 自适应（4/5 层+开局书）', level: 'adaptive' },
   { id: 'web:v9',       label: '困难 · 识途（v9avg）',      level: 'v9' },

@@ -295,7 +295,7 @@
       </label>
       <label class="field">AI
         <select id="aiLevel">
-          <option value="strong">新手 · 基础预判</option>
+          <option value="strong">新手 · 基础搜索</option>
           <option value="rules">简单 · 规则打法</option>
           <option value="adaptive" selected>中等 · 自适应</option>
           <option value="v9">困难 · 识途</option>
@@ -307,6 +307,7 @@
       <label class="check"><input type="checkbox" id="addMed" checked> 三异色叠加</label>
       <button class="btn ghost" id="rulesBtn">规则</button>
       <button class="btn ghost" id="eloBtn" title="循环赛 Elo 前 43">Elo 榜</button>
+      <button class="btn ghost" id="sfxBtn" title="音效开关" aria-pressed="true">🔊</button>
       <button class="btn primary" id="restartBtn">重新开始</button>
     </div>
   </div>
@@ -1072,6 +1073,81 @@ function aiChoose(state, level='normal'){
 // ===== UI =====
 
 const $ = id => document.getElementById(id);
+
+// ===== 音效：全部用 WebAudio 现场合成，无外部资源 =====
+const SFX = (() => {
+  let ctx = null, on = true;
+  function ensure(){
+    try{
+      if(!ctx){
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if(!AC) return null;
+        ctx = new AC();
+      }
+      if(ctx.state === 'suspended') ctx.resume();
+      return ctx;
+    }catch(e){ return null; }
+  }
+  function tone(freq, opt){
+    const o = opt || {};
+    const c = ensure(); if(!c || !on) return;
+    const t0 = c.currentTime + (o.when || 0);
+    const dur = o.dur || 0.14, peak = o.gain || 0.1, a = o.a || 0.006;
+    const osc = c.createOscillator(), g = c.createGain();
+    osc.type = o.type || 'sine';
+    osc.frequency.setValueAtTime(freq, t0);
+    if(o.slide) osc.frequency.exponentialRampToValueAtTime(o.slide, t0 + dur);
+    if(o.detune) osc.detune.setValueAtTime(o.detune, t0);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(peak, t0 + a);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + a + dur);
+    osc.connect(g); g.connect(c.destination);
+    osc.start(t0); osc.stop(t0 + a + dur + 0.05);
+  }
+  function noise(opt){
+    const o = opt || {};
+    const c = ensure(); if(!c || !on) return;
+    const dur = o.dur || 0.03, n = Math.max(1, Math.floor(c.sampleRate * dur));
+    const buf = c.createBuffer(1, n, c.sampleRate), d = buf.getChannelData(0);
+    for(let i=0;i<n;i++) d[i] = (Math.random()*2-1) * Math.pow(1 - i/n, 2);
+    const src = c.createBufferSource(); src.buffer = buf;
+    const f = c.createBiquadFilter(); f.type = 'highpass'; f.frequency.value = o.hp || 1600;
+    const g = c.createGain(); g.gain.value = o.gain || 0.05;
+    src.connect(f); f.connect(g); g.connect(c.destination);
+    src.start(c.currentTime + (o.when || 0));
+  }
+  return {
+    unlock(){ ensure(); },
+    setOn(v){ on = !!v; if(on) ensure(); },
+    isOn(){ return on; },
+    // 落子：木质“嗒”+ 一点泛音；人和 AI 音高不同，结算时听起来像“嗒-叮”
+    place(who){
+      const f = who === 'B' ? 1180 : (who === 'A' ? 860 : 990);
+      noise({ dur: 0.018, gain: 0.05, hp: 2200 });
+      tone(f, { type: 'triangle', dur: 0.075, gain: 0.11, when: 0.002, slide: f * 0.78 });
+      tone(f * 2, { type: 'sine', dur: 0.05, gain: 0.03, when: 0.004 });
+    },
+    lock(){ tone(660, { type: 'sine', dur: 0.05, gain: 0.05 }); noise({ dur: 0.012, gain: 0.03, hp: 2600 }); },
+    // 胜利：C5-E5-G5-C6 上行铃音
+    win(){
+      [[523,0],[659,0.095],[784,0.19],[1047,0.29]].forEach(([f,w]) => tone(f, { type: 'triangle', dur: 0.18, gain: 0.12, when: w }));
+      tone(1568, { type: 'sine', dur: 0.5, gain: 0.05, when: 0.34 });
+    },
+    // 失败：下滑两音 + 一个“诶？”的回升，滑稽而不丧
+    lose(){
+      tone(392, { type: 'triangle', dur: 0.16, gain: 0.11, slide: 262 });
+      tone(262, { type: 'sine', dur: 0.1, gain: 0.08, when: 0.16, slide: 208 });
+      tone(500, { type: 'sine', dur: 0.1, gain: 0.09, when: 0.3, slide: 620 });
+      noise({ dur: 0.02, gain: 0.03, hp: 1800, when: 0.4 });
+    },
+    draw(){
+      tone(440, { type: 'sine', dur: 0.12, gain: 0.09 });
+      tone(440, { type: 'sine', dur: 0.12, gain: 0.06, when: 0.13, detune: 12 });
+    }
+  };
+})();
+document.addEventListener('pointerdown', () => SFX.unlock(), { once: true });
+document.addEventListener('keydown', () => SFX.unlock(), { once: true });
 const colorBtns = Array.from(document.querySelectorAll('.color-btn'));
 
 let state;
@@ -1146,7 +1222,7 @@ const ELO_ROWS = [
   {rank:1, elo:2543, name:'中等 · 自适应', kind:'ai', rate:99.6},
   {rank:2, elo:2513, name:'困难 · 识途', kind:'ai', rate:99.0},
   {rank:3, elo:2441, name:'愚者 · 三蓝', kind:'ai', rate:97.5},
-  {rank:4, elo:2383, name:'新手 · 基础预判', kind:'ai', rate:96.1},
+  {rank:4, elo:2383, name:'新手 · 基础搜索', kind:'ai', rate:96.1},
   {rank:5, elo:2308, name:'AZ · AlphaZero', kind:'ai', rate:93.1},
   {rank:6, elo:2305, name:'纳什 · 均衡', kind:'ai', rate:94.0},
   {rank:7, elo:2268, name:'BBGG', kind:'cyc', rate:89.9},
@@ -1203,7 +1279,7 @@ function openElo(){ renderElo(); $('eloOverlay').classList.add('show'); }
 function closeElo(){ $('eloOverlay').classList.remove('show'); }
 
 const AI_DESC = {
-  strong: '新手 · 基础预判：适合第一次上手，出牌直接，节奏较慢。',
+  strong: '新手 · 基础搜索：适合第一次上手，出牌直接，节奏较慢。',
   rules: '简单 · 规则打法：一套清晰的固定思路；前期以守为主，看到对手红多或自己节奏合适时再转攻。',
   adaptive: '中等 · 自适应：会根据你的出牌节奏调整预判，比新手更会变招。',
   v9: '困难 · 识途：经过大量对局训练，擅长把握节奏、连击和收尾，适合想挑战高难度的玩家。',
@@ -1389,6 +1465,7 @@ function flashPops(log){
 function finishRound(a, b){
   const log = applyRound(state, a, b);
   state.log.unshift(log);
+  SFX.place('A'); setTimeout(() => SFX.place('B'), 85);
   pendingA = pendingB = null;
 
   if(state.over){
@@ -1409,6 +1486,7 @@ function choose(color){
     if(phase !== 'choose') return;
     pendingA = color;
     phase = 'resolving';
+    SFX.lock();
     render();
     $('result').textContent = '你已锁定，AI 正在选择…';
     setTimeout(() => {
@@ -1424,6 +1502,7 @@ function choose(color){
     } else if(phase === 'p2'){
       pendingB = color;
       phase = 'resolving';
+      SFX.lock();
       render();
       $('result').textContent = '双方已锁定，正在结算…';
       setTimeout(() => finishRound(pendingA, color), 300);
@@ -1448,6 +1527,8 @@ function showEnd(){
       ? '双方同时归零，生命更接近 0 的一方获胜。'
       : '先把对方生命打到 0 或以下的一方获胜。';
   }
+  const res = state.winner === 'draw' ? 'draw' : (mode === 'ai' ? (state.winner === 'A' ? 'win' : 'lose') : 'win');
+  setTimeout(() => SFX[res](), 80);
   $('endTitle').textContent = title;
   $('endSub').textContent = `第 ${state.round - 1} 回合 · 最终生命 ${n.A} ${state.A.hp} / ${n.B} ${state.B.hp}`;
   $('endBody').textContent = body;
@@ -1471,6 +1552,13 @@ $('rulesClose').addEventListener('click', closeRules);
 $('rulesOverlay').addEventListener('click', e => { if(e.target === $('rulesOverlay')) closeRules(); });
 $('endOverlay').addEventListener('click', e => { if(e.target === $('endOverlay')) $('endOverlay').classList.remove('show'); });
 $('eloBtn').addEventListener('click', openElo);
+(function(){
+  const b = $('sfxBtn');
+  if(!b) return;
+  const paint = () => { b.textContent = SFX.isOn() ? '🔊' : '🔇'; b.setAttribute('aria-pressed', String(SFX.isOn())); };
+  paint();
+  b.addEventListener('click', () => { SFX.setOn(!SFX.isOn()); paint(); if(SFX.isOn()) SFX.lock(); });
+})();
 $('eloClose').addEventListener('click', closeElo);
 $('eloOverlay').addEventListener('click', e => { if(e.target === $('eloOverlay')) closeElo(); });
 $('mode').addEventListener('change', initGame);
