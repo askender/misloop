@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-18",
+  "brain": "phase4",
+  "gamesPerSeat": 10,
+  "cycles": {
+    "fullWins": 337,
+    "total": 363,
+    "seatWins": 675,
+    "draws": 2,
+    "nonFull": [
+      "BR(0/2)",
+      "BG(0/2)",
+      "GB(0/2)",
+      "GBRR(0/2)",
+      "BBRR(0/2)",
+      "BRBR(0/2)",
+      "BGBR(0/2)",
+      "GBBR(0/2)",
+      "GRRG(0/2)",
+      "BBRG(0/2)",
+      "BBGG(0/2)",
+      "RRBG(0/2)",
+      "BGBG(0/2)",
+      "GBGB(0/2)",
+      "GRGGR(0/2)",
+      "BRGGR(0/2)",
+      "BBRBR(0/2)",
+      "BBGBR(0/2)",
+      "GRRRG(0/2)",
+      "GBRRG(0/2)",
+      "BBBRG(0/2)",
+      "BBGBG(0/2)",
+      "BBRRB(0/2)",
+      "BGBRB(0/2)",
+      "GBBRB(0/2)",
+      "BRBGB(0/2)"
+    ]
+  },
+  "ais": {
+    "strong": {
+      "seatB": {
+        "wins": 0,
+        "draws": 0,
+        "games": 10,
+        "rounds": 100,
+        "winRate": 0
+      },
+      "seatA": {
+        "wins": 0,
+        "draws": 0,
+        "games": 10,
+        "rounds": 100,
+        "winRate": 0
+      },
+      "winRate": 0
+    },
+    "rules": {
+      "seatB": {
+        "wins": 10,
+        "draws": 0,
+        "games": 10,
+        "rounds": 120,
+        "winRate": 1
+      },
+      "seatA": {
+        "wins": 10,
+        "draws": 0,
+        "games": 10,
+        "rounds": 120,
+        "winRate": 1
+      },
+      "winRate": 1
+    },
+    "adaptive": {
+      "seatB": {
+        "wins": 0,
+        "draws": 0,
+        "games": 10,
+        "rounds": 100,
+        "winRate": 0
+      },
+      "seatA": {
+        "wins": 0,
+        "draws": 0,
+        "games": 10,
+        "rounds": 100,
+        "winRate": 0
+      },
+      "winRate": 0
+    },
+    "v9": {
+      "seatB": {
+        "wins": 10,
+        "draws": 0,
+        "games": 10,
+        "rounds": 140,
+        "winRate": 1
+      },
+      "seatA": {
+        "wins": 10,
+        "draws": 0,
+        "games": 10,
+        "rounds": 140,
+        "winRate": 1
+      },
+      "winRate": 1
+    },
+    "fool": {
+      "seatB": {
+        "wins": 0,
+        "draws": 0,
+        "games": 10,
+        "rounds": 90,
+        "winRate": 0
+      },
+      "seatA": {
+        "wins": 0,
+        "draws": 0,
+        "games": 10,
+        "rounds": 90,
+        "winRate": 0
+      },
+      "winRate": 0
+    },
+    "nash": {
+      "seatB": {
+        "wins": 9,
+        "draws": 0,
+        "games": 10,
+        "rounds": 99,
+        "winRate": 0.9
+      },
+      "seatA": {
+        "wins": 9,
+        "draws": 0,
+        "games": 10,
+        "rounds": 99,
+        "winRate": 0.9
+      },
+      "winRate": 0.9
+    }
+  },
+  "seconds": 142.4
+}

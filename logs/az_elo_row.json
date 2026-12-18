@@ -1,0 +1,1760 @@
+{
+  "sims": 64,
+  "row": [
+    {
+      "id": "cyc:B",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:G",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:R",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BG",
+      "score": 1.5,
+      "games": 2
+    },
+    {
+      "id": "cyc:BR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGG",
+      "score": 0,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGR",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRR",
+      "score": 0,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBB",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRR",
+      "score": 1.5,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRG",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGG",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGR",
+      "score": 0.5,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBGG",
+      "score": 0.5,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRRB",
+      "score": 1.5,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BBRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BGRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBGB",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:BRRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBGB",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRBB",
+      "score": 1.5,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GBRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRGB",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRRB",
+      "score": 1.5,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GGRRR",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:GRRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBGB",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBRB",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGBB",
+      "score": 0,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGGR",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RBRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGGRR",
+      "score": 0,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRGG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RGRRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBGG",
+      "score": 0,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBGR",
+      "score": 0,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRBRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGBG",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGBR",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGGB",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGGG",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRGRR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRBB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRBG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRBR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRGB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRGG",
+      "score": 1,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRGR",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRRB",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "cyc:RRRRG",
+      "score": 2,
+      "games": 2
+    },
+    {
+      "id": "web:strong",
+      "score": 5.5,
+      "games": 6
+    },
+    {
+      "id": "web:rules",
+      "score": 5,
+      "games": 6
+    },
+    {
+      "id": "web:adaptive",
+      "score": 0.5,
+      "games": 6
+    },
+    {
+      "id": "web:v9",
+      "score": 3.5,
+      "games": 6
+    },
+    {
+      "id": "web:fool",
+      "score": 2,
+      "games": 6
+    },
+    {
+      "id": "web:nash",
+      "score": 3,
+      "games": 6
+    }
+  ]
+}

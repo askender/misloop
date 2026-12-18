@@ -1,0 +1,192 @@
+{
+  "brain": "phase4",
+  "gamesPerSeat": 8,
+  "byForced": {
+    "自然": {
+      "n": 822,
+      "score": 793,
+      "cycle": {
+        "n": 726,
+        "score": 701
+      },
+      "ai": {
+        "strong": {
+          "n": 16,
+          "score": 16
+        },
+        "rules": {
+          "n": 16,
+          "score": 16
+        },
+        "adaptive": {
+          "n": 16,
+          "score": 16
+        },
+        "v9": {
+          "n": 16,
+          "score": 16
+        },
+        "fool": {
+          "n": 16,
+          "score": 16
+        },
+        "nash": {
+          "n": 16,
+          "score": 12
+        }
+      }
+    },
+    "R": {
+      "n": 822,
+      "score": 794,
+      "cycle": {
+        "n": 726,
+        "score": 701
+      },
+      "ai": {
+        "strong": {
+          "n": 16,
+          "score": 16
+        },
+        "rules": {
+          "n": 16,
+          "score": 16
+        },
+        "adaptive": {
+          "n": 16,
+          "score": 16
+        },
+        "v9": {
+          "n": 16,
+          "score": 16
+        },
+        "fool": {
+          "n": 16,
+          "score": 16
+        },
+        "nash": {
+          "n": 16,
+          "score": 13
+        }
+      }
+    },
+    "G": {
+      "n": 822,
+      "score": 740,
+      "cycle": {
+        "n": 726,
+        "score": 652
+      },
+      "ai": {
+        "strong": {
+          "n": 16,
+          "score": 16
+        },
+        "rules": {
+          "n": 16,
+          "score": 16
+        },
+        "adaptive": {
+          "n": 16,
+          "score": 12
+        },
+        "v9": {
+          "n": 16,
+          "score": 16
+        },
+        "fool": {
+          "n": 16,
+          "score": 16
+        },
+        "nash": {
+          "n": 16,
+          "score": 12
+        }
+      }
+    },
+    "B": {
+      "n": 822,
+      "score": 678.5,
+      "cycle": {
+        "n": 726,
+        "score": 615
+      },
+      "ai": {
+        "strong": {
+          "n": 16,
+          "score": 8
+        },
+        "rules": {
+          "n": 16,
+          "score": 16
+        },
+        "adaptive": {
+          "n": 16,
+          "score": 0
+        },
+        "v9": {
+          "n": 16,
+          "score": 16
+        },
+        "fool": {
+          "n": 16,
+          "score": 16
+        },
+        "nash": {
+          "n": 16,
+          "score": 7.5
+        }
+      }
+    }
+  },
+  "cells": {
+    "自然|R": {
+      "n": 290,
+      "score": 286
+    },
+    "自然|G": {
+      "n": 274,
+      "score": 254
+    },
+    "自然|B": {
+      "n": 258,
+      "score": 253
+    },
+    "R|R": {
+      "n": 290,
+      "score": 287
+    },
+    "R|G": {
+      "n": 274,
+      "score": 254
+    },
+    "R|B": {
+      "n": 258,
+      "score": 253
+    },
+    "G|R": {
+      "n": 290,
+      "score": 247
+    },
+    "G|G": {
+      "n": 274,
+      "score": 249
+    },
+    "G|B": {
+      "n": 258,
+      "score": 244
+    },
+    "B|R": {
+      "n": 290,
+      "score": 211.5
+    },
+    "B|G": {
+      "n": 274,
+      "score": 262
+    },
+    "B|B": {
+      "n": 258,
+      "score": 205
+    }
+  }
+}

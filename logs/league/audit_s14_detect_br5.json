@@ -1,0 +1,1052 @@
+{
+  "date": "2026-12-18",
+  "mode": "audit-detect",
+  "brain": "phase4",
+  "depth": 5,
+  "cycles": 363,
+  "fullWins": 156,
+  "seatWins": 325,
+  "draws": 26,
+  "confirms": 478,
+  "avgConfirmRound": 10.3,
+  "postConfirmMisses": 12,
+  "falseLocks": 12,
+  "nonFull": [
+    {
+      "cycle": "G",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "GR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "RBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BGGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBGB",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "GRBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRGRR",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "GRGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBGRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBBRR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGGGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGGGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBGGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBGGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBBGR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGRBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBRBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBGBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGBBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBBBR",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRRG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BRRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBGRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRBRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGBRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBBRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBBRG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRRGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGGG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BGGGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBGGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRBGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBGG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BBBGG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRRBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRBG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "RGRBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBRBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRGBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBGBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBBBG",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRRB",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BBRRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGGRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBGRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BBRGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRGGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGGGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBGGB",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BBGGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGBGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBBGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBBGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRRBB",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BRRBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGRBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGRBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBRBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBRBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GGGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BGGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RBGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBGBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RRBBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GRBBB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "RGBBB",
+      "seatB": "负",
+      "seatA": "负"
+    }
+  ],
+  "seconds": 33.5
+}

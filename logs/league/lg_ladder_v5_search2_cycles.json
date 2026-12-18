@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "mode": "audit",
+  "brain": "search2",
+  "cycles": 363,
+  "fullWins": 350,
+  "seatWins": 701,
+  "draws": 2,
+  "nonFull": [
+    "RGR(0/2)",
+    "RBR(0/2)",
+    "RRG(0/2)",
+    "GGRR(0/2)",
+    "RGGR(0/2)",
+    "BGBR(0/2)",
+    "BRBG(0/2)",
+    "RRRB(0/2)",
+    "RGGB(0/2)",
+    "RRBB(0/2)",
+    "RRGGG(0/2)",
+    "GGRRB(0/2)",
+    "RRGGB(0/2)"
+  ],
+  "seconds": 58.1
+}

@@ -1,0 +1,192 @@
+{
+  "brain": "search2",
+  "gamesPerSeat": 6,
+  "byForced": {
+    "自然": {
+      "n": 798,
+      "score": 699,
+      "cycle": {
+        "n": 726,
+        "score": 668
+      },
+      "ai": {
+        "strong": {
+          "n": 12,
+          "score": 0
+        },
+        "rules": {
+          "n": 12,
+          "score": 0
+        },
+        "adaptive": {
+          "n": 12,
+          "score": 6
+        },
+        "v9": {
+          "n": 12,
+          "score": 12
+        },
+        "fool": {
+          "n": 12,
+          "score": 12
+        },
+        "nash": {
+          "n": 12,
+          "score": 1
+        }
+      }
+    },
+    "R": {
+      "n": 798,
+      "score": 744,
+      "cycle": {
+        "n": 726,
+        "score": 714
+      },
+      "ai": {
+        "strong": {
+          "n": 12,
+          "score": 6
+        },
+        "rules": {
+          "n": 12,
+          "score": 0
+        },
+        "adaptive": {
+          "n": 12,
+          "score": 0
+        },
+        "v9": {
+          "n": 12,
+          "score": 0
+        },
+        "fool": {
+          "n": 12,
+          "score": 12
+        },
+        "nash": {
+          "n": 12,
+          "score": 12
+        }
+      }
+    },
+    "G": {
+      "n": 798,
+      "score": 699,
+      "cycle": {
+        "n": 726,
+        "score": 668
+      },
+      "ai": {
+        "strong": {
+          "n": 12,
+          "score": 0
+        },
+        "rules": {
+          "n": 12,
+          "score": 0
+        },
+        "adaptive": {
+          "n": 12,
+          "score": 6
+        },
+        "v9": {
+          "n": 12,
+          "score": 12
+        },
+        "fool": {
+          "n": 12,
+          "score": 12
+        },
+        "nash": {
+          "n": 12,
+          "score": 1
+        }
+      }
+    },
+    "B": {
+      "n": 798,
+      "score": 651,
+      "cycle": {
+        "n": 726,
+        "score": 628
+      },
+      "ai": {
+        "strong": {
+          "n": 12,
+          "score": 6
+        },
+        "rules": {
+          "n": 12,
+          "score": 0
+        },
+        "adaptive": {
+          "n": 12,
+          "score": 0
+        },
+        "v9": {
+          "n": 12,
+          "score": 12
+        },
+        "fool": {
+          "n": 12,
+          "score": 0
+        },
+        "nash": {
+          "n": 12,
+          "score": 5
+        }
+      }
+    }
+  },
+  "cells": {
+    "自然|R": {
+      "n": 278,
+      "score": 227
+    },
+    "自然|G": {
+      "n": 266,
+      "score": 220
+    },
+    "自然|B": {
+      "n": 254,
+      "score": 252
+    },
+    "R|R": {
+      "n": 278,
+      "score": 256
+    },
+    "R|G": {
+      "n": 266,
+      "score": 238
+    },
+    "R|B": {
+      "n": 254,
+      "score": 250
+    },
+    "G|R": {
+      "n": 278,
+      "score": 227
+    },
+    "G|G": {
+      "n": 266,
+      "score": 220
+    },
+    "G|B": {
+      "n": 254,
+      "score": 252
+    },
+    "B|R": {
+      "n": 278,
+      "score": 208
+    },
+    "B|G": {
+      "n": 266,
+      "score": 236
+    },
+    "B|B": {
+      "n": 254,
+      "score": 207
+    }
+  }
+}

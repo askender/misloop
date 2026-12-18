@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-18",
+  "mode": "audit-detect",
+  "brain": "phase4",
+  "depth": 5,
+  "cycles": 363,
+  "fullWins": 355,
+  "seatWins": 715,
+  "draws": 10,
+  "confirms": 372,
+  "avgConfirmRound": 9.96,
+  "postConfirmMisses": 12,
+  "falseLocks": 12,
+  "nonFull": [
+    {
+      "cycle": "BBRG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BBGG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "GRRBG",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "GBBRB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "BRBGB",
+      "seatB": "负",
+      "seatA": "负"
+    },
+    {
+      "cycle": "GBBGB",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "BGRBB",
+      "seatB": "平",
+      "seatA": "平"
+    },
+    {
+      "cycle": "GRBBB",
+      "seatB": "负",
+      "seatA": "负"
+    }
+  ],
+  "seconds": 3130.7
+}

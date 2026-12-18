@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-18",
+  "brain": "phase4",
+  "gamesPerSeat": 20,
+  "cycles": {
+    "fullWins": 345,
+    "total": 363,
+    "seatWins": 696,
+    "draws": 12,
+    "nonFull": [
+      "RGGR(0/2)",
+      "GGBR(0/2)",
+      "GRRG(0/2)",
+      "BBRG(0/2)",
+      "BBGG(0/2)",
+      "RRBG(0/2)",
+      "RRGB(0/2)",
+      "GRGBG(0/2)",
+      "RGGBG(0/2)",
+      "BRBBG(0/2)",
+      "GGRRB(0/2)",
+      "GBBRB(0/2)",
+      "GBBGB(0/2)",
+      "BGRBB(0/2)",
+      "GBRBB(0/2)",
+      "BGGBB(0/2)",
+      "GBGBB(0/2)",
+      "RRBBB(0/2)"
+    ]
+  },
+  "ais": {
+    "strong": {
+      "seatB": {
+        "wins": 0,
+        "draws": 20,
+        "games": 20,
+        "rounds": 200,
+        "winRate": 0.5
+      },
+      "seatA": {
+        "wins": 0,
+        "draws": 20,
+        "games": 20,
+        "rounds": 200,
+        "winRate": 0.5
+      },
+      "winRate": 0.5
+    },
+    "rules": {
+      "seatB": {
+        "wins": 20,
+        "draws": 0,
+        "games": 20,
+        "rounds": 240,
+        "winRate": 1
+      },
+      "seatA": {
+        "wins": 20,
+        "draws": 0,
+        "games": 20,
+        "rounds": 240,
+        "winRate": 1
+      },
+      "winRate": 1
+    },
+    "adaptive": {
+      "seatB": {
+        "wins": 20,
+        "draws": 0,
+        "games": 20,
+        "rounds": 208,
+        "winRate": 1
+      },
+      "seatA": {
+        "wins": 20,
+        "draws": 0,
+        "games": 20,
+        "rounds": 207,
+        "winRate": 1
+      },
+      "winRate": 1
+    },
+    "v9": {
+      "seatB": {
+        "wins": 0,
+        "draws": 0,
+        "games": 20,
+        "rounds": 240,
+        "winRate": 0
+      },
+      "seatA": {
+        "wins": 0,
+        "draws": 0,
+        "games": 20,
+        "rounds": 240,
+        "winRate": 0
+      },
+      "winRate": 0
+    },
+    "fool": {
+      "seatB": {
+        "wins": 20,
+        "draws": 0,
+        "games": 20,
+        "rounds": 160,
+        "winRate": 1
+      },
+      "seatA": {
+        "wins": 20,
+        "draws": 0,
+        "games": 20,
+        "rounds": 160,
+        "winRate": 1
+      },
+      "winRate": 1
+    },
+    "nash": {
+      "seatB": {
+        "wins": 17,
+        "draws": 0,
+        "games": 20,
+        "rounds": 197,
+        "winRate": 0.85
+      },
+      "seatA": {
+        "wins": 20,
+        "draws": 0,
+        "games": 20,
+        "rounds": 200,
+        "winRate": 1
+      },
+      "winRate": 0.925
+    }
+  },
+  "seconds": 147.2
+}

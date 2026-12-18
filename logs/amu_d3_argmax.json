@@ -1,88 +1,15 @@
 {
   "reps": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-18",
   "method": "amu: v9avg Q as leaf value + 3x3 Nash matrix per node (solveNash3)",
   "depth": 3,
   "mode": "argmax",
-  "cycles": 363,
-  "fullWins": 351,
-  "seatWins": 708,
-  "draws": 12,
-  "losses": 18,
-  "nonFull": [
-    {
-      "cycle": "G",
-      "winSum": 1,
-      "games": 2,
-      "draws": 2
-    },
-    {
-      "cycle": "GG",
-      "winSum": 1,
-      "games": 2,
-      "draws": 2
-    },
-    {
-      "cycle": "GGG",
-      "winSum": 1,
-      "games": 2,
-      "draws": 2
-    },
-    {
-      "cycle": "GRRG",
-      "winSum": 0,
-      "games": 2,
-      "draws": 0
-    },
-    {
-      "cycle": "GGGG",
-      "winSum": 1,
-      "games": 2,
-      "draws": 2
-    },
-    {
-      "cycle": "RRBG",
-      "winSum": 1,
-      "games": 2,
-      "draws": 2
-    },
-    {
-      "cycle": "GBBG",
-      "winSum": 0,
-      "games": 2,
-      "draws": 0
-    },
-    {
-      "cycle": "GBGRR",
-      "winSum": 0,
-      "games": 2,
-      "draws": 0
-    },
-    {
-      "cycle": "GGGGG",
-      "winSum": 1,
-      "games": 2,
-      "draws": 2
-    },
-    {
-      "cycle": "RRBGG",
-      "winSum": 0,
-      "games": 2,
-      "draws": 0
-    },
-    {
-      "cycle": "GBBRB",
-      "winSum": 0,
-      "games": 2,
-      "draws": 0
-    },
-    {
-      "cycle": "GBBGB",
-      "winSum": 0,
-      "games": 2,
-      "draws": 0
-    }
-  ],
-  "seconds": 116,
-  "msPerDecision": 7.2
+  "cycles": 1,
+  "fullWins": 1,
+  "seatWins": 2,
+  "draws": 0,
+  "losses": 0,
+  "nonFull": [],
+  "seconds": 0,
+  "msPerDecision": 0.9
 }
