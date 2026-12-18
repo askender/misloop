@@ -35,7 +35,7 @@
 本地 uv 已缓存确切版本，无需联网：
 
 ```bash
-/Users/askender/.local/bin/uv run --offline --python 3.12 \
+~/.local/bin/uv run --offline --python 3.12 \
   --with stable-baselines3==2.6.1a1 \
   --with torch==2.14.1 \
   --with gymnasium==1.0.0 \

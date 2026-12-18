@@ -1,4 +1,4 @@
-对比池 42 人：循环 36 + AI 6（取自 /Users/askender/aix1/dreamgame/logs/webai_round_robin_elo_2026-12-16.json 前 42）
+对比池 42 人：循环 36 + AI 6（取自 logs/webai_round_robin_elo_2026-12-16.json 前 42）
   addMed=true 完成 43.7s
   addMed=false 完成 34.1s
 

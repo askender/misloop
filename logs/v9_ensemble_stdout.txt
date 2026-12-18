@@ -5,7 +5,7 @@ Traceback (most recent call last):
   File "/tmp/ensemble.py", line 42, in <module>
     p=TwoColorBPriorityPolicy(name[0].upper()); x=pair(p); print(name,x['w'],x['d'],x['l'],x['g1'],x['g2'])
       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/askender/aix1/dreamgame/duel_env.py", line 111, in __init__
+  File "duel_env.py", line 111, in __init__
     assert other in ("G", "R")
            ^^^^^^^^^^^^^^^^^^^
 AssertionError

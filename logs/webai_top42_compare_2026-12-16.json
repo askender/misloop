@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "pool": {
     "n": 42,
-    "source": "/Users/askender/aix1/dreamgame/logs/webai_round_robin_elo_2026-12-16.json",
+    "source": "logs/webai_round_robin_elo_2026-12-16.json",
     "topN": 42,
     "cycles": 36,
     "ai": [
